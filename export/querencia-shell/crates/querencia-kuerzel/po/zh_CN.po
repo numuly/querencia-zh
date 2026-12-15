@@ -1,0 +1,1414 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-kuerzel\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/labwc.rs:112
+msgctxt "key"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: src/labwc.rs:114
+msgctxt "key"
+msgid "Shift"
+msgstr "Shift"
+
+#: src/labwc.rs:234
+msgctxt "key"
+msgid "Enter"
+msgstr "Enter"
+
+#: src/labwc.rs:235
+msgctxt "key"
+msgid "Enter (keypad)"
+msgstr "小键盘 Enter"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: src/labwc.rs:236 data/programme.txt:57 data/programme.txt:139
+#: data/programme.txt:146
+msgctxt "key"
+msgid "Delete"
+msgstr "Delete"
+
+#: src/labwc.rs:237
+msgctxt "key"
+msgid "Insert"
+msgstr "Insert"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: src/labwc.rs:238 data/programme.txt:124
+msgctxt "key"
+msgid "Print"
+msgstr "Print"
+
+#: src/labwc.rs:239
+msgctxt "key"
+msgid "Space"
+msgstr "Space"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: src/labwc.rs:240 data/programme.txt:36 data/programme.txt:60
+#: data/programme.txt:132 data/programme.txt:140 data/programme.txt:149
+msgctxt "key"
+msgid "Esc"
+msgstr "Esc"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: src/labwc.rs:241 data/programme.txt:138
+msgctxt "key"
+msgid "Backspace"
+msgstr "Backspace"
+
+#: src/labwc.rs:242
+msgctxt "key"
+msgid "Home"
+msgstr "Home"
+
+#: src/labwc.rs:243
+msgctxt "key"
+msgid "End"
+msgstr "End"
+
+#: src/labwc.rs:244
+msgctxt "key"
+msgid "Page Up"
+msgstr "Page Up"
+
+#: src/labwc.rs:245
+msgctxt "key"
+msgid "Page Down"
+msgstr "Page Down"
+
+#: src/labwc.rs:246
+msgctxt "key"
+msgid "Menu"
+msgstr "Menu"
+
+#: src/labwc.rs:247
+msgctxt "key"
+msgid "Volume Up key"
+msgstr "音量加键"
+
+#: src/labwc.rs:248
+msgctxt "key"
+msgid "Volume Down key"
+msgstr "音量减键"
+
+#: src/labwc.rs:249
+msgctxt "key"
+msgid "Mute key"
+msgstr "静音键"
+
+#: src/labwc.rs:250
+msgctxt "key"
+msgid "Brightness Up key"
+msgstr "调高亮度键"
+
+#: src/labwc.rs:251
+msgctxt "key"
+msgid "Brightness Down key"
+msgstr "调低亮度键"
+
+#: src/labwc.rs:313
+msgid "Windows"
+msgstr "窗口"
+
+#: src/labwc.rs:314
+msgid "Workspaces"
+msgstr "工作区"
+
+#. TRANSLATORS: Programmname als Überschrift der Seite Programme
+#: src/labwc.rs:315 data/programme.txt:123
+msgid "Screenshot"
+msgstr "截图"
+
+#: src/labwc.rs:316
+msgid "Session"
+msgstr "会话"
+
+#: src/labwc.rs:317
+msgid "Other"
+msgstr "其他"
+
+#. TRANSLATORS: joins the actions of one shortcut ("close the window, then switch to the next window")
+#: src/labwc.rs:372
+msgid ", then "
+msgstr "，然后 "
+
+#: src/labwc.rs:394
+msgid "switch to the left workspace"
+msgstr "切换到左侧工作区"
+
+#: src/labwc.rs:395
+msgid "switch to the right workspace"
+msgstr "切换到右侧工作区"
+
+#: src/labwc.rs:396
+msgid "switch to the workspace above"
+msgstr "切换到上方工作区"
+
+#: src/labwc.rs:397
+msgid "switch to the workspace below"
+msgstr "切换到下方工作区"
+
+#: src/labwc.rs:398
+msgid "switch to the next workspace"
+msgstr "切换到下一个工作区"
+
+#: src/labwc.rs:399
+msgid "switch to the previous workspace"
+msgstr "切换到上一个工作区"
+
+#: src/labwc.rs:400
+msgid "switch to the last used workspace"
+msgstr "切换到上次使用的工作区"
+
+#: src/labwc.rs:401
+msgid "switch to the current workspace"
+msgstr "切换到当前工作区"
+
+#: src/labwc.rs:402
+msgid "switch to another workspace"
+msgstr "切换到其他工作区"
+
+#: src/labwc.rs:404
+#, no-c-format
+msgid "switch to workspace {number}"
+msgstr "切换到工作区 {number}"
+
+#: src/labwc.rs:406
+#, no-c-format
+msgid "switch to workspace “{name}”"
+msgstr "切换到工作区“{name}”"
+
+#: src/labwc.rs:409
+msgid "take the window to the left workspace"
+msgstr "将窗口移到左侧工作区"
+
+#: src/labwc.rs:410
+msgid "take the window to the right workspace"
+msgstr "将窗口移到右侧工作区"
+
+#: src/labwc.rs:411
+msgid "take the window to the workspace above"
+msgstr "将窗口移到上方工作区"
+
+#: src/labwc.rs:412
+msgid "take the window to the workspace below"
+msgstr "将窗口移到下方工作区"
+
+#: src/labwc.rs:413
+msgid "take the window to the next workspace"
+msgstr "将窗口移到下一个工作区"
+
+#: src/labwc.rs:414
+msgid "take the window to the previous workspace"
+msgstr "将窗口移到上一个工作区"
+
+#: src/labwc.rs:415
+msgid "take the window to the last used workspace"
+msgstr "将窗口移到上次使用的工作区"
+
+#: src/labwc.rs:416
+msgid "take the window to the current workspace"
+msgstr "将窗口移到当前工作区"
+
+#: src/labwc.rs:417
+msgid "take the window to another workspace"
+msgstr "将窗口移到其他工作区"
+
+#: src/labwc.rs:419
+#, no-c-format
+msgid "take the window to workspace {number}"
+msgstr "将窗口移到工作区 {number}"
+
+#: src/labwc.rs:421
+#, no-c-format
+msgid "take the window to workspace “{name}”"
+msgstr "将窗口移到工作区“{name}”"
+
+#: src/labwc.rs:424
+msgid "send the window to the left workspace (without following it)"
+msgstr "将窗口发送到左侧工作区（不随之切换）"
+
+#: src/labwc.rs:425
+msgid "send the window to the right workspace (without following it)"
+msgstr "将窗口发送到右侧工作区（不随之切换）"
+
+#: src/labwc.rs:426
+msgid "send the window to the workspace above (without following it)"
+msgstr "将窗口发送到上方工作区（不随之切换）"
+
+#: src/labwc.rs:427
+msgid "send the window to the workspace below (without following it)"
+msgstr "将窗口发送到下方工作区（不随之切换）"
+
+#: src/labwc.rs:428
+msgid "send the window to the next workspace (without following it)"
+msgstr "将窗口发送到下一个工作区（不随之切换）"
+
+#: src/labwc.rs:430
+msgid "send the window to the previous workspace (without following it)"
+msgstr "将窗口发送到上一个工作区（不随之切换）"
+
+#: src/labwc.rs:432
+msgid "send the window to the last used workspace (without following it)"
+msgstr "将窗口发送到上次使用的工作区（不随之切换）"
+
+#: src/labwc.rs:433
+msgid "send the window to the current workspace (without following it)"
+msgstr "将窗口发送到当前工作区（不随之切换）"
+
+#: src/labwc.rs:434
+msgid "send the window to another workspace (without following it)"
+msgstr "将窗口发送到其他工作区（不随之切换）"
+
+#: src/labwc.rs:435
+#, no-c-format
+msgid "send the window to workspace {number} (without following it)"
+msgstr "将窗口发送到工作区 {number}（不随之切换）"
+
+#: src/labwc.rs:439
+#, no-c-format
+msgid "send the window to workspace “{name}” (without following it)"
+msgstr "将窗口发送到工作区“{name}”（不随之切换）"
+
+#: src/labwc.rs:453
+msgid "switch to the next window"
+msgstr "切换到下一个窗口"
+
+#: src/labwc.rs:454
+msgid "switch to the previous window"
+msgstr "切换到上一个窗口"
+
+#: src/labwc.rs:455
+msgid "close the window"
+msgstr "关闭窗口"
+
+#: src/labwc.rs:456
+msgid "quit the window's program"
+msgstr "退出窗口对应的程序"
+
+#: src/labwc.rs:457
+msgid "minimize the window"
+msgstr "最小化窗口"
+
+#: src/labwc.rs:458
+msgid "maximize or restore the window"
+msgstr "最大化或还原窗口"
+
+#: src/labwc.rs:459
+msgid "maximize the window"
+msgstr "最大化窗口"
+
+#: src/labwc.rs:460
+msgid "unmaximize the window"
+msgstr "取消最大化窗口"
+
+#: src/labwc.rs:461
+msgid "fullscreen on or off"
+msgstr "开启或关闭全屏"
+
+#: src/labwc.rs:463
+msgid "snap the window to the left half of the screen"
+msgstr "将窗口贴靠到屏幕左半部分"
+
+#: src/labwc.rs:464
+msgid "snap the window to the right half of the screen"
+msgstr "将窗口贴靠到屏幕右半部分"
+
+#: src/labwc.rs:465
+msgid "snap the window to the top half of the screen"
+msgstr "将窗口贴靠到屏幕上半部分"
+
+#: src/labwc.rs:466
+msgid "snap the window to the bottom half of the screen"
+msgstr "将窗口贴靠到屏幕下半部分"
+
+#: src/labwc.rs:467
+msgid "snap the window to the screen edge"
+msgstr "将窗口贴靠到屏幕边缘"
+
+#: src/labwc.rs:470
+msgid "move the window to the left edge"
+msgstr "将窗口移到左边缘"
+
+#: src/labwc.rs:471
+msgid "move the window to the right edge"
+msgstr "将窗口移到右边缘"
+
+#: src/labwc.rs:472
+msgid "move the window to the top edge"
+msgstr "将窗口移到上边缘"
+
+#: src/labwc.rs:473
+msgid "move the window to the bottom edge"
+msgstr "将窗口移到下边缘"
+
+#: src/labwc.rs:474
+msgid "move the window to the edge"
+msgstr "将窗口移到边缘"
+
+#: src/labwc.rs:477
+msgid "grow the window to the left edge"
+msgstr "将窗口扩展到左边缘"
+
+#: src/labwc.rs:478
+msgid "grow the window to the right edge"
+msgstr "将窗口扩展到右边缘"
+
+#: src/labwc.rs:479
+msgid "grow the window to the top edge"
+msgstr "将窗口扩展到上边缘"
+
+#: src/labwc.rs:480
+msgid "grow the window to the bottom edge"
+msgstr "将窗口扩展到下边缘"
+
+#: src/labwc.rs:481
+msgid "grow the window to the edge"
+msgstr "将窗口扩展到边缘"
+
+#: src/labwc.rs:483
+msgid "shrink the window from the edge"
+msgstr "从边缘缩小窗口"
+
+#: src/labwc.rs:485
+msgid "open the window menu"
+msgstr "打开窗口菜单"
+
+#: src/labwc.rs:486
+msgid "open labwc's desktop menu"
+msgstr "打开 labwc 的桌面菜单"
+
+#: src/labwc.rs:487
+#, no-c-format
+msgid "open the labwc menu “{menu}”"
+msgstr "打开 labwc 菜单“{menu}”"
+
+#: src/labwc.rs:488
+msgid "open a menu"
+msgstr "打开菜单"
+
+#: src/labwc.rs:490
+msgid "move the window"
+msgstr "移动窗口"
+
+#: src/labwc.rs:491
+msgid "resize the window"
+msgstr "调整窗口大小"
+
+#: src/labwc.rs:492
+msgid "raise the window"
+msgstr "提升窗口"
+
+#: src/labwc.rs:493
+msgid "lower the window"
+msgstr "降低窗口"
+
+#: src/labwc.rs:494
+msgid "activate the window"
+msgstr "激活窗口"
+
+#: src/labwc.rs:495
+msgid "“Always on top” on or off"
+msgstr "开启或关闭“始终置顶”"
+
+#: src/labwc.rs:496
+msgid "“Always on bottom” on or off"
+msgstr "开启或关闭“始终置底”"
+
+#: src/labwc.rs:497
+msgid "window frame on or off"
+msgstr "开启或关闭窗口边框"
+
+#: src/labwc.rs:498
+msgid "shade or unshade the window"
+msgstr "收起或展开窗口"
+
+#: src/labwc.rs:499
+msgid "“On all workspaces” on or off"
+msgstr "开启或关闭“在所有工作区显示”"
+
+#: src/labwc.rs:500
+msgid "show the desktop (all windows away)"
+msgstr "显示桌面（移开所有窗口）"
+
+#: src/labwc.rs:501
+msgid "labwc's keyboard shortcuts on or off"
+msgstr "开启或关闭 labwc 的键盘快捷键"
+
+#: src/labwc.rs:509
+msgid "add a workspace"
+msgstr "添加工作区"
+
+#: src/labwc.rs:510
+msgid "remove a workspace"
+msgstr "移除工作区"
+
+#: src/labwc.rs:511
+msgid "log out (quit labwc)"
+msgstr "注销（退出 labwc）"
+
+#: src/labwc.rs:512
+msgid "reload labwc's settings"
+msgstr "重新加载 labwc 设置"
+
+#: src/labwc.rs:513
+msgid "nothing (shortcut turned off)"
+msgstr "无（快捷键已停用）"
+
+#: src/labwc.rs:515
+#, no-c-format
+msgid "labwc action “{action}”"
+msgstr "labwc 动作“{action}”"
+
+#: src/labwc.rs:531
+msgid "Show desktop: minimize or restore all windows"
+msgstr "显示桌面：最小化或还原所有窗口"
+
+#: src/labwc.rs:534 data/programme.txt:125
+msgid "Screenshot of a window"
+msgstr "窗口截图"
+
+#: src/labwc.rs:536
+msgid "Screenshot of an area"
+msgstr "区域截图"
+
+#: src/labwc.rs:538
+msgid "Take a screenshot (choose screen, window or area)"
+msgstr "截图（选择屏幕、窗口或区域）"
+
+#: src/labwc.rs:542
+msgid "lock the screen"
+msgstr "锁定屏幕"
+
+#: src/labwc.rs:544
+msgid "end the session: log out, lock, restart, shut down"
+msgstr "结束会话：注销、锁定、重启、关机"
+
+#: src/labwc.rs:547
+msgid "this overview of the keyboard shortcuts"
+msgstr "此键盘快捷键概览"
+
+#: src/labwc.rs:549
+msgid "open a terminal"
+msgstr "打开终端"
+
+#: src/labwc.rs:552
+msgid "sound off or on"
+msgstr "关闭或开启声音"
+
+#: src/labwc.rs:554
+msgid "louder"
+msgstr "增大音量"
+
+#: src/labwc.rs:556
+msgid "quieter"
+msgstr "减小音量"
+
+#: src/labwc.rs:558
+msgid "volume"
+msgstr "音量"
+
+#: src/labwc.rs:562
+msgid "screen brighter"
+msgstr "调亮屏幕"
+
+#: src/labwc.rs:564
+msgid "screen darker"
+msgstr "调暗屏幕"
+
+#: src/labwc.rs:567
+msgid "command without a program"
+msgstr "未指定程序的命令"
+
+#: src/labwc.rs:569
+#, no-c-format
+msgid "starts “{program}”"
+msgstr "启动“{program}”"
+
+#: src/labwc.rs:672
+#, no-c-format
+msgid "Source: {path}"
+msgstr "来源：{path}"
+
+#: src/labwc.rs:674
+#, no-c-format
+msgid "Source: {path} (running session, labwc {pid})"
+msgstr "来源：{path}（正在运行的会话，labwc {pid}）"
+
+#: src/labwc.rs:682
+#, no-c-format
+msgid "Source: {path} (labwc {pid}, default path)"
+msgstr "来源：{path}（labwc {pid}，默认路径）"
+
+#: src/labwc.rs:689
+#, no-c-format
+msgid "Source: {path} (default path; no running labwc session found)"
+msgstr "来源：{path}（默认路径；未发现正在运行的 labwc 会话）"
+
+#: src/labwc.rs:694
+msgid "No rc.xml found: labwc's default bindings"
+msgstr "未找到 rc.xml：使用 labwc 的默认绑定"
+
+#: src/main.rs:71
+#, no-c-format
+msgid "rc.xml not readable ({problem}); showing labwc's default bindings"
+msgstr "无法读取 rc.xml（{problem}）；显示 labwc 的默认绑定"
+
+#: src/main.rs:89 src/main.rs:215
+msgid "labwc default"
+msgstr "labwc 默认"
+
+#: src/main.rs:188
+msgid "Keyboard Shortcuts"
+msgstr "键盘快捷键"
+
+#: src/main.rs:196
+#, no-c-format
+msgid ""
+"The session's rc.xml could not be read ({problem}). Showing labwc's default "
+"bindings."
+msgstr "无法读取会话的 rc.xml（{problem}）。显示 labwc 的默认绑定。"
+
+#: src/main.rs:222
+#, no-c-format
+msgid "{origin}: {binding}"
+msgstr "{origin}：{binding}"
+
+#. TRANSLATORS: Programmname als Überschrift der Seite Programme
+#: src/main.rs:248 data/programme.txt:33
+msgid "Desktop"
+msgstr "桌面"
+
+#: src/main.rs:252
+msgid "Programs"
+msgstr "程序"
+
+#: src/main.rs:265
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#: src/programme.rs:80
+#, no-c-format
+msgid "Programs: {path}"
+msgstr "程序：{path}"
+
+#: src/programme.rs:84
+msgid "Programs: built-in list"
+msgstr "程序：内置列表"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:34 data/programme.txt:55
+msgctxt "key"
+msgid "F2"
+msgstr "F2"
+
+#: data/programme.txt:34
+msgid "Rename the selected icon"
+msgstr "重命名所选图标"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:35 data/programme.txt:53 data/programme.txt:102
+msgctxt "key"
+msgid "Ctrl+A"
+msgstr "Ctrl+A"
+
+#: data/programme.txt:35
+msgid "Select all icons"
+msgstr "全选图标"
+
+#: data/programme.txt:36
+msgid "Clear the selection"
+msgstr "清除选择"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:37
+msgctxt "key"
+msgid "Ctrl+Click"
+msgstr "Ctrl+Click"
+
+#: data/programme.txt:37
+msgid "Add an icon to the selection or remove it"
+msgstr "将图标加入选择或从选择中移除"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:38
+msgctxt "key"
+msgid "Shift+Click"
+msgstr "Shift+Click"
+
+#: data/programme.txt:38
+msgid "Select the icons up to here"
+msgstr "选中直到此处的图标"
+
+#. TRANSLATORS: Programmname als Überschrift der Seite Programme
+#: data/programme.txt:40
+msgid "Files"
+msgstr "文件"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:41
+msgctxt "key"
+msgid "Ctrl+T"
+msgstr "Ctrl+T"
+
+#: data/programme.txt:41 data/programme.txt:81 data/programme.txt:88
+msgid "New Tab"
+msgstr "新建标签页"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:42 data/programme.txt:94 data/programme.txt:126
+msgctxt "key"
+msgid "Ctrl+N"
+msgstr "Ctrl+N"
+
+#: data/programme.txt:42
+msgid "New Window"
+msgstr "新建窗口"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:43
+msgctxt "key"
+msgid "Shift+Ctrl+N"
+msgstr "Shift+Ctrl+N"
+
+#: data/programme.txt:43
+msgid "Create Folder"
+msgstr "新建文件夹"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:44 data/programme.txt:95 data/programme.txt:110
+msgctxt "key"
+msgid "Ctrl+O"
+msgstr "Ctrl+O"
+
+#: data/programme.txt:44 data/programme.txt:95 data/programme.txt:110
+msgid "Open"
+msgstr "打开"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:45
+msgctxt "key"
+msgid "Shift+Ctrl+O"
+msgstr "Shift+Ctrl+O"
+
+#: data/programme.txt:45
+msgid "Open in New Tab"
+msgstr "在新标签页中打开"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:46
+msgctxt "key"
+msgid "Middle mouse button"
+msgstr "鼠标中键"
+
+#: data/programme.txt:46
+msgid "Open the folder in a new tab"
+msgstr "在新标签页中打开文件夹"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:47
+msgctxt "key"
+msgid "Alt+Enter / Ctrl+I"
+msgstr "Alt+Enter / Ctrl+I"
+
+#: data/programme.txt:47
+msgid "Properties"
+msgstr "属性"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:48
+msgctxt "key"
+msgid "Shift+Ctrl+W"
+msgstr "Shift+Ctrl+W"
+
+#: data/programme.txt:48
+msgid "Close All Windows"
+msgstr "关闭所有窗口"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:49 data/programme.txt:98 data/programme.txt:112
+msgctxt "key"
+msgid "Ctrl+W"
+msgstr "Ctrl+W"
+
+#: data/programme.txt:49
+msgid "Close tab (the last one closes the window)"
+msgstr "关闭标签页（最后一个标签页会关闭窗口）"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:50
+msgctxt "key"
+msgid "Ctrl+X"
+msgstr "Ctrl+X"
+
+#: data/programme.txt:50
+msgid "Cut"
+msgstr "剪切"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:51 data/programme.txt:128 data/programme.txt:147
+msgctxt "key"
+msgid "Ctrl+C"
+msgstr "Ctrl+C"
+
+#: data/programme.txt:51 data/programme.txt:89
+msgid "Copy"
+msgstr "复制"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:52
+msgctxt "key"
+msgid "Ctrl+V"
+msgstr "Ctrl+V"
+
+#: data/programme.txt:52 data/programme.txt:90
+msgid "Paste"
+msgstr "粘贴"
+
+#: data/programme.txt:53 data/programme.txt:102
+msgid "Select All"
+msgstr "全选"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:54
+msgctxt "key"
+msgid "Shift+Ctrl+I"
+msgstr "Shift+Ctrl+I"
+
+#: data/programme.txt:54
+msgid "Invert Selection"
+msgstr "反选"
+
+#: data/programme.txt:55
+msgid "Rename"
+msgstr "重命名"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:56
+msgctxt "key"
+msgid "Shift+F2"
+msgstr "Shift+F2"
+
+#: data/programme.txt:56
+msgid "Rename, selecting the whole name"
+msgstr "重命名并选中整个名称"
+
+#: data/programme.txt:57
+msgid "Move to Trash"
+msgstr "移到回收站"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:58
+msgctxt "key"
+msgid "Shift+Delete"
+msgstr "Shift+Delete"
+
+#: data/programme.txt:58
+msgid "Delete (asks first)"
+msgstr "删除（会先询问）"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:59 data/programme.txt:91 data/programme.txt:148
+msgctxt "key"
+msgid "Menu / Shift+F10"
+msgstr "Menu / Shift+F10"
+
+#: data/programme.txt:59 data/programme.txt:91 data/programme.txt:148
+msgid "Context menu"
+msgstr "上下文菜单"
+
+#: data/programme.txt:60
+msgid "Stop loading"
+msgstr "停止加载"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:61
+msgctxt "key"
+msgid "Ctrl+R / F5"
+msgstr "Ctrl+R / F5"
+
+#: data/programme.txt:61
+msgid "Reload"
+msgstr "重新加载"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:62
+msgctxt "key"
+msgid "F9"
+msgstr "F9"
+
+#: data/programme.txt:62
+msgid "Sidebar on or off"
+msgstr "开启或关闭侧边栏"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:63 data/programme.txt:105
+msgctxt "key"
+msgid "Ctrl+H"
+msgstr "Ctrl+H"
+
+#: data/programme.txt:63
+msgid "Show Hidden Files"
+msgstr "显示隐藏文件"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:64
+msgctxt "key"
+msgid "Ctrl++ / Ctrl+- / Ctrl+0"
+msgstr "Ctrl++ / Ctrl+- / Ctrl+0"
+
+#: data/programme.txt:64
+msgid "Zoom In / Zoom Out / Normal Size"
+msgstr "放大 / 缩小 / 正常大小"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:65
+msgctxt "key"
+msgid "Ctrl+1"
+msgstr "Ctrl+1"
+
+#: data/programme.txt:65
+msgid "Icon View"
+msgstr "图标视图"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:66
+msgctxt "key"
+msgid "Ctrl+2"
+msgstr "Ctrl+2"
+
+#: data/programme.txt:66
+msgid "List View"
+msgstr "列表视图"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:67
+msgctxt "key"
+msgid "Ctrl+3"
+msgstr "Ctrl+3"
+
+#: data/programme.txt:67
+msgid "Compact View"
+msgstr "紧凑视图"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:68
+msgctxt "key"
+msgid "Alt+↑"
+msgstr "Alt+↑"
+
+#: data/programme.txt:68
+msgid "Parent Folder"
+msgstr "上级文件夹"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:69
+msgctxt "key"
+msgid "Alt+←"
+msgstr "Alt+←"
+
+#: data/programme.txt:69
+msgid "Back"
+msgstr "后退"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:70
+msgctxt "key"
+msgid "Alt+→"
+msgstr "Alt+→"
+
+#: data/programme.txt:70
+msgid "Forward"
+msgstr "前进"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:71
+msgctxt "key"
+msgid "Alt+Home"
+msgstr "Alt+Home"
+
+#: data/programme.txt:71
+msgid "Home Folder"
+msgstr "主目录"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:72
+msgctxt "key"
+msgid "Ctrl+L"
+msgstr "Ctrl+L"
+
+#: data/programme.txt:72
+msgid "Enter a location"
+msgstr "输入位置"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:73 data/programme.txt:103
+msgctxt "key"
+msgid "Ctrl+F"
+msgstr "Ctrl+F"
+
+#: data/programme.txt:73
+msgid "Search (Esc stops the search or closes the bar)"
+msgstr "搜索（Esc 停止搜索或关闭搜索栏）"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:74
+msgctxt "key"
+msgid "Ctrl+D"
+msgstr "Ctrl+D"
+
+#: data/programme.txt:74
+msgid "Add Bookmark"
+msgstr "添加书签"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:75 data/programme.txt:84
+msgctxt "key"
+msgid "Ctrl+Page Up / Ctrl+Page Down"
+msgstr "Ctrl+Page Up / Ctrl+Page Down"
+
+#: data/programme.txt:75 data/programme.txt:84
+msgid "Previous / next tab"
+msgstr "上一个 / 下一个标签页"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:76
+msgctxt "key"
+msgid "Shift+Ctrl+Page Up / Shift+Ctrl+Page Down"
+msgstr "Shift+Ctrl+Page Up / Shift+Ctrl+Page Down"
+
+#: data/programme.txt:76 data/programme.txt:85
+msgid "Move tab left / right"
+msgstr "向左 / 向右移动标签页"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:77
+msgctxt "key"
+msgid "Alt+1 … Alt+0"
+msgstr "Alt+1 … Alt+0"
+
+#: data/programme.txt:77
+msgid "Switch to tab 1 … 10"
+msgstr "切换到标签页 1 … 10"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:78
+msgctxt "key"
+msgid "F1"
+msgstr "F1"
+
+#: data/programme.txt:78
+msgid "Online Help"
+msgstr "在线帮助"
+
+#. TRANSLATORS: Programmname als Überschrift der Seite Programme
+#: data/programme.txt:80
+msgid "Querencia Terminal"
+msgstr "Querencia 终端"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:81
+msgctxt "key"
+msgid "Ctrl+Shift+T"
+msgstr "Ctrl+Shift+T"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:82
+msgctxt "key"
+msgid "Ctrl+Shift+W"
+msgstr "Ctrl+Shift+W"
+
+#: data/programme.txt:82 data/programme.txt:87
+msgid "Close tab"
+msgstr "关闭标签页"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:83
+msgctxt "key"
+msgid "Ctrl+Shift+Q"
+msgstr "Ctrl+Shift+Q"
+
+#: data/programme.txt:83
+msgid "Close window"
+msgstr "关闭窗口"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:85
+msgctxt "key"
+msgid "Ctrl+Shift+Page Up / Ctrl+Shift+Page Down"
+msgstr "Ctrl+Shift+Page Up / Ctrl+Shift+Page Down"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:86
+msgctxt "key"
+msgid "Alt+1 … Alt+9"
+msgstr "Alt+1 … Alt+9"
+
+#: data/programme.txt:86
+msgid "Switch to tab 1 … 9"
+msgstr "切换到标签页 1 … 9"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:87
+msgctxt "key"
+msgid "Middle-click on a tab"
+msgstr "在标签页上单击鼠标中键"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:88
+msgctxt "key"
+msgid "Double-click on the empty tab bar"
+msgstr "双击标签栏空白处"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:89
+msgctxt "key"
+msgid "Ctrl+Shift+C"
+msgstr "Ctrl+Shift+C"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:90
+msgctxt "key"
+msgid "Ctrl+Shift+V / Shift+Insert"
+msgstr "Ctrl+Shift+V / Shift+Insert"
+
+#. TRANSLATORS: Programmname als Überschrift der Seite Programme
+#: data/programme.txt:93
+msgid "Text Editor"
+msgstr "文本编辑器"
+
+#: data/programme.txt:94
+msgid "New Document"
+msgstr "新建文档"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:96 data/programme.txt:127
+msgctxt "key"
+msgid "Ctrl+S"
+msgstr "Ctrl+S"
+
+#: data/programme.txt:96 data/programme.txt:127
+msgid "Save"
+msgstr "保存"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:97
+msgctxt "key"
+msgid "Ctrl+Shift+S"
+msgstr "Ctrl+Shift+S"
+
+#: data/programme.txt:97
+msgid "Save As"
+msgstr "另存为"
+
+#: data/programme.txt:98
+msgid "Close Document"
+msgstr "关闭文档"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:99 data/programme.txt:113 data/programme.txt:143
+msgctxt "key"
+msgid "Ctrl+Q"
+msgstr "Ctrl+Q"
+
+#: data/programme.txt:99 data/programme.txt:113 data/programme.txt:143
+msgid "Quit"
+msgstr "退出"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:100 data/programme.txt:130
+msgctxt "key"
+msgid "Ctrl+Z"
+msgstr "Ctrl+Z"
+
+#: data/programme.txt:100 data/programme.txt:130
+msgid "Undo"
+msgstr "撤销"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:101
+msgctxt "key"
+msgid "Ctrl+Shift+Z"
+msgstr "Ctrl+Shift+Z"
+
+#: data/programme.txt:101 data/programme.txt:131
+msgid "Redo"
+msgstr "重做"
+
+#: data/programme.txt:103
+msgid "Search"
+msgstr "搜索"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:104
+msgctxt "key"
+msgid "Ctrl+G / Ctrl+Shift+G"
+msgstr "Ctrl+G / Ctrl+Shift+G"
+
+#: data/programme.txt:104
+msgid "Find Next / Find Previous"
+msgstr "查找下一个 / 查找上一个"
+
+#: data/programme.txt:105
+msgid "Replace"
+msgstr "替换"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:106
+msgctxt "key"
+msgid "Ctrl+I"
+msgstr "Ctrl+I"
+
+#: data/programme.txt:106
+msgid "Go to Line"
+msgstr "转到行"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:107
+msgctxt "key"
+msgid "Ctrl+Alt+Page Up / Ctrl+Alt+Page Down"
+msgstr "Ctrl+Alt+Page Up / Ctrl+Alt+Page Down"
+
+#: data/programme.txt:107
+msgid "Previous / next document"
+msgstr "上一个 / 下一个文档"
+
+#. TRANSLATORS: Programmname als Überschrift der Seite Programme
+#: data/programme.txt:109
+msgid "Image Viewer"
+msgstr "图像查看器"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:111
+msgctxt "key"
+msgid "Alt+Enter"
+msgstr "Alt+Enter"
+
+#: data/programme.txt:111
+msgid "Image Properties"
+msgstr "图像属性"
+
+#: data/programme.txt:112 data/programme.txt:129 data/programme.txt:152
+msgid "Close"
+msgstr "关闭"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:114
+msgctxt "key"
+msgid "Ctrl+R / Ctrl+Shift+R"
+msgstr "Ctrl+R / Ctrl+Shift+R"
+
+#: data/programme.txt:114
+msgid "Rotate right / left"
+msgstr "向右 / 向左旋转"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:115
+msgctxt "key"
+msgid "+ / -"
+msgstr "+ / -"
+
+#: data/programme.txt:115
+msgid "Zoom In / Zoom Out"
+msgstr "放大 / 缩小"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:116
+msgctxt "key"
+msgid "Ctrl+0 / 1"
+msgstr "Ctrl+0 / 1"
+
+#: data/programme.txt:116
+msgid "Original Size"
+msgstr "原始大小"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:117
+msgctxt "key"
+msgid "F"
+msgstr "F"
+
+#: data/programme.txt:117
+msgid "Fit to Window"
+msgstr "适应窗口"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:118
+msgctxt "key"
+msgid "F11"
+msgstr "F11"
+
+#: data/programme.txt:118
+msgid "Fullscreen"
+msgstr "全屏"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:119
+msgctxt "key"
+msgid "F5"
+msgstr "F5"
+
+#: data/programme.txt:119
+msgid "Slideshow"
+msgstr "幻灯片放映"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:120
+msgctxt "key"
+msgid "← / →"
+msgstr "← / →"
+
+#: data/programme.txt:120
+msgid "Previous / next image"
+msgstr "上一张 / 下一张图像"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:121
+msgctxt "key"
+msgid "Home / End"
+msgstr "Home / End"
+
+#: data/programme.txt:121
+msgid "First / last image"
+msgstr "第一张 / 最后一张图像"
+
+#: data/programme.txt:124
+msgid "Take a screenshot (screen, window or area)"
+msgstr "截图（屏幕、窗口或区域）"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:125
+msgctxt "key"
+msgid "Alt+Print"
+msgstr "Alt+Print"
+
+#: data/programme.txt:126
+msgid "New screenshot (in the editing window)"
+msgstr "新建截图（在编辑窗口中）"
+
+#: data/programme.txt:128
+msgid "Copy to Clipboard"
+msgstr "复制到剪贴板"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:129
+msgctxt "key"
+msgid "Ctrl+W / Ctrl+Q"
+msgstr "Ctrl+W / Ctrl+Q"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:131
+msgctxt "key"
+msgid "Ctrl+Shift+Z / Ctrl+Y"
+msgstr "Ctrl+Shift+Z / Ctrl+Y"
+
+#: data/programme.txt:132
+msgid "Cancel the capture or the tool"
+msgstr "取消截图或退出当前工具"
+
+#. TRANSLATORS: Programmname als Überschrift der Seite Programme
+#: data/programme.txt:134
+msgid "Calculator"
+msgstr "计算器"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:135
+msgctxt "key"
+msgid "0 … 9 / ,"
+msgstr "0 … 9 / ,"
+
+#: data/programme.txt:135
+msgid "Digits and decimal separator"
+msgstr "数字和小数分隔符"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:136
+msgctxt "key"
+msgid "+ - * / %"
+msgstr "+ - * / %"
+
+#: data/programme.txt:136
+msgid "Operators and percent"
+msgstr "运算符和百分号"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:137
+msgctxt "key"
+msgid "Enter / ="
+msgstr "Enter / ="
+
+#: data/programme.txt:137
+msgid "Result"
+msgstr "结果"
+
+#: data/programme.txt:138
+msgid "Delete the last digit"
+msgstr "删除最后一位数字"
+
+#: data/programme.txt:139
+msgid "Clear entry (C)"
+msgstr "清除当前输入（C）"
+
+#: data/programme.txt:140
+msgid "Clear all (AC)"
+msgstr "全部清除（AC）"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:141
+msgctxt "key"
+msgid "S / Q / R / V"
+msgstr "S / Q / R / V"
+
+#: data/programme.txt:141
+msgid "Square root / square / reciprocal / sign"
+msgstr "平方根 / 平方 / 倒数 / 正负号"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:142
+msgctxt "key"
+msgid "Ctrl+C / Ctrl+V"
+msgstr "Ctrl+C / Ctrl+V"
+
+#: data/programme.txt:142
+msgid "Copy / Paste"
+msgstr "复制 / 粘贴"
+
+#. TRANSLATORS: Programmname als Überschrift der Seite Programme
+#: data/programme.txt:145
+msgid "Search for Files"
+msgstr "查找文件"
+
+#: data/programme.txt:146
+msgid "Move the match to the trash"
+msgstr "将匹配项移到回收站"
+
+#: data/programme.txt:147
+msgid "Copy path"
+msgstr "复制路径"
+
+#: data/programme.txt:149
+msgid "Cancel search"
+msgstr "取消搜索"
+
+#. TRANSLATORS: Programmname als Überschrift der Seite Programme
+#: data/programme.txt:151
+msgid "Keyboard Shortcuts (this window)"
+msgstr "键盘快捷键（此窗口）"
+
+#. TRANSLATORS: Tasten wie auf der Tastatur der Sprache (Strg/Ctrl, Umschalt/Maiusc/Mayús/Maj …); „+“, „ / “ und „ … “ bleiben
+#: data/programme.txt:152
+msgctxt "key"
+msgid "Esc / Ctrl+W"
+msgstr "Esc / Ctrl+W"

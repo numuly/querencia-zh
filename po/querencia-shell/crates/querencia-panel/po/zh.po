@@ -1,0 +1,667 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-panel\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/about.rs:70
+#, no-c-format
+msgid "Panel {version}"
+msgstr "面板 {version}"
+
+#: src/about.rs:71
+msgid "A classic desktop in the style of GNOME 2 for Wayland and labwc"
+msgstr "面向 Wayland 和 labwc 的经典 GNOME 2 风格桌面"
+
+#: src/about.rs:73
+#, no-c-format
+msgid "License: {license}"
+msgstr "许可证：{license}"
+
+#: src/about.rs:135 src/system_menu.rs:166
+msgid "About Querencia"
+msgstr "关于 Querencia"
+
+#: src/about.rs:176 src/add_dialog.rs:171 src/app_chooser.rs:132
+#: src/network_dialogs.rs:91 src/network_dialogs.rs:198
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#. TRANSLATORS: region of the panel where a new item goes
+#: src/add_dialog.rs:46
+msgid "Left"
+msgstr "左侧"
+
+#. TRANSLATORS: region of the panel where a new item goes
+#: src/add_dialog.rs:48
+msgid "Center"
+msgstr "中间"
+
+#. TRANSLATORS: region of the panel where a new item goes
+#: src/add_dialog.rs:50
+msgid "Right"
+msgstr "右侧"
+
+#: src/add_dialog.rs:125
+msgid "Add to Panel"
+msgstr "添加到面板"
+
+#. TRANSLATORS: mnemonics of this dialog: this label, _Close, _Add, For_ward and _Region must differ
+#: src/add_dialog.rs:134
+msgid "_Find an item to add to the panel:"
+msgstr "查找要添加到面板的项目(_F)："
+
+#: src/add_dialog.rs:177 src/app_chooser.rs:133
+msgid "_Add"
+msgstr "添加(_A)"
+
+#: src/add_dialog.rs:179
+msgid "Add the selected item to the panel"
+msgstr "将所选项目添加到面板"
+
+#: src/add_dialog.rs:182
+msgid "For_ward"
+msgstr "下一步(_W)"
+
+#: src/add_dialog.rs:184
+msgid "Choose an application for the launcher"
+msgstr "为启动器选择应用程序"
+
+#: src/add_dialog.rs:191
+msgid "Region of the panel the item goes to"
+msgstr "该项目要放入的面板区域"
+
+#: src/add_dialog.rs:193
+msgid "_Region:"
+msgstr "区域(_R)："
+
+#: src/add_dialog.rs:285
+msgid "There is only one of this item, and it is already in a panel"
+msgstr "此项目只能有一个，且已在某个面板中"
+
+#: src/add_dialog.rs:329
+#, no-c-format
+msgid "The item could not be added: {err}"
+msgstr "无法添加该项目：{err}"
+
+#. TRANSLATORS: mnemonics of this page: this label, _Back, _Close and _Add must differ
+#: src/app_chooser.rs:102
+msgid "_Select an application whose launcher is added to the panel:"
+msgstr "选择要将启动器添加到面板的应用程序(_S)："
+
+#: src/app_chooser.rs:131
+msgid "_Back"
+msgstr "后退(_B)"
+
+#: src/app_chooser.rs:135
+msgid "Add a launcher for the selected application"
+msgstr "为所选应用程序添加启动器"
+
+#: src/app_chooser.rs:173
+#, no-c-format
+msgid "The launcher could not be added: {err}"
+msgstr "无法添加启动器：{err}"
+
+#: src/app_menu.rs:34 src/applets.rs:80
+msgid "Applications"
+msgstr "应用程序"
+
+#: src/app_menu.rs:227
+msgid "No Applications"
+msgstr "无应用程序"
+
+#: src/applets.rs:81
+msgid "Menu of the installed applications"
+msgstr "已安装应用程序的菜单"
+
+#. TRANSLATORS: the second main menu of the top panel, as in GNOME 2
+#: src/applets.rs:95 src/places_menu.rs:165
+msgid "Places"
+msgstr "位置"
+
+#: src/applets.rs:96
+msgid "Home folder and user folders"
+msgstr "主目录和用户文件夹"
+
+#. TRANSLATORS: the third main menu of the top panel, as in GNOME 2
+#: src/applets.rs:109 src/system_menu.rs:42
+msgid "System"
+msgstr "系统"
+
+#: src/applets.rs:110
+msgid "Preferences and administration"
+msgstr "首选项与管理"
+
+#: src/applets.rs:123
+msgid "Window List"
+msgstr "窗口列表"
+
+#: src/applets.rs:124
+msgid "Buttons for all open windows"
+msgstr "所有打开窗口的按钮"
+
+#: src/applets.rs:137
+msgid "Workspace Switcher"
+msgstr "工作区切换器"
+
+#: src/applets.rs:138
+msgid "Switch between workspaces"
+msgstr "在工作区之间切换"
+
+#: src/applets.rs:151
+msgid "Clock"
+msgstr "时钟"
+
+#: src/applets.rs:152
+msgid "Date and time"
+msgstr "日期和时间"
+
+#: src/applets.rs:165
+msgid "Application Launcher…"
+msgstr "应用程序启动器…"
+
+#: src/applets.rs:166
+msgid "Copy a launcher from the applications menu"
+msgstr "从应用程序菜单复制启动器"
+
+#: src/applets.rs:186
+msgid "Volume"
+msgstr "音量"
+
+#: src/applets.rs:187
+msgid "Change the volume and mute"
+msgstr "调节音量与静音"
+
+#: src/applets.rs:207 src/network_dialogs.rs:80 src/places_menu.rs:54
+msgid "Network"
+msgstr "网络"
+
+#: src/applets.rs:208
+msgid "Show and choose network connections"
+msgstr "显示并选择网络连接"
+
+#: src/applets.rs:224 src/arbeitsflaeche_zeigen.rs:170
+msgid "Show Desktop"
+msgstr "显示桌面"
+
+#: src/applets.rs:225
+msgid "Minimize and restore all windows"
+msgstr "最小化和恢复所有窗口"
+
+#: src/applets.rs:240
+msgid "Notifications"
+msgstr "通知"
+
+#: src/applets.rs:241
+msgid "Unread notifications, opens the notification center"
+msgstr "未读通知，打开通知中心"
+
+#: src/applets.rs:258
+msgid "Notification Area"
+msgstr "通知区域"
+
+#: src/applets.rs:259
+msgid "Status icons of running programs"
+msgstr "运行中程序的状态图标"
+
+#: src/apps.rs:62
+msgid "Accessories"
+msgstr "附件"
+
+#: src/apps.rs:63
+msgid "Education"
+msgstr "教育"
+
+#: src/apps.rs:64
+msgid "Games"
+msgstr "游戏"
+
+#: src/apps.rs:65
+msgid "Graphics"
+msgstr "图形"
+
+#: src/apps.rs:66
+msgid "Internet"
+msgstr "互联网"
+
+#: src/apps.rs:67
+msgid "Office"
+msgstr "办公"
+
+#: src/apps.rs:68
+msgid "Programming"
+msgstr "编程"
+
+#: src/apps.rs:69
+msgid "Sound & Video"
+msgstr "声音和视频"
+
+#: src/apps.rs:70
+msgid "System Tools"
+msgstr "系统工具"
+
+#: src/apps.rs:71
+msgid "Universal Access"
+msgstr "辅助功能"
+
+#: src/apps.rs:72
+msgid "Other"
+msgstr "其他"
+
+#: src/apps.rs:88
+msgid "Preferences"
+msgstr "首选项"
+
+#: src/apps.rs:89
+msgid "Administration"
+msgstr "管理"
+
+#: src/arbeitsflaeche_zeigen.rs:168
+msgid "Restore Windows"
+msgstr "恢复窗口"
+
+#. TRANSLATORS: format of the panel clock (glib::DateTime::format, i.e. strftime); day and month names come from the time locale
+#: src/clock.rs:64
+msgid "%a %b %e, %l:%M %p"
+msgstr "%a %b %e, %l:%M %p"
+
+#: src/glocke.rs:98
+msgid "Notification center not available"
+msgstr "通知中心不可用"
+
+#: src/glocke.rs:104
+msgid "No unread notifications"
+msgstr "没有未读通知"
+
+#: src/glocke.rs:105 src/i18n.rs:184
+#, no-c-format
+msgid "{n} unread notification"
+msgid_plural "{n} unread notifications"
+msgstr[0] "{n} 条未读通知"
+
+#: src/glocke.rs:114
+msgid "“Do Not Disturb” is on"
+msgstr "“勿扰模式”已开启"
+
+#: src/glocke.rs:199
+msgid "_Do Not Disturb"
+msgstr "勿扰模式(_D)"
+
+#: src/glocke.rs:203
+msgid "_Mark All as Read"
+msgstr "全部标为已读(_M)"
+
+#: src/glocke.rs:208 src/infobereich/mod.rs:71 src/network_applet.rs:105
+#: src/panel_menu.rs:151 src/panel_menu.rs:161 src/volume_applet.rs:69
+msgid "Remove From Panel"
+msgstr "从面板移除"
+
+#: src/i18n.rs:193 src/workspace_switcher.rs:256
+#, no-c-format
+msgid "Workspace {number}"
+msgstr "工作区 {number}"
+
+#: src/launcher.rs:70
+#, no-c-format
+msgid "Application not found: {app}"
+msgstr "未找到应用程序：{app}"
+
+#: src/network_applet.rs:76
+msgid "_Network Settings…"
+msgstr "网络设置(_N)…"
+
+#: src/network_applet.rs:78
+msgid "Network Settings (not available yet)"
+msgstr "网络设置（尚不可用）"
+
+#: src/network_applet.rs:86
+msgid "_Wireless Enabled"
+msgstr "无线已启用(_W)"
+
+#: src/network_applet.rs:90
+msgid "_Airplane Mode"
+msgstr "飞行模式(_A)"
+
+#: src/network_applet.rs:95
+msgid "Connection _Information…"
+msgstr "连接信息(_I)…"
+
+#: src/network_applet.rs:200
+msgid "Reading network…"
+msgstr "正在读取网络…"
+
+#: src/network_applet.rs:203
+msgid "No network service"
+msgstr "无网络服务"
+
+#: src/network_applet.rs:214
+msgid "Networking is disabled"
+msgstr "网络已禁用"
+
+#: src/network_applet.rs:231
+#, no-c-format
+msgid "Wired Network ({interface})"
+msgstr "有线网络（{interface}）"
+
+#: src/network_applet.rs:236 src/network_applet.rs:1006
+msgid "Wired Network"
+msgstr "有线网络"
+
+#: src/network_applet.rs:252 src/network_applet.rs:376
+#: src/network_applet.rs:1009
+msgid "Disconnect"
+msgstr "断开连接"
+
+#: src/network_applet.rs:259
+msgid "Connecting…"
+msgstr "正在连接…"
+
+#: src/network_applet.rs:262
+msgid "Connect"
+msgstr "连接"
+
+#: src/network_applet.rs:274
+#, no-c-format
+msgid "Wireless Networks ({interface})"
+msgstr "无线网络（{interface}）"
+
+#: src/network_applet.rs:279
+msgid "Wireless Networks"
+msgstr "无线网络"
+
+#: src/network_applet.rs:282
+msgid "Airplane mode is on"
+msgstr "飞行模式已开启"
+
+#: src/network_applet.rs:286
+msgid "Wireless is disabled"
+msgstr "无线功能已禁用"
+
+#: src/network_applet.rs:290
+msgid "Wireless is disabled by a hardware switch"
+msgstr "无线已被硬件开关禁用"
+
+#: src/network_applet.rs:334
+msgid "No networks found"
+msgstr "未找到网络"
+
+#: src/network_applet.rs:347
+msgid "connecting…"
+msgstr "正在连接…"
+
+#: src/network_applet.rs:350
+#, no-c-format
+msgid "{security} – not supported"
+msgstr "{security} – 不支持"
+
+#: src/network_applet.rs:370
+msgid "More Networks…"
+msgstr "更多网络…"
+
+#: src/network_applet.rs:381 src/network_applet.rs:1185
+msgid "Connect to Hidden Network…"
+msgstr "连接到隐藏网络…"
+
+#: src/network_applet.rs:391 src/network_dialogs.rs:156
+msgid "No network device"
+msgstr "无网络设备"
+
+#: src/network_applet.rs:398 src/network_applet.rs:1187
+msgid "Wireless Enabled"
+msgstr "无线已启用"
+
+#: src/network_applet.rs:405 src/network_applet.rs:472
+#: src/network_applet.rs:1016
+msgid "Airplane Mode"
+msgstr "飞行模式"
+
+#: src/network_applet.rs:411 src/network_applet.rs:1138
+#: src/network_applet.rs:1190
+msgid "Connection Information…"
+msgstr "连接信息…"
+
+#: src/network_applet.rs:458 src/network_applet.rs:1013
+msgid "Wireless"
+msgstr "无线"
+
+#: src/network_applet.rs:932
+msgid "Secured"
+msgstr "已加密"
+
+#: src/network_applet.rs:980 src/network_dialogs.rs:488
+#, no-c-format
+msgid "Wireless network “{ssid}”"
+msgstr "无线网络“{ssid}”"
+
+#: src/network_dialogs.rs:71
+#, no-c-format
+msgid "{what}: That did not work."
+msgstr "{what}：操作未成功。"
+
+#: src/network_dialogs.rs:165
+#, no-c-format
+msgid "Wired ({interface})"
+msgstr "有线（{interface}）"
+
+#. TRANSLATORS: tab of a device in “Connection Information”
+#: src/network_dialogs.rs:168
+#, no-c-format
+msgid "Wireless ({interface})"
+msgstr "无线网络（{interface}）"
+
+#: src/network_dialogs.rs:190
+msgid "Connection Information"
+msgstr "连接信息"
+
+#: src/network_dialogs.rs:233
+#, no-c-format
+msgid ""
+"The password for the wireless network “{ssid}” was not accepted. Please "
+"enter it again."
+msgstr "无线网络“{ssid}”的密码未被接受，请重新输入。"
+
+#: src/network_dialogs.rs:238
+#, no-c-format
+msgid "The wireless network “{ssid}” needs a password."
+msgstr "无线网络“{ssid}”需要密码。"
+
+#: src/network_dialogs.rs:253
+msgid "Sho_w password"
+msgstr "显示密码(_W)"
+
+#: src/network_dialogs.rs:266
+msgid "Wireless Password"
+msgstr "无线密码"
+
+#: src/network_dialogs.rs:271
+msgid "Wireless Network Authentication"
+msgstr "无线网络认证"
+
+#: src/network_dialogs.rs:280
+#, no-c-format
+msgid "Security: {security}"
+msgstr "安全：{security}"
+
+#: src/network_dialogs.rs:288 src/network_dialogs.rs:411
+msgid "_Password:"
+msgstr "密码(_P)："
+
+#: src/network_dialogs.rs:294 src/network_dialogs.rs:422 src/session.rs:148
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: src/network_dialogs.rs:295 src/network_dialogs.rs:423
+msgid "C_onnect"
+msgstr "连接(_O)"
+
+#: src/network_dialogs.rs:387
+msgid "Connect to Hidden Network"
+msgstr "连接到隐藏网络"
+
+#: src/network_dialogs.rs:389
+msgid ""
+"Enter the name and security of the wireless network that does not send its "
+"name."
+msgstr "输入不广播名称的无线网络的名称和安全类型。"
+
+#. TRANSLATORS: mnemonics of this dialog: _Network name, _Security, _Password, Sho_w password, _Cancel and C_onnect must differ
+#: src/network_dialogs.rs:409
+msgid "_Network name (SSID):"
+msgstr "网络名称（SSID）(_N)："
+
+#: src/network_dialogs.rs:410
+msgid "_Security:"
+msgstr "安全(_S)："
+
+#: src/panel_menu.rs:81
+msgid "Move _Left"
+msgstr "向左移动(_L)"
+
+#: src/panel_menu.rs:82
+msgid "Move _Right"
+msgstr "向右移动(_R)"
+
+#: src/panel_menu.rs:83
+msgid "To the Left _Edge"
+msgstr "到左边缘(_E)"
+
+#: src/panel_menu.rs:84
+msgid "To the Right E_dge"
+msgstr "到右边缘(_D)"
+
+#: src/panel_menu.rs:97
+msgid "_Move"
+msgstr "移动(_M)"
+
+#: src/panel_menu.rs:135
+msgid "Add to Panel…"
+msgstr "添加到面板…"
+
+#: src/panel_menu.rs:147
+msgid "Launch"
+msgstr "启动"
+
+#: src/panel_menu.rs:193
+msgid "The panel no longer exists"
+msgstr "面板已不存在"
+
+#: src/panel_menu.rs:506
+#, no-c-format
+msgid "{applet} needs no application ({app})"
+msgstr "{applet} 无需应用程序（{app}）"
+
+#: src/panel_menu.rs:524
+#, no-c-format
+msgid "saved, but not shown: unknown applet type {applet}"
+msgstr "已保存，但未显示：未知小程序类型 {applet}"
+
+#: src/panel_menu.rs:592
+msgid "saved, but not shown in this panel"
+msgstr "已保存，但未在此面板中显示"
+
+#: src/places_menu.rs:46
+msgid "Home Folder"
+msgstr "主目录"
+
+#: src/places_menu.rs:47
+msgid "Desktop"
+msgstr "桌面"
+
+#: src/places_menu.rs:48
+msgid "Documents"
+msgstr "文档"
+
+#: src/places_menu.rs:49
+msgid "Music"
+msgstr "音乐"
+
+#: src/places_menu.rs:50
+msgid "Pictures"
+msgstr "图片"
+
+#: src/places_menu.rs:51
+msgid "Videos"
+msgstr "视频"
+
+#: src/places_menu.rs:52
+msgid "Downloads"
+msgstr "下载"
+
+#: src/places_menu.rs:53
+msgid "Computer"
+msgstr "计算机"
+
+#: src/places_menu.rs:55
+msgid "Trash"
+msgstr "回收站"
+
+#: src/places_menu.rs:262
+msgid "No file manager installed"
+msgstr "未安装文件管理器"
+
+#: src/session.rs:110
+msgid "Log Out"
+msgstr "注销"
+
+#: src/session.rs:127
+msgid "Are you sure you want to log out?"
+msgstr "确定要注销吗？"
+
+#: src/session.rs:133
+msgid ""
+"All applications of this session will be closed. Anything not saved there "
+"will be lost."
+msgstr "此会话中的所有应用程序都将关闭。其中未保存的内容将会丢失。"
+
+#: src/session.rs:154
+msgid "_Log Out"
+msgstr "注销(_L)"
+
+#: src/system_menu.rs:170
+msgid "Online Help"
+msgstr "在线帮助"
+
+#: src/system_menu.rs:171
+msgid "Report a Problem"
+msgstr "报告问题"
+
+#: src/system_menu.rs:182
+msgid "Lock Screen"
+msgstr "锁定屏幕"
+
+#: src/system_menu.rs:187
+msgid "Log Out…"
+msgstr "注销…"
+
+#: src/system_menu.rs:191
+msgid "Shut Down…"
+msgstr "关机…"
+
+#: src/volume_applet.rs:60
+msgid "_Mute"
+msgstr "静音(_M)"
+
+#: src/volume_applet.rs:64
+msgid "_Open Volume Control…"
+msgstr "打开音量控制(_O)…"
+
+#: src/volume_applet.rs:279
+msgid "Mute"
+msgstr "静音"
+
+#: src/window_list.rs:215
+msgid "Untitled window"
+msgstr "未命名窗口"
+
+#: src/window_list.rs:223
+#, no-c-format
+msgid "{title} (minimized)"
+msgstr "{title}（已最小化）"

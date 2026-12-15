@@ -1,0 +1,320 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-terminal\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#: data/org.querencia.Terminal.desktop.in:11
+msgid "Querencia Terminal"
+msgstr "Querencia 终端"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel GenericName
+#. TRANSLATORS: Reitertitel, solange die Shell keinen Titel setzt.
+#: data/org.querencia.Terminal.desktop.in:12 src/tabs.rs:203
+msgid "Terminal"
+msgstr "终端"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Terminal.desktop.in:13
+msgid "Use the command line"
+msgstr "使用命令行"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Keywords (Liste, Einträge mit ; trennen und abschließen)
+#: data/org.querencia.Terminal.desktop.in:19
+msgid "Shell;Prompt;Command;Command Line;Terminal;"
+msgstr "Shell;提示符;命令;命令行;终端;"
+
+#. TRANSLATORS: Kontextmenü des Terminals. Die Zugriffstasten (_) der drei Zeilen müssen verschieden sein.
+#: src/context_menu.rs:80
+msgid "_Copy"
+msgstr "复制(_C)"
+
+#. TRANSLATORS: Kontextmenü des Terminals.
+#: src/context_menu.rs:82
+msgid "_Paste"
+msgstr "粘贴(_P)"
+
+#. TRANSLATORS: Kontextmenü des Terminals.
+#: src/context_menu.rs:84
+msgid "Select _All"
+msgstr "全选(_A)"
+
+#. TRANSLATORS: Kontextmenü und Menü „Datei“; die Zugriffstaste darf im Kontextmenü nicht mit Kopieren/Einfügen/Alles auswählen zusammenfallen.
+#: src/context_menu.rs:88
+msgid "New _Tab"
+msgstr "新建标签页(_T)"
+
+#. TRANSLATORS: Kontextmenü und Menü „Datei“ (wie „New _Tab“).
+#: src/context_menu.rs:90
+msgid "C_lose Tab"
+msgstr "关闭标签页(_L)"
+
+#. TRANSLATORS: Adresse der Online-Hilfe (Hilfe → Online-Hilfe); nur den Sprachteil ersetzen, deutsch https://querencialinux.org/de/docs/.
+#: src/dialogs.rs:31
+msgid "https://querencialinux.org/en/docs/"
+msgstr "https://querencialinux.org/en/docs/"
+
+#. TRANSLATORS: Nachfrage beim Schließen eines Reiters oder des Fensters mit nur einem Reiter.
+#: src/dialogs.rs:153
+msgid "Close this terminal?"
+msgstr "要关闭此终端吗？"
+
+#: src/dialogs.rs:154
+msgid ""
+"There is still a process running in this terminal. Closing the terminal will "
+"kill it."
+msgstr "此终端中仍有进程正在运行。关闭终端将终止该进程。"
+
+#. TRANSLATORS: Knopf der Nachfrage „Close this terminal?“.
+#: src/dialogs.rs:159
+msgid "C_lose Terminal"
+msgstr "关闭终端(_L)"
+
+#. TRANSLATORS: Nachfrage beim Schließen eines Fensters mit mehreren Reitern.
+#: src/dialogs.rs:164
+msgid "Close this window?"
+msgstr "要关闭此窗口吗？"
+
+#: src/dialogs.rs:165
+msgid ""
+"There are still processes running in some terminals in this window. Closing "
+"the window will kill all of them."
+msgstr "此窗口中的某些终端仍有进程正在运行。关闭窗口将终止所有这些进程。"
+
+#. TRANSLATORS: Knopf der Nachfrage „Close this window?“.
+#: src/dialogs.rs:170
+msgid "C_lose Window"
+msgstr "关闭窗口(_L)"
+
+#: src/dialogs.rs:186
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: src/dialogs.rs:224
+msgid "Keyboard Shortcuts"
+msgstr "键盘快捷键"
+
+#: src/dialogs.rs:236 src/dialogs.rs:300
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#. TRANSLATORS: Titel des Info-Fensters, {name} = „Querencia Terminal“.
+#: src/dialogs.rs:256
+#, no-c-format
+msgid "About {name}"
+msgstr "关于 {name}"
+
+#. TRANSLATORS: Info-Fenster, Entwicklungsstand unter Name und Version.
+#: src/dialogs.rs:270
+msgid "Alpha – not released for everyday use"
+msgstr "Alpha 版——尚未面向日常使用发布"
+
+#: src/dialogs.rs:271
+msgid ""
+"A terminal emulator for Querencia Desktop,\n"
+"modelled on GNOME Terminal 2.x."
+msgstr ""
+"Querencia Desktop 的终端模拟器，\n"
+"仿照 GNOME Terminal 2.x 设计。"
+
+#: src/dialogs.rs:288
+msgid "License: GNU GPL, version 3 or later"
+msgstr "许可证：GNU GPL，第 3 版或更高版本"
+
+#. TRANSLATORS: Info-Fenster, Urheberzeile; „contributors“ bleibt englisch wie im Lizenzkopf der Quellen.
+#: src/dialogs.rs:292
+msgid "© 2026 Querencia Desktop contributors"
+msgstr "© 2026 Querencia Desktop contributors"
+
+#. TRANSLATORS: Menüleiste. Die Zugriffstasten der fünf Menüs müssen verschieden sein.
+#: src/menus.rs:55
+msgid "_File"
+msgstr "文件(_F)"
+
+#: src/menus.rs:70
+msgid "Close _Window"
+msgstr "关闭窗口(_W)"
+
+#. TRANSLATORS: Menüleiste.
+#: src/menus.rs:79
+msgid "_Edit"
+msgstr "编辑(_E)"
+
+#. TRANSLATORS: Menüleiste.
+#: src/menus.rs:102
+msgid "_View"
+msgstr "视图(_V)"
+
+#. TRANSLATORS: Menü „Ansicht“, Häkchen: Reiterleiste auch mit nur einem Reiter zeigen.
+#: src/menus.rs:106
+msgid "Always Show _Tab Bar"
+msgstr "始终显示标签栏(_T)"
+
+#. TRANSLATORS: Menüleiste.
+#: src/menus.rs:113
+msgid "_Tabs"
+msgstr "标签页(_T)"
+
+#: src/menus.rs:118
+msgid "_Previous Tab"
+msgstr "上一个标签页(_P)"
+
+#: src/menus.rs:124
+msgid "_Next Tab"
+msgstr "下一个标签页(_N)"
+
+#: src/menus.rs:132
+msgid "Move Tab _Left"
+msgstr "将标签页向左移动(_L)"
+
+#: src/menus.rs:138
+msgid "Move Tab _Right"
+msgstr "将标签页向右移动(_R)"
+
+#. TRANSLATORS: Menüleiste.
+#: src/menus.rs:147
+msgid "_Help"
+msgstr "帮助(_H)"
+
+#. TRANSLATORS: Menü „Hilfe“, öffnet die Hilfeseiten auf querencialinux.org im Browser.
+#: src/menus.rs:152
+msgid "_Online Help"
+msgstr "在线帮助(_O)"
+
+#. TRANSLATORS: Menü „Hilfe“, öffnet die Kürzelübersicht.
+#: src/menus.rs:154
+msgid "_Keyboard Shortcuts"
+msgstr "键盘快捷键(_K)"
+
+#. TRANSLATORS: Menü „Hilfe“, öffnet die Meldestelle für Fehler im Browser.
+#: src/menus.rs:159
+msgid "_Report a Problem"
+msgstr "报告问题(_R)"
+
+#. TRANSLATORS: Menü „Hilfe“.
+#: src/menus.rs:163
+msgid "_About"
+msgstr "关于(_A)"
+
+#. TRANSLATORS: steht hinter „Error:“, daher klein und ohne Punkt.
+#: src/shell.rs:70
+msgid "no executable shell found"
+msgstr "找不到可执行的 shell"
+
+#. TRANSLATORS: {shell} ist der Pfad der Shell, {error} die Meldung von GLib; steht hinter „Error:“.
+#: src/shell.rs:106
+#, no-c-format
+msgid "{shell} could not be started: {error}"
+msgstr "{shell} 无法启动：{error}"
+
+#. TRANSLATORS: rot vor der Meldung im Terminal, z. B. „Error: no executable shell found“.
+#: src/shell.rs:134
+msgid "Error:"
+msgstr "错误："
+
+#. TRANSLATORS: Hilfe → Tastenkürzel, Tastennamen wie in der Kürzelübersicht von Querencia (Strg, Umschalt, Bild auf …).
+#: src/tabs.rs:255
+msgid "Ctrl+Shift+T"
+msgstr "Ctrl+Shift+T"
+
+#. TRANSLATORS: Hilfe → Tastenkürzel, Tastennamen wie in der Kürzelübersicht von Querencia (Strg, Umschalt, Bild auf …).
+#: src/tabs.rs:255 src/tabs.rs:270
+msgid "New tab"
+msgstr "新建标签页"
+
+#: src/tabs.rs:256
+msgid "Ctrl+Shift+W"
+msgstr "Ctrl+Shift+W"
+
+#: src/tabs.rs:256 src/tabs.rs:269
+msgid "Close tab"
+msgstr "关闭标签页"
+
+#: src/tabs.rs:257
+msgid "Ctrl+Shift+Q"
+msgstr "Ctrl+Shift+Q"
+
+#: src/tabs.rs:257
+msgid "Close window"
+msgstr "关闭窗口"
+
+#: src/tabs.rs:258
+msgid "Ctrl+Page Up"
+msgstr "Ctrl+Page Up"
+
+#: src/tabs.rs:258
+msgid "Previous tab"
+msgstr "上一个标签页"
+
+#: src/tabs.rs:259
+msgid "Ctrl+Page Down"
+msgstr "Ctrl+Page Down"
+
+#: src/tabs.rs:259
+msgid "Next tab"
+msgstr "下一个标签页"
+
+#: src/tabs.rs:261
+msgid "Ctrl+Shift+Page Up"
+msgstr "Ctrl+Shift+Page Up"
+
+#: src/tabs.rs:262
+msgid "Move tab to the left"
+msgstr "将标签页向左移动"
+
+#: src/tabs.rs:265
+msgid "Ctrl+Shift+Page Down"
+msgstr "Ctrl+Shift+Page Down"
+
+#: src/tabs.rs:266
+msgid "Move tab to the right"
+msgstr "将标签页向右移动"
+
+#: src/tabs.rs:268
+msgid "Alt+1 … Alt+9"
+msgstr "Alt+1 … Alt+9"
+
+#: src/tabs.rs:268
+msgid "Switch to tab 1 … 9"
+msgstr "切换到标签页 1 … 9"
+
+#: src/tabs.rs:269
+msgid "Middle click on a tab"
+msgstr "在标签页上单击鼠标中键"
+
+#: src/tabs.rs:270
+msgid "Double click on the tab bar"
+msgstr "双击标签栏"
+
+#: src/tabs.rs:271
+msgid "Ctrl+Shift+C"
+msgstr "Ctrl+Shift+C"
+
+#: src/tabs.rs:271
+msgid "Copy"
+msgstr "复制"
+
+#: src/tabs.rs:272
+msgid "Ctrl+Shift+V / Shift+Insert"
+msgstr "Ctrl+Shift+V / Shift+Insert"
+
+#: src/tabs.rs:272
+msgid "Paste"
+msgstr "粘贴"
+
+#: src/tabs.rs:273
+msgid "Menu / Shift+F10"
+msgstr "Menu / Shift+F10"
+
+#: src/tabs.rs:273
+msgid "Context menu"
+msgstr "上下文菜单"

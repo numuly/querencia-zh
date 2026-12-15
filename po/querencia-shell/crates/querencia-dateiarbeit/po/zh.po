@@ -1,0 +1,351 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-dateiarbeit\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/auftraege.rs:100
+msgid "Error while copying."
+msgstr "复制时出错。"
+
+#: src/auftraege.rs:101
+msgid "Error while moving."
+msgstr "移动时出错。"
+
+#: src/auftraege.rs:102
+msgid "Error while creating links."
+msgstr "创建链接时出错。"
+
+#: src/auftraege.rs:103
+msgid "Not everything could be moved to the trash."
+msgstr "并非所有项目都能移到回收站。"
+
+#: src/auftraege.rs:104
+msgid "Not everything could be deleted."
+msgstr "并非所有项目都能删除。"
+
+#: src/auftraege.rs:105
+msgid "Not everything could be restored."
+msgstr "并非所有项目都能还原。"
+
+#: src/auftraege.rs:106
+msgid "The trash could not be emptied completely."
+msgstr "无法完全清空回收站。"
+
+#: src/auftraege.rs:107
+msgid "The folder could not be created."
+msgstr "无法创建文件夹。"
+
+#: src/auftraege.rs:108
+msgid "The document could not be created."
+msgstr "无法创建文档。"
+
+#: src/auftraege.rs:109
+msgid "The item could not be renamed."
+msgstr "无法重命名该项目。"
+
+#: src/auftraege.rs:331
+#, no-c-format
+msgid "{n} of {total} items was not copied:"
+msgid_plural "{n} of {total} items were not copied:"
+msgstr[0] "{total} 个项目中有 {n} 个未复制："
+
+#: src/auftraege.rs:337
+#, no-c-format
+msgid "{n} of {total} items was not moved:"
+msgid_plural "{n} of {total} items were not moved:"
+msgstr[0] "{total} 个项目中有 {n} 个未移动："
+
+#: src/auftraege.rs:343
+#, no-c-format
+msgid "{n} of {total} items was not moved to the trash:"
+msgid_plural "{n} of {total} items were not moved to the trash:"
+msgstr[0] "{total} 个项目中有 {n} 个未移到回收站："
+
+#: src/auftraege.rs:349
+#, no-c-format
+msgid "{n} of {total} items was not deleted:"
+msgid_plural "{n} of {total} items were not deleted:"
+msgstr[0] "{total} 个项目中有 {n} 个未删除："
+
+#: src/auftraege.rs:355
+#, no-c-format
+msgid "{n} of {total} items could not be deleted and is still in the trash:"
+msgid_plural ""
+"{n} of {total} items could not be deleted and are still in the trash:"
+msgstr[0] "{total} 个项目中有 {n} 个无法删除，仍位于回收站中："
+
+#: src/auftraege.rs:361
+#, no-c-format
+msgid "{n} of {total} items was not restored:"
+msgid_plural "{n} of {total} items were not restored:"
+msgstr[0] "{total} 个项目中有 {n} 个未还原："
+
+#: src/auftraege.rs:367
+#, no-c-format
+msgid "{n} of {total} items failed:"
+msgid_plural "{n} of {total} items failed:"
+msgstr[0] "{total} 个项目中有 {n} 个失败："
+
+#. TRANSLATORS: one line of the error list: file name and reason
+#: src/auftraege.rs:381
+#, no-c-format
+msgid "“{name}”: {why}"
+msgstr "“{name}”：{why}"
+
+#: src/auftraege.rs:387 src/laufwerke.rs:347
+#, no-c-format
+msgid "… and {n} more"
+msgid_plural "… and {n} more"
+msgstr[0] "…以及另外 {n} 个"
+
+#: src/auftraege/lauf.rs:126
+msgid "permission denied"
+msgstr "权限被拒绝"
+
+#: src/auftraege/lauf.rs:127 src/auftraege/lauf.rs:418
+#: src/auftraege/lauf.rs:841 src/auftraege/lauf.rs:1030
+msgid "no longer there"
+msgstr "已不存在"
+
+#: src/auftraege/lauf.rs:129 src/papierkorb/wiederherstellen.rs:75
+msgid "There is already an item with this name at the target."
+msgstr "目标位置已有同名项目。"
+
+#: src/auftraege/lauf.rs:131
+msgid "There is no space left at the target."
+msgstr "目标位置空间不足。"
+
+#: src/auftraege/lauf.rs:132
+msgid "The target is read-only."
+msgstr "目标位置为只读。"
+
+#: src/auftraege/lauf.rs:134 src/auftraege/lauf.rs:1036
+msgid "The name is not allowed at the target."
+msgstr "目标位置不允许使用该名称。"
+
+#: src/auftraege/lauf.rs:137
+msgid "There is no trash at this location."
+msgstr "此位置没有回收站。"
+
+#: src/auftraege/lauf.rs:144
+msgid "volume not reachable"
+msgstr "无法访问卷"
+
+#: src/auftraege/lauf.rs:331
+msgid "Trash"
+msgstr "回收站"
+
+#: src/auftraege/lauf.rs:345 src/auftraege/lauf.rs:379
+msgid "no target"
+msgstr "无目标"
+
+#: src/auftraege/lauf.rs:423
+msgid "A folder cannot be copied into itself."
+msgstr "无法将文件夹复制到自身中。"
+
+#: src/auftraege/lauf.rs:424
+msgid "A folder cannot be moved into itself."
+msgstr "无法将文件夹移动到自身中。"
+
+#: src/auftraege/lauf.rs:550
+msgid "A folder cannot be replaced by an item it contains."
+msgstr "不能用文件夹中包含的项目替换该文件夹。"
+
+#: src/auftraege/lauf.rs:699
+#, no-c-format
+msgid "copied, but the original remained: {why}"
+msgstr "已复制，但原项目仍保留：{why}"
+
+#. TRANSLATORS: digit group separator in "1.2 kB (1,234 bytes)"
+#: src/i18n.rs:106 src/typ.rs:114
+msgctxt "thousands separator"
+msgid ","
+msgstr ","
+
+#: src/laufwerke.rs:263
+msgid "Eject"
+msgstr "弹出"
+
+#: src/laufwerke.rs:264
+msgid "Unmount"
+msgstr "卸载"
+
+#: src/laufwerke.rs:279
+#, no-c-format
+msgid "“{name}” could not be ejected."
+msgstr "无法弹出“{name}”。"
+
+#: src/laufwerke.rs:280
+#, no-c-format
+msgid "“{name}” could not be unmounted."
+msgstr "无法卸载“{name}”。"
+
+#: src/laufwerke.rs:284
+msgid ""
+"The volume is still in use. Close all programs and windows that have files "
+"on this volume open, and try again."
+msgstr "卷仍在使用中。请关闭所有正在使用此卷上文件的程序和窗口，然后重试。"
+
+#: src/laufwerke.rs:289 src/laufwerke.rs:617
+msgid "You do not have the permissions for this volume."
+msgstr "您没有此卷的权限。"
+
+#: src/laufwerke.rs:292
+msgid "The volume is no longer mounted."
+msgstr "卷已不再挂载。"
+
+#: src/laufwerke.rs:334
+msgid "A program still has files on the volume open."
+msgstr "某个程序仍打开着此卷上的文件。"
+
+#: src/laufwerke.rs:336
+msgid "These programs still have files on the volume open:"
+msgstr "以下程序仍打开着此卷上的文件："
+
+#: src/laufwerke.rs:339
+#, no-c-format
+msgid "• {program} (process {pid})"
+msgstr "• {program}（进程 {pid}）"
+
+#: src/laufwerke.rs:353
+msgid ""
+"Close the programs, or eject the volume anyway. Unsaved data of these "
+"programs may be lost."
+msgstr "请关闭这些程序，或仍然弹出此卷。这些程序中未保存的数据可能会丢失。"
+
+#: src/laufwerke.rs:357
+msgid "Eject Anyway"
+msgstr "仍然弹出"
+
+#: src/laufwerke.rs:360
+msgid ""
+"Close the programs, or unmount the volume anyway. Unsaved data of these "
+"programs may be lost."
+msgstr "请关闭这些程序，或仍然卸载此卷。这些程序中未保存的数据可能会丢失。"
+
+#: src/laufwerke.rs:364
+msgid "Unmount Anyway"
+msgstr "仍然卸载"
+
+#: src/laufwerke.rs:370
+#, no-c-format
+msgid "The volume “{name}” is still in use."
+msgstr "卷“{name}”仍在使用中。"
+
+#: src/laufwerke.rs:372
+msgid "Cancel"
+msgstr "取消"
+
+#: src/laufwerke.rs:580
+msgid "The volume was mounted, but it has no mount point."
+msgstr "卷已挂载，但没有挂载点。"
+
+#: src/laufwerke.rs:613
+#, no-c-format
+msgid "“{name}” could not be mounted."
+msgstr "无法挂载“{name}”。"
+
+#: src/laufwerke.rs:619
+msgid "The volume is already mounted."
+msgstr "卷已挂载。"
+
+#. TRANSLATORS: name of a copy next to the original, e.g. "notes (copy).txt"
+#: src/namen.rs:46
+#, no-c-format
+msgid "{stem} (copy){ext}"
+msgstr "{stem} (副本){ext}"
+
+#. TRANSLATORS: the second, third … copy, e.g. "notes (copy 2).txt"
+#: src/namen.rs:52
+#, no-c-format
+msgid "{stem} (copy {n}){ext}"
+msgstr "{stem} (副本 {n}){ext}"
+
+#. TRANSLATORS: name of a symbolic link, as Nautilus 2.30 named it
+#: src/namen.rs:65
+#, no-c-format
+msgid "Link to {name}"
+msgstr "链接到 {name}"
+
+#: src/namen.rs:98
+msgid "The name cannot be empty."
+msgstr "名称不能为空。"
+
+#: src/namen.rs:99
+#, no-c-format
+msgid ""
+"The name “{name}” is not valid because it contains the character “/”. Please "
+"use a different name."
+msgstr "名称“{name}”无效，因为其中包含字符“/”。请使用其他名称。"
+
+#: src/namen.rs:104
+#, no-c-format
+msgid "“{name}” is not a valid file name. Please use a different name."
+msgstr "“{name}”不是有效的文件名。请使用其他名称。"
+
+#: src/namen.rs:108
+msgid "The name contains an invalid character."
+msgstr "名称包含无效字符。"
+
+#: src/papierkorb/wiederherstellen.rs:56
+msgid "The original location is invalid."
+msgstr "原始位置无效。"
+
+#: src/papierkorb/wiederherstellen.rs:57
+msgid "The original location is unavailable."
+msgstr "原始位置不可用。"
+
+#: src/papierkorb/wiederherstellen.rs:59
+msgid "It cannot be determined where this item was deleted from."
+msgstr "无法确定此项目是从何处删除的。"
+
+#: src/papierkorb/wiederherstellen.rs:61
+msgid ""
+"The volume of the trash cannot be determined because the mount table is "
+"unavailable."
+msgstr "由于挂载表不可用，无法确定回收站所在的卷。"
+
+#: src/papierkorb/wiederherstellen.rs:64
+msgid ""
+"The original location is outside the volume of the trash and cannot be "
+"restored."
+msgstr "原始位置在回收站所在卷之外，无法还原。"
+
+#: src/papierkorb/wiederherstellen.rs:67
+msgid ""
+"The original location crosses a bind mount or subvolume boundary and cannot "
+"be restored."
+msgstr "原始位置跨越绑定挂载或子卷边界，无法还原。"
+
+#: src/papierkorb/wiederherstellen.rs:70
+msgid "The original location must not be inside the trash."
+msgstr "原始位置不能在回收站内部。"
+
+#: src/papierkorb/wiederherstellen.rs:71
+msgid "The original folder no longer exists."
+msgstr "原始文件夹已不存在。"
+
+#: src/papierkorb/wiederherstellen.rs:72
+msgid ""
+"The original folder is a symbolic link; the item cannot be restored there."
+msgstr "原始文件夹是符号链接；无法将项目还原到那里。"
+
+#: src/papierkorb/wiederherstellen.rs:76
+msgid ""
+"The file system cannot restore without the risk of replacing data; copy the "
+"item instead."
+msgstr "文件系统无法在不冒覆盖数据风险的情况下还原；请改为复制该项目。"
+
+#: src/typ.rs:122
+#, no-c-format
+msgid "{size} ({bytes} bytes)"
+msgstr "{size}（{bytes} 字节）"

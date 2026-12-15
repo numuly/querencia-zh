@@ -1,0 +1,542 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-dokumente\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#. TRANSLATORS: Desktop-Datei, Schlüssel GenericName
+#: data/org.querencia.Dokumente.desktop.in:12
+#: data/org.querencia.Dokumente.desktop.in:13
+msgid "Document Viewer"
+msgstr "文档查看器"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Dokumente.desktop.in:14
+msgid "View PDF documents"
+msgstr "查看 PDF 文档"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Keywords (Liste, Einträge mit ; trennen und abschließen)
+#: data/org.querencia.Dokumente.desktop.in:21
+msgid "PDF;Document;Viewer;Reader;"
+msgstr "PDF;文档;查看器;阅读器;"
+
+#: src/dialogs.rs:107
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#: src/dialogs.rs:170
+msgid "Error"
+msgstr "错误"
+
+#: src/dialogs.rs:186
+msgid "Enter password"
+msgstr "输入密码"
+
+#: src/dialogs.rs:193
+msgid "Password required"
+msgstr "需要密码"
+
+#: src/dialogs.rs:196
+#, no-c-format
+msgid ""
+"The document “{name}” is locked and requires a password before it can be "
+"opened."
+msgstr "文档“{name}”已锁定，打开前需要输入密码。"
+
+#: src/dialogs.rs:203
+msgid "_Password:"
+msgstr "密码(_P)："
+
+#: src/dialogs.rs:216
+msgid "Password was incorrect. Please try again."
+msgstr "密码不正确，请重试。"
+
+#: src/dialogs.rs:231
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: src/dialogs.rs:232
+msgid "_Unlock Document"
+msgstr "解锁文档(_U)"
+
+#. TRANSLATORS: Adresse der Online-Hilfe; nur das Sprachkürzel anpassen (deutsch …/de/docs/).
+#: src/dialogs.rs:281
+msgid "https://querencialinux.org/en/docs/"
+msgstr "https://querencialinux.org/en/docs/"
+
+#. TRANSLATORS: Fenstertitel des Info-Dialogs; deutsch mit dem Eigennamen „Querencia Dokumente“, englisch mit dem Namen aus dem Anwendungsmenü.
+#: src/dialogs.rs:304
+msgid "About Document Viewer"
+msgstr "关于文档查看器"
+
+#. TRANSLATORS: Programmname und Version im Info-Dialog; deutsch „Querencia Dokumente {version}“.
+#: src/dialogs.rs:316
+#, no-c-format
+msgid "Document Viewer {version}"
+msgstr "文档查看器 {version}"
+
+#: src/dialogs.rs:324
+msgid ""
+"Classic document viewer for Querencia Desktop\n"
+"modelled on Evince 2.30.\n"
+"\n"
+"Documents are only displayed, never changed."
+msgstr ""
+"经典的 Querencia Desktop 文档查看器\n"
+"仿照 Evince 2.30 设计。\n"
+"\n"
+"文档仅用于显示，绝不会被修改。"
+
+#: src/dialogs.rs:329
+msgid "Alpha – not released for everyday use."
+msgstr "Alpha 版——尚未面向日常使用发布。"
+
+#: src/dialogs.rs:342
+msgid "License: GPL-3.0-or-later"
+msgstr "许可证：GPL-3.0-or-later"
+
+#: src/dialogs.rs:344
+msgid "PDF rendering: Poppler (GPL)"
+msgstr "PDF 渲染：Poppler (GPL)"
+
+#. TRANSLATORS: Dezimalzeichen in Dateigröße und Seitenmaß („2.9 kB“, „215.9 × 279.4 mm“)
+#: src/i18n.rs:79
+msgctxt "decimal separator"
+msgid "."
+msgstr "."
+
+#: src/i18n.rs:159 src/i18n.rs:160 src/properties.rs:71
+#, no-c-format
+msgid "{n} byte"
+msgid_plural "{n} bytes"
+msgstr[0] "{n} 字节"
+
+#: src/print.rs:118
+#, no-c-format
+msgid "Failed to print document “{name}”."
+msgstr "打印文档“{name}”失败。"
+
+#: src/print.rs:127
+msgid "Failed to print document."
+msgstr "打印文档失败。"
+
+#. TRANSLATORS: Papiergröße mit Formatname, z. B. „210 × 297 mm (A4)“
+#: src/properties.rs:48
+#, no-c-format
+msgid "{width} × {height} mm ({paper})"
+msgstr "{width} × {height} 毫米（{paper}）"
+
+#. TRANSLATORS: Papiergröße eines quer liegenden Normformats
+#: src/properties.rs:53
+#, no-c-format
+msgid "{width} × {height} mm ({paper}, landscape)"
+msgstr "{width} × {height} 毫米（{paper}，横向）"
+
+#: src/properties.rs:58
+#, no-c-format
+msgid "{width} × {height} mm"
+msgstr "{width} × {height} 毫米"
+
+#. TRANSLATORS: Datum und Uhrzeit, Format von g_date_time_format (%d Tag, %m Monat, %Y Jahr, %H:%M Uhrzeit)
+#: src/properties.rs:86
+msgid "%Y-%m-%d %H:%M"
+msgstr "%Y-%m-%d %H:%M"
+
+#: src/properties.rs:93
+msgid "None"
+msgstr "无"
+
+#: src/properties.rs:94
+msgid "Title"
+msgstr "标题"
+
+#: src/properties.rs:97
+msgid "Location"
+msgstr "位置"
+
+#: src/properties.rs:99
+msgid "File"
+msgstr "文件"
+
+#: src/properties.rs:101
+msgid "Subject"
+msgstr "主题"
+
+#: src/properties.rs:102
+msgid "Author"
+msgstr "作者"
+
+#: src/properties.rs:103
+msgid "Keywords"
+msgstr "关键字"
+
+#: src/properties.rs:104
+msgid "Creator"
+msgstr "创建工具"
+
+#: src/properties.rs:105
+msgid "Producer"
+msgstr "生成工具"
+
+#: src/properties.rs:112
+msgid "Created"
+msgstr "创建时间"
+
+#: src/properties.rs:115
+msgid "Modified"
+msgstr "修改时间"
+
+#: src/properties.rs:117
+msgid "Number of Pages"
+msgstr "页数"
+
+#: src/properties.rs:119
+msgid "Format"
+msgstr "格式"
+
+#: src/properties.rs:122
+msgid "Security"
+msgstr "安全"
+
+#. TRANSLATORS: Eigenschaften, Zeile „Sicherheit“ bei Kennwortschutz
+#: src/properties.rs:125
+msgctxt "security"
+msgid "Password protected"
+msgstr "受密码保护"
+
+#: src/properties.rs:131
+msgid "Paper Size"
+msgstr "纸张大小"
+
+#: src/properties.rs:139
+msgid "File Size"
+msgstr "文件大小"
+
+#. TRANSLATORS: Bezeichnung einer Zeile in den Eigenschaften, fett
+#: src/properties.rs:157
+#, no-c-format
+msgid "{label}:"
+msgstr "{label}："
+
+#: src/properties.rs:174
+msgid "Properties"
+msgstr "属性"
+
+#. TRANSLATORS: Eintrag im Menü „Zuletzt geöffnet“: Nummer und Dateiname
+#: src/recent.rs:60
+#, no-c-format
+msgid "_{number}. {name}"
+msgstr "_{number}. {name}"
+
+#: src/recent.rs:77
+msgid "No recent documents"
+msgstr "无最近文档"
+
+#: src/viewer.rs:132
+msgid "_Open…"
+msgstr "打开(_O)…"
+
+#: src/viewer.rs:134
+msgid "Open Rece_nt"
+msgstr "打开最近(_N)"
+
+#: src/viewer.rs:136
+msgid "_Print…"
+msgstr "打印(_P)…"
+
+#: src/viewer.rs:137
+msgid "P_roperties"
+msgstr "属性(_R)"
+
+#. TRANSLATORS: Menü „Datei“; Knöpfe in Dialogen nehmen „_Close“ ohne Kontext
+#: src/viewer.rs:140
+msgctxt "File menu"
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#: src/viewer.rs:141
+msgid "_Quit"
+msgstr "退出(_Q)"
+
+#: src/viewer.rs:150
+msgid "_File"
+msgstr "文件(_F)"
+
+#: src/viewer.rs:152
+msgid "_Edit"
+msgstr "编辑(_E)"
+
+#: src/viewer.rs:155
+msgid "_Copy"
+msgstr "复制(_C)"
+
+#: src/viewer.rs:157
+msgid "Select _All"
+msgstr "全选(_A)"
+
+#: src/viewer.rs:163
+msgid "_Find…"
+msgstr "查找(_F)…"
+
+#: src/viewer.rs:164 src/viewer.rs:452
+msgid "Find Ne_xt"
+msgstr "查找下一个(_X)"
+
+#: src/viewer.rs:165
+msgid "Find Pre_vious"
+msgstr "查找上一个(_V)"
+
+#: src/viewer.rs:170
+msgid "_View"
+msgstr "视图(_V)"
+
+#: src/viewer.rs:173
+msgid "_Toolbar"
+msgstr "工具栏(_T)"
+
+#: src/viewer.rs:174
+msgid "_Statusbar"
+msgstr "状态栏(_S)"
+
+#: src/viewer.rs:175
+msgid "Side _Pane"
+msgstr "侧边栏(_P)"
+
+#: src/viewer.rs:178
+msgid "_Zoom In"
+msgstr "放大(_Z)"
+
+#: src/viewer.rs:179
+msgid "Zoom _Out"
+msgstr "缩小(_O)"
+
+#: src/viewer.rs:180
+msgid "_Normal Size"
+msgstr "实际大小(_N)"
+
+#: src/viewer.rs:181
+msgid "_Best Fit"
+msgstr "最佳适应(_B)"
+
+#: src/viewer.rs:182
+msgid "Fit Page _Width"
+msgstr "适应页宽(_W)"
+
+#: src/viewer.rs:184
+msgid "_Fullscreen"
+msgstr "全屏(_F)"
+
+#: src/viewer.rs:188
+msgid "_Go"
+msgstr "转到(_G)"
+
+#: src/viewer.rs:191
+msgid "_Previous Page"
+msgstr "上一页(_P)"
+
+#: src/viewer.rs:192
+msgid "_Next Page"
+msgstr "下一页(_N)"
+
+#: src/viewer.rs:195
+msgid "_First Page"
+msgstr "第一页(_F)"
+
+#: src/viewer.rs:196
+msgid "_Last Page"
+msgstr "最后一页(_L)"
+
+#: src/viewer.rs:198
+msgid "_Go to Page…"
+msgstr "转到页面(_G)…"
+
+#: src/viewer.rs:202
+msgid "_Help"
+msgstr "帮助(_H)"
+
+#. TRANSLATORS: Hilfe-Menü; Online-Hilfe und Fehlermeldung öffnen den Browser. Zugriffstasten im Menü verschieden halten.
+#: src/viewer.rs:207
+msgid "Online _Help"
+msgstr "在线帮助(_H)"
+
+#: src/viewer.rs:208
+msgid "_Report a Bug"
+msgstr "报告错误(_R)"
+
+#: src/viewer.rs:210
+msgid "_About"
+msgstr "关于(_A)"
+
+#: src/viewer.rs:226 src/viewer.rs:1171
+msgid "Best Fit"
+msgstr "最佳适应"
+
+#: src/viewer.rs:227 src/viewer.rs:1172
+msgid "Fit Page Width"
+msgstr "适应页宽"
+
+#: src/viewer.rs:352
+msgid "Open a document"
+msgstr "打开文档"
+
+#: src/viewer.rs:357
+msgid "Print this document"
+msgstr "打印此文档"
+
+#: src/viewer.rs:363
+msgid "Go to the previous page"
+msgstr "转到上一页"
+
+#: src/viewer.rs:368
+msgid "Go to the next page"
+msgstr "转到下一页"
+
+#: src/viewer.rs:376
+msgid "Select page"
+msgstr "选择页面"
+
+#: src/viewer.rs:386
+msgid "Shrink the document"
+msgstr "缩小文档"
+
+#: src/viewer.rs:391
+msgid "Enlarge the document"
+msgstr "放大文档"
+
+#: src/viewer.rs:396
+msgid "Adjust the zoom level"
+msgstr "调整缩放级别"
+
+#: src/viewer.rs:404
+msgid "Find a word or phrase in the document"
+msgstr "在文档中查找字词或短语"
+
+#. TRANSLATORS: leeres Fenster; Menüpfad und Tastenkürzel wie in der Oberfläche
+#: src/viewer.rs:428
+msgid ""
+"No document loaded.\n"
+"\n"
+"File → Open… (Ctrl+O)"
+msgstr ""
+"未加载文档。\n"
+"\n"
+"文件 → 打开… (Ctrl+O)"
+
+#: src/viewer.rs:443
+msgid "Close the find bar"
+msgstr "关闭查找栏"
+
+#: src/viewer.rs:445
+msgid "Fi_nd:"
+msgstr "查找(_N)："
+
+#: src/viewer.rs:449
+msgid "Find _Previous"
+msgstr "查找上一个(_P)"
+
+#: src/viewer.rs:455
+msgid "C_ase Sensitive"
+msgstr "区分大小写(_A)"
+
+#: src/viewer.rs:760 src/viewer.rs:810
+#, no-c-format
+msgid "Unable to open document “{name}”."
+msgstr "无法打开文档“{name}”。"
+
+#: src/viewer.rs:762
+#, no-c-format
+msgid ""
+"The file could not be read.\n"
+"\n"
+"Details: {detail}"
+msgstr ""
+"无法读取文件。\n"
+"\n"
+"详细信息：{detail}"
+
+#: src/viewer.rs:767
+msgid "The file is damaged or is not a PDF document."
+msgstr "文件已损坏或不是 PDF 文档。"
+
+#: src/viewer.rs:769
+#, no-c-format
+msgid ""
+"The file is damaged or is not a PDF document.\n"
+"\n"
+"Details: {detail}"
+msgstr ""
+"文件已损坏或不是 PDF 文档。\n"
+"\n"
+"详细信息：{detail}"
+
+#: src/viewer.rs:774
+msgid "The document is password protected."
+msgstr "文档受密码保护。"
+
+#: src/viewer.rs:814
+msgid "Only local files are supported."
+msgstr "仅支持本地文件。"
+
+#: src/viewer.rs:1062
+msgid ""
+"The file was removed or can no longer be read. Showing the last loaded "
+"version."
+msgstr "文件已被移除或无法再读取。正在显示上次加载的版本。"
+
+#: src/viewer.rs:1159
+#, no-c-format
+msgid "of {count}"
+msgstr "共 {count}"
+
+#. TRANSLATORS: Statusleiste, aktuelle Seite
+#: src/viewer.rs:1160
+#, no-c-format
+msgid "Page {index} of {count}"
+msgstr "第 {index} 页，共 {count} 页"
+
+#: src/viewer.rs:1291
+msgid "Searching…"
+msgstr "正在搜索…"
+
+#: src/viewer.rs:1292
+msgid "Not found"
+msgstr "未找到"
+
+#. TRANSLATORS: Suchleiste, aktueller Treffer
+#: src/viewer.rs:1293
+#, no-c-format
+msgid "Match {index} of {count}"
+msgstr "第 {index} 个匹配项，共 {count} 个"
+
+#: src/viewer.rs:1298
+#, no-c-format
+msgid "{n} match"
+msgid_plural "{n} matches"
+msgstr[0] "{n} 个匹配项"
+
+#: src/viewer.rs:1515
+msgid "PDF Documents"
+msgstr "PDF 文档"
+
+#: src/viewer.rs:1519
+msgid "All Files"
+msgstr "所有文件"
+
+#: src/viewer.rs:1525
+msgid "Open Document"
+msgstr "打开文档"
+
+#. TRANSLATORS: Zoomstufe; {value} ist eine ganze Zahl („125“)
+#: src/zoom.rs:78
+#, no-c-format
+msgid "{value}%"
+msgstr "{value}%"

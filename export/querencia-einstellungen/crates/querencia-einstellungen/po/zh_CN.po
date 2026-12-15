@@ -1,0 +1,2595 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-einstellungen\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#: data/org.querencia.Einstellungen.Treiber.desktop.in:4
+msgid "Drivers"
+msgstr "驱动"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel GenericName
+#: data/org.querencia.Einstellungen.Treiber.desktop.in:5
+msgid "Additional Drivers"
+msgstr "附加驱动"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Einstellungen.Treiber.desktop.in:6
+msgid ""
+"Choose the driver for the graphics card: the free driver or the NVIDIA driver"
+msgstr "选择显卡驱动程序：自由驱动或 NVIDIA 驱动"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Keywords (Liste, Einträge mit ; trennen und abschließen)
+#: data/org.querencia.Einstellungen.Treiber.desktop.in:13
+msgid "driver;drivers;graphics card;nvidia;nouveau;amd;intel;opengl;"
+msgstr "驱动;驱动程序;显卡;nvidia;nouveau;amd;intel;opengl;"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#: data/org.querencia.Einstellungen.desktop.in:4
+msgid "System Settings"
+msgstr "系统设置"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel GenericName
+#: data/org.querencia.Einstellungen.desktop.in:5
+msgid "Settings"
+msgstr "设置"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Einstellungen.desktop.in:6
+msgid ""
+"Change the appearance, background, keyboard, mouse, screen, language and "
+"other settings of Querencia"
+msgstr "更改 Querencia 的外观、背景、键盘、鼠标、屏幕、语言和其他设置"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Keywords (Liste, Einträge mit ; trennen und abschließen)
+#: data/org.querencia.Einstellungen.desktop.in:13
+msgid ""
+"settings;preferences;control "
+"center;background;screen;resolution;monitor;scaling;keyboard;mouse;language;region;"
+msgstr "设置;首选项;控制中心;背景;屏幕;分辨率;显示器;缩放;键盘;鼠标;语言;地区;"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#: data/org.querencia.Einstellungen.desktop.in:19
+msgid "Network Settings"
+msgstr "网络设置"
+
+#: src/arbeitsflaeche.rs:25
+msgid "Desktop Icons"
+msgstr "桌面图标"
+
+#: src/arbeitsflaeche.rs:31 src/standardanwendungen.rs:24
+#, no-c-format
+msgid "Querencia – {name}"
+msgstr "Querencia – {name}"
+
+#: src/arbeitsflaeche.rs:128
+msgid "Fixed Icons"
+msgstr "固定图标"
+
+#: src/arbeitsflaeche.rs:130
+msgid "Icon size:"
+msgstr "图标大小："
+
+#: src/arbeitsflaeche.rs:139
+msgid "Computer"
+msgstr "计算机"
+
+#: src/arbeitsflaeche.rs:141
+msgid "Home Folder"
+msgstr "主目录"
+
+#: src/arbeitsflaeche.rs:143
+msgid "Trash"
+msgstr "回收站"
+
+#: src/arbeitsflaeche.rs:147
+msgid "Show Mounted Drives"
+msgstr "显示已挂载的驱动器"
+
+#: src/arbeitsflaeche.rs:149
+msgid "Removable media"
+msgstr "可移动介质"
+
+#: src/arbeitsflaeche.rs:150
+msgid "USB sticks, memory cards, external hard disks"
+msgstr "U 盘、存储卡、外置硬盘"
+
+#: src/arbeitsflaeche.rs:153
+msgid "Optical media"
+msgstr "光盘介质"
+
+#: src/arbeitsflaeche.rs:153
+msgid "CD, DVD"
+msgstr "CD、DVD"
+
+#: src/arbeitsflaeche.rs:156
+msgid "Network drives"
+msgstr "网络驱动器"
+
+#: src/arbeitsflaeche.rs:157
+msgid "mounted shares (SMB, SFTP, FTP, WebDAV)"
+msgstr "已挂载的共享（SMB、SFTP、FTP、WebDAV）"
+
+#: src/arbeitsflaeche.rs:161
+msgid "Internal drives"
+msgstr "内部驱动器"
+
+#: src/arbeitsflaeche.rs:162
+msgid "internal hard disks and partitions"
+msgstr "内部硬盘和分区"
+
+#: src/arbeitsflaeche.rs:173
+msgid ""
+"~/.config/querencia/desktop.ini [Icons] and [Volumes]; Querencia Desktop "
+"applies changes immediately."
+msgstr ""
+"~/.config/querencia/desktop.ini 中的 [Icons] 和 [Volumes]；Querencia Desktop "
+"会立即应用更改。"
+
+#: src/arbeitsflaeche.rs:188 src/hintergrund.rs:282 src/labwc_seite.rs:274
+msgid "Restore Defaults"
+msgstr "恢复默认值"
+
+#: src/arbeitsflaeche.rs:189 src/labwc_seite.rs:275
+msgid "Reload"
+msgstr "重新加载"
+
+#: src/arbeitsflaeche.rs:190 src/hintergrund.rs:283
+#: src/hintergrund_seite.rs:136 src/labwc_seite.rs:276
+#: src/standardanwendungen.rs:408
+msgid "Apply"
+msgstr "应用"
+
+#: src/arbeitsflaeche.rs:198 src/bildschirm.rs:264
+msgid "Close"
+msgstr "关闭"
+
+#: src/arbeitsflaeche.rs:256 src/labwc_seite.rs:322
+msgid "Reloaded."
+msgstr "已重新加载。"
+
+#: src/arbeitsflaeche.rs:285 src/labwc_seite.rs:429
+msgid "Changes take effect only after “Apply”."
+msgstr "更改仅在点击“应用”后生效。"
+
+#: src/arbeitsflaeche.rs:287
+#, no-c-format
+msgid ""
+"Note: {n} entry in desktop.ini was ignored (see the log); the default "
+"applies."
+msgid_plural ""
+"Note: {n} entries in desktop.ini were ignored (see the log); the default "
+"applies."
+msgstr[0] "注意：desktop.ini 中有 {n} 项被忽略（请查看日志），将使用默认值。"
+
+#: src/arbeitsflaeche.rs:337
+msgid "Changed – “Apply” writes desktop.ini."
+msgstr "已更改 – “应用”会写入 desktop.ini。"
+
+#: src/arbeitsflaeche.rs:339
+msgid "No change compared to desktop.ini."
+msgstr "与 desktop.ini 相比没有更改。"
+
+#: src/arbeitsflaeche.rs:350
+msgid "the drive types"
+msgstr "驱动器类型"
+
+#: src/arbeitsflaeche.rs:353
+msgid "showing and hiding Computer, Home Folder and Trash"
+msgstr "显示和隐藏计算机、主文件夹和回收站"
+
+#: src/arbeitsflaeche.rs:358
+msgid "the icon size"
+msgstr "图标大小"
+
+#: src/arbeitsflaeche.rs:366
+msgid "these settings"
+msgstr "这些设置"
+
+#: src/arbeitsflaeche.rs:370
+#, no-c-format
+msgid ""
+"Note: The running desktop does not evaluate {what} yet. They are saved "
+"anyway and take effect as soon as a newer Querencia Desktop is running."
+msgstr ""
+"注意：当前运行的桌面尚未支持{what}。这些设置仍会保存，并在较新版本的 "
+"Querencia Desktop 运行后立即生效。"
+
+#: src/arbeitsflaeche.rs:386
+msgid ""
+"The icon settings in desktop.ini have been changed elsewhere in the meantime "
+"– not overwritten. “Reload” shows the current state."
+msgstr ""
+"在此期间，desktop.ini 中的图标设置已在其他地方被更改 – 未被覆盖。“重新加载”会"
+"显示当前状态。"
+
+#: src/arbeitsflaeche.rs:400 src/hintergrund.rs:959
+#, no-c-format
+msgid "Applied at {time}. Previous setting saved as {name}."
+msgstr "已于 {time} 应用。之前的设置已保存为 {name}。"
+
+#: src/arbeitsflaeche.rs:412 src/hintergrund.rs:971 src/labwc_seite.rs:492
+#, no-c-format
+msgid "Applied at {time}."
+msgstr "已于 {time} 应用。"
+
+#: src/arbeitsflaeche.rs:420 src/hintergrund.rs:974
+#: src/hintergrund_seite.rs:359 src/labwc_seite.rs:567
+#, no-c-format
+msgid "Not saved: {error}"
+msgstr "未保存：{error}"
+
+#: src/arbeitsflaeche_modell.rs:54
+msgid "Small (32 pixels)"
+msgstr "小（32 像素）"
+
+#: src/arbeitsflaeche_modell.rs:55
+msgid "Normal (48 pixels)"
+msgstr "正常（48 像素）"
+
+#: src/arbeitsflaeche_modell.rs:56
+msgid "Large (72 pixels)"
+msgstr "大（72 像素）"
+
+#: src/arbeitsflaeche_modell.rs:57
+msgid "Very large (96 pixels)"
+msgstr "超大（96 像素）"
+
+#: src/arbeitsflaechen.rs:70 src/bereiche.rs:74
+msgid "Workspaces"
+msgstr "工作区"
+
+#: src/arbeitsflaechen.rs:73
+msgid "~/.config/querencia/labwc/rc.xml <desktops> (number, popupTime, names)."
+msgstr "~/.config/querencia/labwc/rc.xml <desktops>（数量、popupTime、名称）。"
+
+#: src/arbeitsflaechen.rs:125
+msgid "Number of workspaces:"
+msgstr "工作区数量："
+
+#: src/arbeitsflaechen.rs:126
+msgid "Windows on removed workspaces move to the first one."
+msgstr "被移除工作区中的窗口将移至第一个工作区。"
+
+#: src/arbeitsflaechen.rs:130
+msgid "Names"
+msgstr "名称"
+
+#: src/arbeitsflaechen.rs:139
+msgid "Leave empty for the default name."
+msgstr "留空以使用默认名称。"
+
+#: src/arbeitsflaechen.rs:142
+msgid "When Switching"
+msgstr "切换时"
+
+#: src/arbeitsflaechen.rs:143
+msgid "Briefly show the workspace name"
+msgstr "短暂显示工作区名称"
+
+#: src/arbeitsflaechen.rs:146
+msgid "Duration (milliseconds):"
+msgstr "持续时间（毫秒）："
+
+#: src/arbeitsflaechen.rs:147
+msgid ""
+"The switcher in the panel always shows the switch; the overlay comes from "
+"labwc."
+msgstr "面板中的切换器始终显示切换情况；叠加层由 labwc 提供。"
+
+#: src/ausgaben.rs:78
+#, no-c-format
+msgid "no Wayland connection: {error}"
+msgstr "无 Wayland 连接：{error}"
+
+#: src/ausgaben.rs:93
+msgid "the compositor does not offer zwlr_output_manager_v1"
+msgstr "合成器不提供 zwlr_output_manager_v1"
+
+#: src/ausgaben.rs:106
+#, no-c-format
+msgid "Wayland query failed: {error}"
+msgstr "Wayland 查询失败：{error}"
+
+#: src/ausgaben.rs:124
+msgid "the compositor does not respond (5 s)"
+msgstr "合成器无响应（5 秒）"
+
+#: src/ausgaben.rs:173
+msgid "no zwlr_output_manager_v1"
+msgstr "没有 zwlr_output_manager_v1"
+
+#: src/ausgaben.rs:224
+msgid "the compositor rejects this setting (test failed)"
+msgstr "合成器拒绝此设置（测试失败）"
+
+#: src/ausgaben.rs:226
+msgid "the compositor could not apply the setting"
+msgstr "合成器无法应用此设置"
+
+#: src/ausgaben.rs:228
+msgid "the outputs have changed in the meantime; please try again"
+msgstr "输出在此期间已发生变化，请重试"
+
+#: src/bereiche.rs:29 src/erscheinungsbild.rs:272
+msgid "Appearance"
+msgstr "外观"
+
+#: src/bereiche.rs:34 src/hintergrund_seite.rs:61
+msgid "Background Image"
+msgstr "背景图片"
+
+#: src/bereiche.rs:44 src/fensterdesign.rs:139
+msgid "Window Design"
+msgstr "窗口样式"
+
+#: src/bereiche.rs:49 src/schriften.rs:89
+msgid "Fonts"
+msgstr "字体"
+
+#: src/bereiche.rs:54 src/panels.rs:180
+msgid "Panels"
+msgstr "面板"
+
+#: src/bereiche.rs:59 src/tastatur.rs:233
+msgid "Keyboard"
+msgstr "键盘"
+
+#: src/bereiche.rs:64 src/maus.rs:86
+msgid "Mouse"
+msgstr "鼠标"
+
+#: src/bereiche.rs:69 src/bildschirm.rs:139
+msgid "Screen"
+msgstr "屏幕"
+
+#: src/bereiche.rs:84 src/bereiche.rs:290 src/panels.rs:27
+msgid "Network"
+msgstr "网络"
+
+#: src/bereiche.rs:99 src/bereiche.rs:184
+msgid "About Querencia"
+msgstr "关于 Querencia"
+
+#: src/bereiche.rs:149
+#, no-c-format
+msgid "Source: {source}"
+msgstr "来源：{source}"
+
+#: src/bereiche.rs:170
+#, no-c-format
+msgid "Could not open {address}: {error}"
+msgstr "无法打开 {address}：{error}"
+
+#: src/bereiche.rs:202
+msgid "A classic desktop in the style of GNOME 2 for Wayland and labwc"
+msgstr "面向 Wayland 和 labwc 的经典 GNOME 2 风格桌面"
+
+#: src/bereiche.rs:203
+#, no-c-format
+msgid "Querencia Settings {version}"
+msgstr "Querencia 设置 {version}"
+
+#: src/bereiche.rs:224
+msgid "System:"
+msgstr "系统："
+
+#: src/bereiche.rs:225
+msgid "Compositor:"
+msgstr "合成器："
+
+#: src/bereiche.rs:227
+msgid "Desktop:"
+msgstr "桌面："
+
+#: src/bereiche.rs:239
+msgid "License:"
+msgstr "许可证："
+
+#: src/bereiche.rs:249
+msgid "Website:"
+msgstr "网站："
+
+#: src/bereiche.rs:269
+msgid "Online Help"
+msgstr "在线帮助"
+
+#: src/bereiche.rs:271
+msgid "Report a Problem"
+msgstr "报告问题"
+
+#: src/bereiche.rs:293
+msgid ""
+"Network connections are set up in the panel: a click on the network icon "
+"shows the wired connections and the wireless networks in range. Choosing a "
+"network there connects to it; for protected networks the panel asks for the "
+"password."
+msgstr ""
+"网络连接在面板中设置：单击网络图标会显示有线连接和范围内的无线网络。在其中选"
+"择网络即可连接；对于受保护的网络，面板会询问密码。"
+
+#: src/bereiche.rs:296
+msgid ""
+"The same menu switches wireless networking and airplane mode on and off. "
+"“Connection Information …” shows the address and other details of the active "
+"connection."
+msgstr ""
+"同一菜单可开启和关闭无线网络与飞行模式。“连接信息…”会显示当前连接的地址和其他"
+"详细信息。"
+
+#: src/bereiche.rs:299
+msgid ""
+"If the network icon is missing: right-click a free spot in the panel → “Add "
+"to Panel …” → Network."
+msgstr "如果缺少网络图标：右键单击面板空白处 → “添加到面板…” → 网络。"
+
+#: src/bereiche.rs:309
+msgid ""
+"Without NetworkManager the panel only shows the state of the network. "
+"Settings for addresses, VPN and proxy are not part of Querencia yet."
+msgstr ""
+"没有 NetworkManager 时，面板仅显示网络状态。地址、VPN 和代理设置尚未包含在 "
+"Querencia 中。"
+
+#: src/bildschirm.rs:24
+msgid "Querencia – Screen"
+msgstr "Querencia – 屏幕"
+
+#: src/bildschirm.rs:145
+msgid "Monitor Arrangement (drag to move)"
+msgstr "显示器排列（拖动以移动）"
+
+#: src/bildschirm.rs:159
+msgid "Monitor"
+msgstr "显示器"
+
+#: src/bildschirm.rs:174
+msgid "On"
+msgstr "开"
+
+#: src/bildschirm.rs:192
+msgid ""
+"This monitor did not report its data (EDID), so only basic resolutions such "
+"as 1024 × 768 are offered. With a graphics card passed through to a virtual "
+"machine this can happen after starting; unplugging and plugging in the "
+"monitor cable usually helps."
+msgstr ""
+"此显示器未报告其数据（EDID），因此仅提供 1024 × 768 等基本分辨率。如果显卡直"
+"通给虚拟机，启动后可能出现这种情况；通常重新插拔显示器线缆即可解决。"
+
+#: src/bildschirm.rs:202
+msgid "Use as Primary Monitor"
+msgstr "用作主显示器"
+
+#: src/bildschirm.rs:203
+msgid ""
+"labwc has no primary monitor of its own: the primary monitor is placed at "
+"the top left, the others next to it."
+msgstr "labwc 本身没有主显示器：主显示器置于左上角，其他显示器排列在其旁边。"
+
+#: src/bildschirm.rs:210
+msgid "Monitor:"
+msgstr "显示器："
+
+#: src/bildschirm.rs:214
+msgid "Resolution:"
+msgstr "分辨率："
+
+#: src/bildschirm.rs:216
+msgid "Refresh rate:"
+msgstr "刷新率："
+
+#: src/bildschirm.rs:218
+msgid "Rotation:"
+msgstr "旋转："
+
+#: src/bildschirm.rs:220
+msgid "Scale:"
+msgstr "缩放："
+
+#: src/bildschirm.rs:236
+msgid ""
+"the compositor (labwc); saved in ~/.config/querencia/bildschirm.toml and "
+"applied at login with “querencia-einstellungen --bildschirm-anwenden”."
+msgstr ""
+"合成器（labwc）；保存在 ~/.config/querencia/bildschirm.toml 中，并在登录时通"
+"过“querencia-einstellungen --bildschirm-anwenden”应用。"
+
+#: src/bildschirm.rs:256
+msgid "Reset"
+msgstr "重置"
+
+#: src/bildschirm.rs:257
+msgctxt "screen settings"
+msgid "Apply"
+msgstr "应用"
+
+#: src/bildschirm.rs:315
+#, no-c-format
+msgid "The screen cannot be managed: {error}"
+msgstr "无法管理屏幕：{error}"
+
+#: src/bildschirm.rs:336
+#, no-c-format
+msgid "{n} monitor found. Changes take effect only after “Apply”."
+msgid_plural "{n} monitors found. Changes take effect only after “Apply”."
+msgstr[0] "找到 {n} 台显示器。更改仅在点击“应用”后生效。"
+
+#: src/bildschirm.rs:411
+#, no-c-format
+msgid "{name} – primary monitor"
+msgstr "{name} – 主显示器"
+
+#: src/bildschirm.rs:414
+#, no-c-format
+msgid "{name} (off)"
+msgstr "{name}（关闭）"
+
+#: src/bildschirm.rs:467
+#, no-c-format
+msgid "{size} (preferred)"
+msgstr "{size}（推荐）"
+
+#: src/bildschirm.rs:522
+#, no-c-format
+msgid ""
+"{output}{description}{size} · Modes: {modes} · logical size {width}×{height} "
+"at {x},{y}{serial}"
+msgstr ""
+"{output}{description}{size} · 模式：{modes} · 逻辑大小 {width}×{height}，位"
+"置 {x},{y}{serial}"
+
+#: src/bildschirm.rs:545
+msgid "no list (free sizes, e.g. virtual output)"
+msgstr "无列表（自由尺寸，例如虚拟输出）"
+
+#: src/bildschirm.rs:559
+#, no-c-format
+msgid " · serial number {serial}"
+msgstr " · 序列号 {serial}"
+
+#: src/bildschirm.rs:611
+msgid ""
+"Fractional scaling: programs draw with the next whole factor and are scaled "
+"down, which can look slightly blurred; the desktop background may show "
+"“Centered” and “Tiled” smaller. Whole factors (1 ×, 2 ×) are pixel-exact."
+msgstr ""
+"分数缩放：程序按下一个整数倍绘制后再缩小，可能略显模糊；桌面背景的“居中”和“平"
+"铺”可能显示得更小。整数倍（1 ×、2 ×）完全精确到像素。"
+
+#: src/bildschirm.rs:646 src/bildschirm.rs:778
+msgid "no connection"
+msgstr "无连接"
+
+#: src/bildschirm.rs:666
+msgid "No change compared to the current state."
+msgstr "与当前状态相比没有更改。"
+
+#: src/bildschirm.rs:673
+msgid "no connection to the compositor"
+msgstr "无法连接到合成器"
+
+#: src/bildschirm.rs:684
+#, no-c-format
+msgid "Not applied – {error}"
+msgstr "未应用 – {error}"
+
+#: src/bildschirm.rs:698
+#, no-c-format
+msgid ""
+"Applied. Confirm within {seconds} s, otherwise the previous state is "
+"restored."
+msgstr "已应用。请在 {seconds} 秒内确认，否则将恢复之前的状态。"
+
+#: src/bildschirm.rs:715
+msgid "Keep These Settings?"
+msgstr "保留这些设置？"
+
+#: src/bildschirm.rs:728
+msgid "The new screen settings are active. Do you want to keep them?"
+msgstr "新的屏幕设置已生效。是否保留这些设置？"
+
+#: src/bildschirm.rs:738
+msgid "Restore Previous Settings"
+msgstr "恢复之前的设置"
+
+#: src/bildschirm.rs:739
+msgid "Keep Settings"
+msgstr "保留设置"
+
+#: src/bildschirm.rs:750 src/i18n.rs:175
+#, no-c-format
+msgid "Without confirmation the previous settings are restored in {n} second."
+msgid_plural ""
+"Without confirmation the previous settings are restored in {n} seconds."
+msgstr[0] "若未确认，将在 {n} 秒后恢复之前的设置。"
+
+#: src/bildschirm.rs:789
+msgid "Previous screen settings restored; nothing saved."
+msgstr "已恢复之前的屏幕设置；未保存任何内容。"
+
+#: src/bildschirm.rs:793
+#, no-c-format
+msgid "Restoring failed – {error}. The new state remains, nothing saved."
+msgstr "恢复失败 – {error}。新状态保持不变，未保存任何内容。"
+
+#: src/bildschirm.rs:867
+#, no-c-format
+msgid "Screen settings kept and saved in {file}."
+msgstr "屏幕设置已保留并保存到 {file}。"
+
+#: src/bildschirm.rs:872
+#, no-c-format
+msgid "Settings active, but not saved: {error}"
+msgstr "设置已生效，但未保存：{error}"
+
+#: src/bildschirm.rs:932
+msgid "No output switched on"
+msgstr "未开启任何输出"
+
+#: src/bildschirm.rs:1152
+msgid "Reset to the current state of the compositor."
+msgstr "重置为合成器的当前状态。"
+
+#: src/bildschirm.rs:1156
+#, no-c-format
+msgid "Reading failed – {error}"
+msgstr "读取失败 – {error}"
+
+#: src/bildschirm_modell.rs:35
+msgid "automatic"
+msgstr "自动"
+
+#: src/bildschirm_modell.rs:102
+msgid "Normal"
+msgstr "正常"
+
+#: src/bildschirm_modell.rs:103
+msgid "90° (right)"
+msgstr "90°（向右）"
+
+#: src/bildschirm_modell.rs:104
+msgid "180° (upside down)"
+msgstr "180°（倒置）"
+
+#: src/bildschirm_modell.rs:105
+msgid "270° (left)"
+msgstr "270°（向左）"
+
+#. TRANSLATORS: decimal separator of refresh rates and scale factors (59.95 Hz, 1.25 ×)
+#. TRANSLATORS: decimal separator of the pointer speed (+0.25)
+#: src/bildschirm_modell.rs:146 src/maus.rs:213
+msgctxt "decimal separator"
+msgid "."
+msgstr "."
+
+#: src/erscheinungsbild.rs:35 src/maus.rs:21
+msgid "Normal (24)"
+msgstr "正常（24）"
+
+#: src/erscheinungsbild.rs:36 src/maus.rs:22
+msgid "Large (32)"
+msgstr "大（32）"
+
+#: src/erscheinungsbild.rs:37
+msgid "Very large (48)"
+msgstr "超大（48）"
+
+#: src/erscheinungsbild.rs:145
+msgid "GTK default (built-in)"
+msgstr "GTK 默认（内置）"
+
+#: src/erscheinungsbild.rs:188 src/fensterdesign.rs:266
+#, no-c-format
+msgid "{theme} (not installed)"
+msgstr "{theme}（未安装）"
+
+#: src/erscheinungsbild.rs:217
+msgid ""
+"The dark window frame Querencia-Klassisch-Dunkel is not installed, so window "
+"frames stay light."
+msgstr "深色窗口边框 Querencia-Klassisch-Dunkel 未安装，因此窗口边框保持浅色。"
+
+#: src/erscheinungsbild.rs:229
+msgid ""
+"Programs that evaluate this preference turn dark (e.g. Firefox, web pages, "
+"GNOME programs), the Querencia programs too; Querencia Files keeps its own "
+"theme for now."
+msgstr ""
+"应用此首选项的程序会变为深色（例如 Firefox、网页、GNOME 程序），Querencia 程"
+"序也是如此；Querencia Files 暂时保留自己的主题。"
+
+#: src/erscheinungsbild.rs:233
+msgid ""
+"Programs that evaluate this preference turn dark (e.g. Firefox, web pages, "
+"GNOME programs); Querencia programs keep their theme."
+msgstr ""
+"应用此首选项的程序会变为深色（例如 Firefox、网页、GNOME 程序）；Querencia 程"
+"序保留自己的主题。"
+
+#: src/erscheinungsbild.rs:274
+msgid ""
+"gsettings org.gnome.desktop.interface (icon-theme, gtk-theme, color-scheme, "
+"cursor-theme, cursor-size); for labwc ~/.config/querencia/labwc/"
+"environment.d/zz-querencia-einstellungen.env (XCURSOR_THEME, XCURSOR_SIZE) "
+"and rc.xml <theme><name> (the Querencia window frame follows the color "
+"scheme). Themes from ~/.local/share/icons, ~/.local/share/themes, /usr/share/"
+"icons and /usr/share/themes."
+msgstr ""
+"gsettings org.gnome.desktop.interface（icon-theme、gtk-theme、color-scheme、"
+"cursor-theme、cursor-size）；labwc 则使用 ~/.config/querencia/labwc/"
+"environment.d/zz-querencia-einstellungen.env（XCURSOR_THEME、XCURSOR_SIZE）以"
+"及 rc.xml <theme><name>（Querencia 窗口边框跟随配色方案）。主题来自 ~/.local/"
+"share/icons、~/.local/share/themes、/usr/share/icons 和 /usr/share/themes。"
+
+#: src/erscheinungsbild.rs:345
+msgid ""
+"Icons, theme, color scheme and pointer take effect immediately after “Apply” "
+"in all GTK programs, in the panel and on the desktop. Over window frames and "
+"the free desktop (labwc) the pointer changes immediately after “Apply”, in "
+"other programs (e.g. X11) from the next login."
+msgstr ""
+"图标、主题、配色方案和指针在点击“应用”后立即在所有 GTK 程序、面板和桌面中生"
+"效. 在窗口边框和自由桌面（labwc）上，指针在点击“应用”后立即更改；在其他程序"
+"（如 X11）中则从下次登录起生效。"
+
+#: src/erscheinungsbild.rs:348
+msgid ""
+"Icons, theme, color scheme and pointer take effect immediately after “Apply” "
+"in all GTK programs, in the panel and on the desktop. Over window frames and "
+"the free desktop (labwc) the pointer changes from the next login, in other "
+"programs (e.g. X11) from the next login."
+msgstr ""
+"图标、主题、配色方案和指针在点击“应用”后立即在所有 GTK 程序、面板和桌面中生"
+"效. 在窗口边框和自由桌面（labwc）上，指针从下次登录起更改；在其他程序（如 "
+"X11）中同样从下次登录起更改。"
+
+#: src/erscheinungsbild.rs:358
+msgid "Icons"
+msgstr "图标"
+
+#: src/erscheinungsbild.rs:365 src/hintergrund.rs:269
+msgid "Preview:"
+msgstr "预览："
+
+#: src/erscheinungsbild.rs:370
+msgid "Controls (GTK Theme)"
+msgstr "控件（GTK 主题）"
+
+#: src/erscheinungsbild.rs:375
+msgid "Prefer dark appearance"
+msgstr "优先使用深色外观"
+
+#: src/erscheinungsbild.rs:381 src/maus.rs:242
+msgid "Mouse Pointer"
+msgstr "鼠标指针"
+
+#: src/erscheinungsbild.rs:383 src/maus.rs:244
+msgid "Theme:"
+msgstr "主题："
+
+#: src/erscheinungsbild.rs:394 src/maus.rs:255
+msgid "Size:"
+msgstr "大小："
+
+#: src/erscheinungsbild.rs:395
+msgid ""
+"The same pointer is in the “Mouse” section; both sections write the same "
+"values."
+msgstr "“鼠标”部分也包含相同的指针设置；两个部分写入相同的值。"
+
+#: src/erscheinungsbild.rs:401
+msgid ""
+"Icon, GTK and pointer themes are stored in gsettings and also apply to a "
+"GNOME session on this computer."
+msgstr "图标、GTK 和指针主题存储在 gsettings 中，也适用于本机上的 GNOME 会话。"
+
+#: src/erscheinungsbild.rs:545
+msgid ""
+"With “Adwaita”, panel and desktop keep showing the Querencia icons; programs "
+"show Adwaita."
+msgstr "使用“Adwaita”时，面板和桌面继续显示 Querencia 图标；程序显示 Adwaita。"
+
+#: src/erscheinungsbild.rs:547
+msgid ""
+"Panel, desktop and programs show this theme; missing icons come from the "
+"themes it builds on."
+msgstr "面板、桌面和程序显示此主题；缺少的图标取自其所基于的主题。"
+
+#: src/fensterdesign.rs:21
+msgid ""
+"Program icon on the left; minimize, maximize, close on the right (default)"
+msgstr "程序图标在左侧；最小化、最大化、关闭在右侧（默认）"
+
+#: src/fensterdesign.rs:25
+msgid "Window menu on the left; minimize, maximize, close on the right"
+msgstr "窗口菜单在左侧；最小化、最大化、关闭在右侧"
+
+#: src/fensterdesign.rs:29
+msgid "Close, minimize, maximize on the left"
+msgstr "关闭、最小化、最大化在左侧"
+
+#: src/fensterdesign.rs:31
+msgid "Close only"
+msgstr "仅关闭"
+
+#: src/fensterdesign.rs:141
+msgid ""
+"~/.config/querencia/labwc/rc.xml <theme> (name, cornerRadius, dropShadows, "
+"titlebar/layout, font place=\"ActiveWindow\"/\"InactiveWindow\"); themes in "
+"~/.local/share/themes/*/labwc/themerc and /usr/share/themes."
+msgstr ""
+"~/.config/querencia/labwc/rc.xml <theme>（名称、cornerRadius、dropShadows、标"
+"题栏布局、字体 place=\"ActiveWindow\"/\"InactiveWindow\"）；主题位于 "
+"~/.local/share/themes/*/labwc/themerc 和 /usr/share/themes。"
+
+#: src/fensterdesign.rs:151
+msgid ""
+"Dark appearance is on: the Querencia window frame follows the color scheme "
+"(Querencia-Klassisch-Dunkel when dark, Querencia-Klassisch when light); "
+"other frames stay as chosen."
+msgstr ""
+"已开启深色外观：Querencia 窗口边框跟随配色方案（深色时为 Querencia-Klassisch-"
+"Dunkel，浅色时为 Querencia-Klassisch）；其他窗口边框保持所选样式。"
+
+#: src/fensterdesign.rs:204
+msgid "Window Frame Theme"
+msgstr "窗口边框主题"
+
+#: src/fensterdesign.rs:209
+msgid "Shape"
+msgstr "形状"
+
+#: src/fensterdesign.rs:212
+msgid "Top corner radius (pixels):"
+msgstr "顶部圆角半径（像素）："
+
+#: src/fensterdesign.rs:215
+msgid "Shadows behind windows"
+msgstr "窗口阴影"
+
+#: src/fensterdesign.rs:219
+msgid "Title Bar Buttons"
+msgstr "标题栏按钮"
+
+#: src/fensterdesign.rs:224 src/fensterdesign.rs:227
+msgid "Title Bar Font"
+msgstr "标题栏字体"
+
+#: src/fensterdesign.rs:233
+msgid ""
+"For active and inactive windows. The other fonts are in the “Fonts” section."
+msgstr "用于活动和非活动窗口。其他字体在“字体”部分。"
+
+#: src/fensterdesign.rs:264
+msgid "Built-in labwc theme"
+msgstr "内置 labwc 主题"
+
+#: src/fensterdesign.rs:291
+#, no-c-format
+msgid "Custom arrangement: {layout}"
+msgstr "自定义排列：{layout}"
+
+#: src/gsettings.rs:85
+#, no-c-format
+msgid "Schema {schema} is missing"
+msgstr "缺少模式 {schema}"
+
+#: src/gsettings.rs:89
+#, no-c-format
+msgid "{key}: “{value}” is not a number"
+msgstr "{key}：“{value}”不是数字"
+
+#: src/hintergrund.rs:29
+msgid "Querencia – Background"
+msgstr "Querencia – 背景"
+
+#: src/hintergrund.rs:167
+msgid "Preview"
+msgstr "预览"
+
+#: src/hintergrund.rs:175
+msgid "Preview for:"
+msgstr "预览对象："
+
+#: src/hintergrund.rs:188
+msgid "Background Type"
+msgstr "背景类型"
+
+#: src/hintergrund.rs:191 src/hintergrund.rs:199
+msgid "Background image"
+msgstr "背景图片"
+
+#: src/hintergrund.rs:192
+msgid "Solid background color"
+msgstr "纯色背景"
+
+#: src/hintergrund.rs:204
+msgid "Built-in images:"
+msgstr "内置图片："
+
+#: src/hintergrund.rs:208
+#, no-c-format
+msgid "The {format} version is used for this screen."
+msgstr "此屏幕使用 {format} 版本。"
+
+#: src/hintergrund.rs:220
+msgid "Choose Image …"
+msgstr "选择图片…"
+
+#: src/hintergrund.rs:221
+msgid "Built-in Image"
+msgstr "内置图片"
+
+#: src/hintergrund.rs:227
+msgid "Style:"
+msgstr "样式："
+
+#: src/hintergrund.rs:245
+msgid "Background Color"
+msgstr "背景颜色"
+
+#: src/hintergrund.rs:261
+msgid "Palette:"
+msgstr "调色板："
+
+#: src/hintergrund.rs:265
+msgid "Color value:"
+msgstr "颜色值："
+
+#: src/hintergrund.rs:267
+msgid "Custom:"
+msgstr "自定义："
+
+#: src/hintergrund.rs:281 src/standardanwendungen.rs:407 src/tastatur.rs:478
+#: src/treiber.rs:65 src/treiber.rs:607
+msgid "Cancel"
+msgstr "取消"
+
+#: src/hintergrund.rs:494
+msgid "Invalid color value – expected #rrggbb, for example #204a87."
+msgstr "颜色值无效 – 应为 #rrggbb，例如 #204a87。"
+
+#: src/hintergrund.rs:534
+msgid "Default restored in the preview – takes effect only after “Apply”."
+msgstr "预览中已恢复默认值 – 仅在“应用”后生效。"
+
+#: src/hintergrund.rs:544
+#, no-c-format
+msgid "Note: {n} entry in desktop.ini was ignored (see the log)."
+msgid_plural "Note: {n} entries in desktop.ini were ignored (see the log)."
+msgstr[0] "注意：desktop.ini 中有 {n} 项被忽略（请查看日志）。"
+
+#: src/hintergrund.rs:691
+#, no-c-format
+msgid "Current screen ({width}×{height})"
+msgstr "当前屏幕（{width}×{height}）"
+
+#: src/hintergrund.rs:730
+#, no-c-format
+msgid ""
+"Image “{file}” not readable ({error}). The desktop then shows the built-in "
+"image."
+msgstr "无法读取图片“{file}”（{error}）。桌面将显示内置图片。"
+
+#: src/hintergrund.rs:743
+msgid "Built-in image not found – color only."
+msgstr "未找到内置图片 – 仅显示颜色。"
+
+#: src/hintergrund.rs:774
+msgid "Images (PNG, JPEG, WebP, …)"
+msgstr "图片（PNG、JPEG、WebP、…）"
+
+#: src/hintergrund.rs:779
+msgid "Choose Background Image"
+msgstr "选择背景图片"
+
+#: src/hintergrund.rs:815 src/hintergrund.rs:828
+#, no-c-format
+msgid "Built-in image “{name}” ({file})"
+msgstr "内置图片“{name}”（{file}）"
+
+#: src/hintergrund.rs:895
+msgid "Writes desktop.ini; the desktop applies it immediately."
+msgstr "写入 desktop.ini；桌面会立即应用。"
+
+#: src/hintergrund.rs:900
+msgid "No change compared to the saved setting."
+msgstr "与已保存的设置相比没有变化。"
+
+#: src/hintergrund.rs:902
+msgid "Changed – not applied yet."
+msgstr "已更改 – 尚未应用。"
+
+#: src/hintergrund.rs:908
+msgid "Determining the desktop’s capabilities …"
+msgstr "正在检测桌面的功能…"
+
+#: src/hintergrund.rs:909 src/hintergrund_seite.rs:298
+msgid "Determining the capabilities of the running desktop …"
+msgstr "正在检测当前运行桌面的功能…"
+
+#: src/hintergrund.rs:916 src/hintergrund_seite.rs:304
+#, no-c-format
+msgid "The running desktop cannot display this: {reason}"
+msgstr "正在运行的桌面无法显示此内容：{reason}"
+
+#: src/hintergrund.rs:941
+msgid ""
+"desktop.ini has been changed elsewhere in the meantime – not overwritten. "
+"Please close the dialog and open it again."
+msgstr ""
+"desktop.ini 在此期间已在其他地方被更改 – 未覆盖。请关闭对话框并重新打开。"
+
+#: src/hintergrund_katalog.rs:41
+msgid "Querencia Deep Blue"
+msgstr "Querencia 深蓝"
+
+#: src/hintergrund_katalog.rs:47
+msgid "Querencia Blue Green"
+msgstr "Querencia 蓝绿"
+
+#: src/hintergrund_katalog.rs:53
+msgid "Querencia Blue Glow"
+msgstr "Querencia 蓝光"
+
+#: src/hintergrund_katalog.rs:59
+msgid "Querencia Ember"
+msgstr "Querencia 余烬"
+
+#: src/hintergrund_katalog.rs:65
+msgid "Querencia Hills"
+msgstr "Querencia 山丘"
+
+#: src/hintergrund_katalog.rs:71
+msgid "Querencia Coast"
+msgstr "Querencia 海岸"
+
+#: src/hintergrund_katalog.rs:77
+msgid "Querencia Dunes"
+msgstr "Querencia 沙丘"
+
+#: src/hintergrund_katalog.rs:83
+msgid "Querencia Lake"
+msgstr "Querencia 湖泊"
+
+#: src/hintergrund_katalog.rs:89
+msgid "Querencia Desert"
+msgstr "Querencia 沙漠"
+
+#: src/hintergrund_katalog.rs:95
+msgid "Querencia Mountains"
+msgstr "Querencia 群山"
+
+#: src/hintergrund_katalog.rs:101
+msgid "Querencia Beach"
+msgstr "Querencia 海滩"
+
+#: src/hintergrund_katalog.rs:107
+msgid "Querencia Glass"
+msgstr "Querencia 玻璃"
+
+#: src/hintergrund_katalog.rs:113
+msgid "Querencia Deep Blue with logo"
+msgstr "Querencia 深蓝（带徽标）"
+
+#: src/hintergrund_katalog.rs:119
+msgid "Querencia Deep Blue with wordmark"
+msgstr "Querencia 深蓝（带文字标识）"
+
+#: src/hintergrund_katalog.rs:125
+msgid "Querencia Deep Blue with watermark"
+msgstr "Querencia 深蓝（带水印）"
+
+#: src/hintergrund_katalog.rs:131
+msgid "Querencia Amber with logo"
+msgstr "Querencia 琥珀（带徽标）"
+
+#: src/hintergrund_katalog.rs:138 src/modell.rs:38
+msgid "Querencia Blue"
+msgstr "Querencia 蓝色"
+
+#: src/hintergrund_katalog.rs:144
+msgid "Querencia Evening"
+msgstr "Querencia 夜晚"
+
+#: src/hintergrund_katalog.rs:150
+msgid "Querencia Blue 2"
+msgstr "Querencia 蓝色 2"
+
+#: src/hintergrund_katalog.rs:156
+msgid "Querencia Earth"
+msgstr "Querencia 大地"
+
+#: src/hintergrund_katalog.rs:162
+msgid "Querencia Night"
+msgstr "Querencia 夜间"
+
+#: src/hintergrund_katalog.rs:271
+#, no-c-format
+msgid "{name} with logo"
+msgstr "{name}（带徽标）"
+
+#: src/hintergrund_seite.rs:47
+#, no-c-format
+msgid "Solid color {color}"
+msgstr "纯色 {color}"
+
+#: src/hintergrund_seite.rs:51
+#, no-c-format
+msgid "Built-in image “{name}”"
+msgstr "内置图片“{name}”"
+
+#: src/hintergrund_seite.rs:75
+msgid "Current background:"
+msgstr "当前背景："
+
+#: src/hintergrund_seite.rs:88
+msgid "Background …"
+msgstr "背景…"
+
+#: src/hintergrund_seite.rs:91
+msgid "Own image, solid-color background and style"
+msgstr "自定义图片、纯色背景和样式"
+
+#: src/hintergrund_seite.rs:99
+msgid "Own image, color and style"
+msgstr "自定义图片、颜色和样式"
+
+#: src/hintergrund_seite.rs:106
+msgid "Built-in Images"
+msgstr "内置图片"
+
+#: src/hintergrund_seite.rs:115
+#, no-c-format
+msgid ""
+"A click selects the image for the preview, “Apply” sets it as the "
+"background. The {format} version is used for this screen."
+msgstr ""
+"单击即可选中要预览的图片，“应用”会将其设为背景。此屏幕使用 {format} 版本。"
+
+#: src/hintergrund_seite.rs:126
+msgid ""
+"~/.config/querencia/desktop.ini [Background]; Querencia Desktop draws the "
+"background and reloads the file immediately when it changes."
+msgstr ""
+"~/.config/querencia/desktop.ini [Background]；Querencia Desktop 绘制背景，并"
+"在文件更改后立即重新加载。"
+
+#: src/hintergrund_seite.rs:135
+msgid "Discard Selection"
+msgstr "放弃选择"
+
+#: src/hintergrund_seite.rs:246
+#, no-c-format
+msgid "Style: {style}"
+msgstr "样式：{style}"
+
+#: src/hintergrund_seite.rs:281
+msgid "Choose an image from the gallery and “Apply”."
+msgstr "从图库中选择图片并单击“应用”。"
+
+#: src/hintergrund_seite.rs:291
+#, no-c-format
+msgid "Selected: {name} – not applied yet."
+msgstr "已选择：{name} – 尚未应用。"
+
+#: src/hintergrund_seite.rs:325
+msgid ""
+"desktop.ini has been changed elsewhere in the meantime – not overwritten. "
+"“Discard Selection” shows the current state."
+msgstr ""
+"desktop.ini 在此期间已在其他地方被更改 – 未覆盖。“放弃选择”会显示当前状态。"
+
+#: src/hintergrund_seite.rs:341
+#, no-c-format
+msgid ""
+"Applied at {time}; the desktop shows the image immediately. Previous setting "
+"saved as {name}."
+msgstr "已于 {time} 应用；桌面会立即显示该图片。之前的设置已保存为 {name}。"
+
+#: src/hintergrund_seite.rs:353
+#, no-c-format
+msgid "Applied at {time}; the desktop shows the image immediately."
+msgstr "已于 {time} 应用；桌面会立即显示该图片。"
+
+#: src/labwc_konfig.rs:255
+#, no-c-format
+msgid "{file} not readable ({error})"
+msgstr "无法读取 {file}（{error}）"
+
+#: src/labwc_konfig.rs:443
+msgid "an empty rc.xml is not written"
+msgstr "不会写入空的 rc.xml"
+
+#: src/labwc_konfig.rs:584
+msgid "labwc does not read the user copy"
+msgstr "labwc 不读取用户副本"
+
+#: src/labwc_konfig.rs:594
+#, no-c-format
+msgid "{program} cannot be started: {error}"
+msgstr "无法启动 {program}：{error}"
+
+#: src/labwc_konfig.rs:634
+msgid ""
+"Changes take effect immediately after “Apply” (labwc reloads its "
+"configuration)."
+msgstr "单击“应用”后更改立即生效（labwc 会重新加载其配置）"
+
+#: src/labwc_konfig.rs:637
+msgid ""
+"Effective from the next login. The running session does not read the user "
+"copy ~/.config/querencia/labwc yet; “Apply” saves there."
+msgstr ""
+"下次登录时生效. 当前会话尚不读取用户副本 ~/.config/querencia/labwc；“应用”会"
+"将其保存到那里。"
+
+#: src/labwc_konfig.rs:640
+msgid ""
+"No Querencia default for labwc was found, labwc’s built-in values are shown. "
+"“Apply” creates ~/.config/querencia/labwc; labwc reads it from the next "
+"login."
+msgstr ""
+"未找到 labwc 的 Querencia 默认配置，显示的是 labwc 内置值. “应用”会创建 "
+"~/.config/querencia/labwc；labwc 从下次登录起读取它。"
+
+#: src/labwc_konfig.rs:643
+msgid ""
+"Effective from the next login. There is no user copy yet, Querencia’s "
+"default is shown; “Apply” creates ~/.config/querencia/labwc, the session "
+"reads it from the next login."
+msgstr ""
+"下次登录时生效. 尚无用户副本，显示的是 Querencia 默认值；“应用”会创建 "
+"~/.config/querencia/labwc，会话从下次登录起读取它。"
+
+#: src/labwc_seite.rs:260
+msgid "New Default Available"
+msgstr "有新的默认配置可用"
+
+#: src/labwc_seite.rs:261
+msgid ""
+"Querencia has a newer default for rc.xml (e.g. new keyboard shortcuts). Your "
+"file was not replaced at login because it contains your own settings. “Adopt "
+"New Default” transfers your settings to the new default; the previous file "
+"is backed up."
+msgstr ""
+"Querencia 有更新版本的 rc.xml 默认配置（例如新的键盘快捷键）。由于您的文件包"
+"含自定义设置，登录时未被替换。“采用新默认配置”会将您的设置迁移到新默认配置；"
+"之前的文件将被备份。"
+
+#: src/labwc_seite.rs:264
+msgid "Adopt New Default"
+msgstr "采用新默认配置"
+
+#: src/labwc_seite.rs:392
+#, no-c-format
+msgid ""
+"Attention: {error}. labwc’s default values are shown; “Apply” writes nothing "
+"until the file is readable."
+msgstr ""
+"注意：{error}。显示的是 labwc 默认值；在文件可读之前，“应用”不会写入任何内"
+"容。"
+
+#: src/labwc_seite.rs:400
+#, no-c-format
+msgid ""
+"Attention: {error}. labwc’s default values are shown; “Apply” does not write "
+"rc.xml until the file is repaired (layout and pointer are saved anyway)."
+msgstr ""
+"注意：{error}。显示的是 labwc 默认值；在文件修复之前，“应用”不会写入 rc.xml"
+"（布局和指针仍会保存）。"
+
+#: src/labwc_seite.rs:439
+msgid "Changed – “Apply” saves."
+msgstr "已更改 – “应用”会保存。"
+
+#: src/labwc_seite.rs:441
+msgid "No change."
+msgstr "没有变化。"
+
+#: src/labwc_seite.rs:467
+msgid ""
+"The settings have been changed elsewhere in the meantime – not overwritten. "
+"“Reload” shows the current state."
+msgstr "设置在此期间已在其他地方被更改 – 未覆盖。“重新加载”会显示当前状态。"
+
+#: src/labwc_seite.rs:483
+#, no-c-format
+msgid "{error} (labwc configuration is already saved)"
+msgstr "{error}（labwc 配置已保存）"
+
+#: src/labwc_seite.rs:495
+msgid "GTK programs, panel and desktop pick it up immediately."
+msgstr "GTK 程序、面板和桌面会立即采用。"
+
+#: src/labwc_seite.rs:504
+msgid "labwc has reloaded its configuration."
+msgstr "labwc 已重新加载其配置。"
+
+#: src/labwc_seite.rs:507
+#, no-c-format
+msgid "Reloading failed: {error}."
+msgstr "重新加载失败：{error}。"
+
+#: src/labwc_seite.rs:509
+msgid "Saved in ~/.config/querencia/labwc; effective from the next login."
+msgstr "已保存到 ~/.config/querencia/labwc；下次登录时生效。"
+
+#: src/labwc_seite.rs:520 src/labwc_seite.rs:547
+#, no-c-format
+msgid "Previously saved as {names}."
+msgstr "之前已保存为 {names}。"
+
+#: src/labwc_seite.rs:540
+msgid "New default adopted, your settings remain."
+msgstr "已采用新默认配置，您的设置保持不变。"
+
+#: src/labwc_seite.rs:543
+msgid "labwc has reloaded."
+msgstr "labwc 已重新加载。"
+
+#: src/labwc_seite.rs:558
+#, no-c-format
+msgid "New default not adopted: {error}"
+msgstr "未采用新默认配置：{error}"
+
+#: src/labwc_xml.rs:123
+#, no-c-format
+msgid "rc.xml is not valid XML ({error})"
+msgstr "rc.xml 不是有效的 XML（{error}）"
+
+#: src/labwc_xml.rs:134
+#, no-c-format
+msgid "rc.xml: root is <{root}>, not <labwc_config>"
+msgstr "rc.xml：根元素为 <{root}>，而非 <labwc_config>"
+
+#: src/labwc_xml.rs:575
+msgid "rc.xml contains changes outside the settings – please merge by hand"
+msgstr "rc.xml 包含设置范围之外的更改 – 请手动合并"
+
+#: src/main.rs:182 src/main.rs:195
+msgid "Querencia Settings"
+msgstr "Querencia 设置"
+
+#: src/maus.rs:23
+msgid "Larger (48)"
+msgstr "较大（48）"
+
+#: src/maus.rs:24
+msgid "Very large (64)"
+msgstr "超大（64）"
+
+#: src/maus.rs:88
+msgid ""
+"~/.config/querencia/labwc: rc.xml <mouse><doubleClickTime>, "
+"<libinput><device category=\"default\">; environment.d/zz-querencia-"
+"einstellungen.env (XCURSOR_THEME, XCURSOR_SIZE)."
+msgstr ""
+"~/.config/querencia/labwc：rc.xml <mouse><doubleClickTime>、"
+"<libinput><device category=\"default\">；environment.d/zz-querencia-"
+"einstellungen.env（XCURSOR_THEME、XCURSOR_SIZE）。"
+
+#: src/maus.rs:199
+msgid "Pointer Motion"
+msgstr "指针移动"
+
+#: src/maus.rs:204
+msgid "Slow"
+msgstr "慢"
+
+#: src/maus.rs:206
+msgid "Fast"
+msgstr "快"
+
+#: src/maus.rs:215
+msgid "Speed:"
+msgstr "速度："
+
+#: src/maus.rs:217
+msgid "Acceleration (fast movements travel further)"
+msgstr "加速（移动越快，指针移动得越远）"
+
+#: src/maus.rs:221
+msgid "Buttons and Wheel"
+msgstr "按钮和滚轮"
+
+#: src/maus.rs:224
+msgid "Double-click timeout (milliseconds):"
+msgstr "双击超时（毫秒）："
+
+#: src/maus.rs:227
+msgid ""
+"Applies to labwc (title bars, window frames); GTK programs have their own "
+"setting."
+msgstr "适用于 labwc（标题栏、窗口边框）；GTK 程序有自己的设置。"
+
+#: src/maus.rs:231
+msgid "Left-handed (swap left and right buttons)"
+msgstr "左手模式（交换左右按钮）"
+
+#: src/maus.rs:233
+msgid "Natural scrolling (content follows the fingers)"
+msgstr "自然滚动（内容跟随手指移动）"
+
+#: src/maus.rs:237
+msgid "Applies to all mice and touchpads without their own profile in rc.xml."
+msgstr "适用于 rc.xml 中没有单独配置的所有鼠标和触摸板。"
+
+#: src/maus.rs:256
+msgid ""
+"Pointer of labwc (window frames, desktop) and GTK programs immediately after "
+"“Apply”, in other programs from the next login."
+msgstr ""
+"labwc（窗口边框、桌面）和 GTK 程序的指针在单击“应用”后立即生效，其他程序从下"
+"次登录起生效。"
+
+#: src/maus.rs:348
+msgid "Default"
+msgstr "默认"
+
+#: src/modell.rs:39
+msgid "Tango Blue"
+msgstr "Tango 蓝色"
+
+#: src/modell.rs:40
+msgid "Anthracite"
+msgstr "无烟煤色"
+
+#: src/modell.rs:42
+msgid "Querencia Orange"
+msgstr "Querencia 橙色"
+
+#: src/modell.rs:45
+msgid "Slate"
+msgstr "石板灰"
+
+#: src/modell.rs:46
+msgid "Moss"
+msgstr "苔藓绿"
+
+#: src/modell.rs:47
+msgid "Wine"
+msgstr "酒红"
+
+#: src/modell.rs:48
+msgid "Sand"
+msgstr "沙色"
+
+#: src/modell.rs:49
+msgid "Fog"
+msgstr "雾灰"
+
+#: src/modell.rs:50
+msgid "Black"
+msgstr "黑色"
+
+#: src/modell.rs:118
+msgid "Zoom"
+msgstr "填充屏幕"
+
+#: src/modell.rs:119
+msgid "Scaled"
+msgstr "适应屏幕"
+
+#: src/modell.rs:120
+msgid "Centered"
+msgstr "居中"
+
+#: src/modell.rs:121
+msgid "Stretched"
+msgstr "拉伸"
+
+#: src/modell.rs:122
+msgid "Tiled"
+msgstr "平铺"
+
+#: src/modell.rs:304
+msgid ""
+"A plain solid-color background needs the desktop extension (Type=color); the "
+"running desktop shows the built-in image instead."
+msgstr "纯色背景需要桌面扩展（Type=color）；当前运行的桌面会改为显示内置图像。"
+
+#: src/modell.rs:310
+#, no-c-format
+msgid ""
+"“{style}” needs the desktop extension; the running desktop shows “{zoom}” "
+"instead."
+msgstr "“{style}”需要桌面扩展；当前运行的桌面会改为显示“{zoom}”。"
+
+#: src/panels.rs:20
+msgid "Applications"
+msgstr "应用程序"
+
+#: src/panels.rs:21
+msgid "Places"
+msgstr "位置"
+
+#: src/panels.rs:22
+msgid "System"
+msgstr "系统"
+
+#: src/panels.rs:23
+msgid "Window List"
+msgstr "窗口列表"
+
+#: src/panels.rs:24
+msgid "Workspace Switcher"
+msgstr "工作区切换器"
+
+#: src/panels.rs:25
+msgid "Clock"
+msgstr "时钟"
+
+#: src/panels.rs:26
+msgid "Volume"
+msgstr "音量"
+
+#: src/panels.rs:31 src/xkb.rs:71
+msgid "left"
+msgstr "左"
+
+#: src/panels.rs:32
+msgid "center"
+msgstr "居中"
+
+#: src/panels.rs:33 src/xkb.rs:72
+msgid "right"
+msgstr "右"
+
+#: src/panels.rs:42
+msgid "Top Panel"
+msgstr "顶部面板"
+
+#: src/panels.rs:43
+msgid "Bottom Panel"
+msgstr "底部面板"
+
+#: src/panels.rs:44
+msgid "Left Panel"
+msgstr "左侧面板"
+
+#: src/panels.rs:45
+msgid "Right Panel"
+msgstr "右侧面板"
+
+#: src/panels.rs:46
+#, no-c-format
+msgid "Panel ({edge})"
+msgstr "面板（{edge}）"
+
+#: src/panels.rs:63
+#, no-c-format
+msgid "Launcher “{name}”"
+msgstr "启动器“{name}”"
+
+#: src/panels.rs:114
+#, no-c-format
+msgid "{panel} ({height} pixels):"
+msgstr "{panel}（{height} 像素）："
+
+#: src/panels.rs:119
+msgid "empty"
+msgstr "空"
+
+#: src/panels.rs:143
+#, no-c-format
+msgid "not readable ({error}) – the panel then uses its default layout"
+msgstr "无法读取（{error}）– 面板将使用默认布局"
+
+#: src/panels.rs:151
+msgid ""
+"not present yet – the panel shows its default layout and creates the file at "
+"the first change"
+msgstr "尚不存在 – 面板会显示默认布局，并在首次更改时创建该文件"
+
+#: src/panels.rs:184
+msgid "You set up the panels directly on the panel, as in GNOME 2."
+msgstr "与 GNOME 2 一样，您可以直接在面板上完成面板设置。"
+
+#: src/panels.rs:187
+msgid ""
+"The panel saves every change immediately; this page shows the saved layout."
+msgstr "面板会立即保存每次更改；此页面显示已保存的布局。"
+
+#: src/panels.rs:196
+msgid "How It Works"
+msgstr "使用说明"
+
+#: src/panels.rs:203
+msgid ""
+"Add: right-click a free spot on the panel → “Add to Panel …” (menus, clock, "
+"volume, network, application launcher). The item goes into the clicked part "
+"of the panel."
+msgstr ""
+"添加：在面板空白处右键 → “添加到面板…”（菜单、时钟、音量、网络、应用程序启动"
+"器）。该项目会添加到所点击的面板区域。"
+
+#: src/panels.rs:206
+msgid ""
+"Move: right-click an item → “Move Left”, “Move Right”, “Move to the Left "
+"Edge”, “Move to the Right Edge”; or drag it with the middle mouse button (or "
+"Alt and the left button)."
+msgstr ""
+"移动：右键点击项目 → “向左移动”、“向右移动”、“到左边缘”、“到右边缘”；也可以按"
+"住鼠标中键拖动（或按住 Alt 并用左键拖动）。"
+
+#: src/panels.rs:209
+msgid ""
+"Remove: right-click a launcher, the clock or the volume control → “Remove "
+"From Panel”."
+msgstr "移除：右键点击启动器、时钟或音量控制 → “从面板移除”。"
+
+#: src/panels.rs:222
+msgid "Saved Layout"
+msgstr "已保存的布局"
+
+#: src/panels.rs:234
+msgid ""
+"Position and height of the two panels are fixed (see above); a menu item for "
+"this comes with a later version of the panel."
+msgstr ""
+"两个面板的位置和高度是固定的（见上文）；用于调整的菜单项将在后续版本的面板中"
+"提供。"
+
+#: src/panels.rs:242
+#, no-c-format
+msgid "{file} (format version 1), written by the panel"
+msgstr "{file}（格式版本 1），由面板写入"
+
+#. TRANSLATORS: address of the online help in your language; only change “/en/” if querencialinux.org has docs in your language
+#: src/produkt.rs:27
+msgid "https://querencialinux.org/en/docs/"
+msgstr "https://querencialinux.org/en/docs/"
+
+#: src/schriften.rs:91
+msgid ""
+"gsettings org.gnome.desktop.interface (font-name, document-font-name, "
+"monospace-font-name); ~/.config/querencia/labwc/rc.xml <theme><font "
+"place=\"ActiveWindow\"> and \"InactiveWindow\" (name, size, weight)."
+msgstr ""
+"gsettings org.gnome.desktop.interface（font-name、document-font-name、"
+"monospace-font-name）；~/.config/querencia/labwc/rc.xml <theme><font "
+"place=\"ActiveWindow\"> 和 \"InactiveWindow\"（name、size、weight）。"
+
+#: src/schriften.rs:141
+msgid ""
+"The program fonts take effect immediately after “Apply” in all GTK programs, "
+"in the panel and on the desktop. The window title font also takes effect "
+"immediately (labwc reloads its configuration)."
+msgstr ""
+"点击“应用”后，程序字体会立即在所有 GTK 程序、面板和桌面中生效. 窗口标题字体也"
+"会立即生效（labwc 会重新加载其配置）。"
+
+#: src/schriften.rs:144
+msgid ""
+"The program fonts take effect immediately after “Apply” in all GTK programs, "
+"in the panel and on the desktop. The window title font takes effect from the "
+"next login."
+msgstr ""
+"点击“应用”后，程序字体会立即在所有 GTK 程序、面板和桌面中生效. 窗口标题字体将"
+"从下次登录起生效。"
+
+#: src/schriften.rs:153
+msgid "Program Fonts"
+msgstr "程序字体"
+
+#: src/schriften.rs:157
+msgid "Application Font"
+msgstr "应用程序字体"
+
+#: src/schriften.rs:158
+msgid "Document Font"
+msgstr "文档字体"
+
+#: src/schriften.rs:159
+msgid "Monospace Font"
+msgstr "等宽字体"
+
+#: src/schriften.rs:161
+msgid "Applications:"
+msgstr "应用程序："
+
+#: src/schriften.rs:162
+msgid "Documents:"
+msgstr "文档："
+
+#: src/schriften.rs:163
+msgid "Monospace:"
+msgstr "等宽："
+
+#: src/schriften.rs:174
+msgid ""
+"“Applications” applies to menus, buttons and labels, “Documents” to text "
+"content, “Monospace” to terminal and source code. The font chooser shows all "
+"installed fonts."
+msgstr ""
+"“应用程序”适用于菜单、按钮和标签，“文档”适用于文本内容，“等宽”适用于终端和源"
+"代码。字体选择器会显示所有已安装的字体。"
+
+#: src/schriften.rs:179
+msgid "Window Titles"
+msgstr "窗口标题"
+
+#: src/schriften.rs:182
+msgid "Window Title Font"
+msgstr "窗口标题字体"
+
+#: src/schriften.rs:189
+msgid ""
+"For active and inactive windows; the same value is in the “Window Design” "
+"section. Bold is applied, italic is not."
+msgstr ""
+"用于活动和非活动窗口；同样的值也位于“窗口样式”部分。会应用粗体，不会应用斜"
+"体。"
+
+#: src/sprache.rs:367
+msgid "US units"
+msgstr "美制单位"
+
+#: src/sprache.rs:369
+msgid "metric"
+msgstr "公制"
+
+#: src/sprache.rs:371
+#, no-c-format
+msgid ""
+"Date {date} · Time {time} · Number {number} · Currency {currency} · Paper "
+"{paper} · Units {units}"
+msgstr ""
+"日期 {date} · 时间 {time} · 数字 {number} · 货币 {currency} · 纸张 {paper} · "
+"度量单位 {units}"
+
+#: src/sprache.rs:434
+#, no-c-format
+msgid "This session: texts {language}, formats {formats} ({variables})."
+msgstr "本次会话：文本 {language}，格式 {formats}（{variables}）。"
+
+#: src/sprache.rs:449
+msgid "Language and Region"
+msgstr "语言和地区"
+
+#: src/sprache.rs:451
+msgid ""
+"~/.config/querencia/labwc/environment.d/zz-querencia-einstellungen.env "
+"(LANG, LANGUAGE, LC_TIME, LC_NUMERIC, LC_MONETARY, LC_PAPER, LC_MEASUREMENT; "
+"default in environment); languages from the catalogs of this program, "
+"formats from “locale -a”."
+msgstr ""
+"~/.config/querencia/labwc/environment.d/zz-querencia-einstellungen.env"
+"（LANG、LANGUAGE、LC_TIME、LC_NUMERIC、LC_MONETARY、LC_PAPER、"
+"LC_MEASUREMENT；默认值在 environment 中）；语言来自本程序的翻译目录，格式来"
+"自“locale -a”。"
+
+#: src/sprache.rs:482
+#, no-c-format
+msgid ""
+"Effective from the next login. Programs receive language and formats when "
+"they start; programs that are already running keep theirs. Querencia’s "
+"default: texts {language}, formats {formats} (LANGUAGE={language_variable}, "
+"LANG={lang_variable})."
+msgstr ""
+"从下次登录起生效. 程序在启动时会接收语言和格式；已在运行的程序则保留原有设"
+"置。Querencia 的默认值：文本 {language}，格式 {formats}"
+"（LANGUAGE={language_variable}，LANG={lang_variable}）。"
+
+#: src/sprache.rs:499
+msgid "Display Language"
+msgstr "显示语言"
+
+#: src/sprache.rs:502
+msgid ""
+"Language of menus and texts (LANGUAGE). Offered are languages with a "
+"translation for which a locale is installed; programs without a translation "
+"show English."
+msgstr ""
+"菜单和文本的语言（LANGUAGE）。会列出有翻译且已安装对应区域设置的语言；没有翻"
+"译的程序会显示英文。"
+
+#: src/sprache.rs:507
+msgid "Formats"
+msgstr "格式"
+
+#: src/sprache.rs:519
+msgid ""
+"Date and time, numbers, currency, paper and units (LC_TIME, LC_NUMERIC, "
+"LC_MONETARY, LC_PAPER, LC_MEASUREMENT)."
+msgstr ""
+"日期和时间、数字、货币、纸张与度量单位（LC_TIME、LC_NUMERIC、LC_MONETARY、"
+"LC_PAPER、LC_MEASUREMENT）。"
+
+#: src/sprache.rs:561
+#, no-c-format
+msgid "{language} (no translation)"
+msgstr "{language}（无翻译）"
+
+#: src/sprache.rs:584
+#, no-c-format
+msgid "{locale} (not installed)"
+msgstr "{locale}（未安装）"
+
+#: src/standardanwendungen.rs:20
+msgid "Default Applications"
+msgstr "默认应用程序"
+
+#: src/standardanwendungen.rs:174
+#, no-c-format
+msgid "{program} (not installed)"
+msgstr "{program}（未安装）"
+
+#: src/standardanwendungen.rs:184
+msgid "No suitable application installed"
+msgstr "未安装合适的应用程序"
+
+#: src/standardanwendungen.rs:186
+msgid "(not set)"
+msgstr "（未设置）"
+
+#: src/standardanwendungen.rs:228
+msgid ""
+"Which application opens files and addresses – in Querencia Files, on the "
+"desktop and in all programs that open via GIO. A change takes effect "
+"immediately."
+msgstr ""
+"决定由哪个应用程序打开文件和地址 – 适用于 Querencia 文件、桌面以及所有通过 "
+"GIO 打开的程序。更改会立即生效。"
+
+#: src/standardanwendungen.rs:261 src/tastatur.rs:307
+msgid "Change …"
+msgstr "更改…"
+
+#: src/standardanwendungen.rs:275
+msgid ""
+"Terminal: panel and desktop always open Querencia Terminal. There is no MIME "
+"type and no way to write it via GIO for terminals; the choice follows with a "
+"separate building block."
+msgstr ""
+"终端：面板和桌面始终打开 Querencia 终端。终端没有 MIME 类型，也无法通过 GIO "
+"写入；此项选择将在后续的独立组件中提供。"
+
+#: src/standardanwendungen.rs:289
+#, no-c-format
+msgid ""
+"{file} (user file; if it is missing, the system default applies). Only this "
+"file is written."
+msgstr "{file}（用户文件；若不存在，则应用系统默认值）。只会写入此文件。"
+
+#: src/standardanwendungen.rs:295
+#, no-c-format
+msgid "{file} takes precedence – entries there apply before this page."
+msgstr "{file} 优先 – 其中的条目会先于本页面的设置生效。"
+
+#: src/standardanwendungen.rs:321
+#, no-c-format
+msgid "Choose Default Application – {category}"
+msgstr "选择默认应用程序 – {category}"
+
+#: src/standardanwendungen.rs:337
+#, no-c-format
+msgid "<b>{category}</b> opens: {types}"
+msgstr "<b>{category}</b> 可打开：{types}"
+
+#: src/standardanwendungen.rs:368
+#, no-c-format
+msgid "{name} (suggestion)"
+msgstr "{name}（推荐）"
+
+#: src/standardanwendungen.rs:371
+#, no-c-format
+msgid "{name} – current"
+msgstr "{name} – 当前"
+
+#: src/standardanwendungen.rs:396
+#, no-c-format
+msgid "Suggestion {id} is not installed."
+msgstr "推荐的应用 {id} 未安装。"
+
+#: src/standardanwendungen.rs:439
+#, no-c-format
+msgid ""
+"{category}: “{application}” is now the default for {types}. Saved in {file}."
+msgstr ""
+"{category}：“{application}”现在是 {types} 的默认应用。已保存到 {file}。"
+
+#: src/standardanwendungen.rs:449
+#, no-c-format
+msgid ""
+"{category}: saved, but GIO still reports “{application}” – a list with "
+"precedence ({lists}) sets something else."
+msgstr ""
+"{category}：已保存，但 GIO 仍报告“{application}” – 某个具有优先级的列表"
+"（{lists}）指定了其他内容。"
+
+#: src/standardanwendungen.rs:453
+msgid "(none)"
+msgstr "（无）"
+
+#: src/standardanwendungen.rs:466
+#, no-c-format
+msgid "{category}: not saved – {error}"
+msgstr "{category}：未保存 – {error}"
+
+#: src/standardanwendungen_modell.rs:44
+msgid "Web Browser"
+msgstr "网页浏览器"
+
+#: src/standardanwendungen_modell.rs:56
+msgid "Email"
+msgstr "电子邮件"
+
+#: src/standardanwendungen_modell.rs:63
+msgid "Text Editor"
+msgstr "文本编辑器"
+
+#: src/standardanwendungen_modell.rs:70
+msgid "Terminal"
+msgstr "终端"
+
+#: src/standardanwendungen_modell.rs:77
+msgid "Images"
+msgstr "图像"
+
+#: src/standardanwendungen_modell.rs:92
+msgid "Music"
+msgstr "音乐"
+
+#: src/standardanwendungen_modell.rs:106
+msgid "Video"
+msgstr "视频"
+
+#: src/standardanwendungen_modell.rs:119
+msgid "File Manager"
+msgstr "文件管理器"
+
+#: src/standardanwendungen_modell.rs:126
+msgid "PDF Documents"
+msgstr "PDF 文档"
+
+#: src/standardanwendungen_modell.rs:133
+msgid "Archives"
+msgstr "归档"
+
+#: src/tastatur.rs:120
+msgid "No additional layouts."
+msgstr "没有其他布局。"
+
+#: src/tastatur.rs:130
+msgid "Move Up"
+msgstr "上移"
+
+#: src/tastatur.rs:131
+msgid "Move Down"
+msgstr "下移"
+
+#: src/tastatur.rs:133
+msgid "Remove"
+msgstr "移除"
+
+#: src/tastatur.rs:145
+msgid "None"
+msgstr "无"
+
+#: src/tastatur.rs:235
+msgid ""
+"~/.config/querencia/labwc: rc.xml <keyboard> (repeat, Num Lock), "
+"environment.d/zz-querencia-einstellungen.env (XKB_DEFAULT_LAYOUT, "
+"XKB_DEFAULT_VARIANT, XKB_DEFAULT_OPTIONS; default in environment)."
+msgstr ""
+"~/.config/querencia/labwc：rc.xml <keyboard>（按键重复、Num Lock），"
+"environment.d/zz-querencia-einstellungen.env（XKB_DEFAULT_LAYOUT、"
+"XKB_DEFAULT_VARIANT、XKB_DEFAULT_OPTIONS；默认值在 environment 中）。"
+
+#: src/tastatur.rs:301
+msgid "Keyboard Layout"
+msgstr "键盘布局"
+
+#: src/tastatur.rs:311
+msgid ""
+"Applies to all programs. labwc applies the layout immediately with “Apply” "
+"as soon as the session reads the user copy."
+msgstr ""
+"应用于所有程序。点击“应用”后，只要会话读取了用户副本，labwc 就会立即应用该布"
+"局。"
+
+#: src/tastatur.rs:316
+msgid "Key Repeat"
+msgstr "按键重复"
+
+#: src/tastatur.rs:319
+msgid "Delay before repeating (milliseconds):"
+msgstr "开始重复前的延迟（毫秒）："
+
+#: src/tastatur.rs:324
+msgid "Speed (characters per second):"
+msgstr "速度（字符/秒）："
+
+#: src/tastatur.rs:328
+msgid "Try it here (after “Apply”)"
+msgstr "在此试用（点击“应用”后）"
+
+#: src/tastatur.rs:333
+msgid "Turn on Num Lock at login"
+msgstr "登录时启用 Num Lock"
+
+#: src/tastatur.rs:335
+msgid "labwc sets Num Lock when a keyboard is detected (login, plugging in)."
+msgstr "当检测到键盘时（登录、插入键盘），labwc 会设置 Num Lock。"
+
+#: src/tastatur.rs:341
+msgid "Additional Layouts and Switching"
+msgstr "其他布局与切换"
+
+#: src/tastatur.rs:342
+msgid ""
+"With several layouts the switch key changes to the next one in turn; after "
+"login the first one applies."
+msgstr "使用多个布局时，切换键会依次切换到下一个；登录后应用第一个布局。"
+
+#: src/tastatur.rs:347
+msgid "Add Layout …"
+msgstr "添加布局…"
+
+#: src/tastatur.rs:350
+msgid "Switch layouts with:"
+msgstr "切换布局的按键："
+
+#: src/tastatur.rs:358
+msgid ""
+"The panel does not show the active layout yet; a layout indicator follows "
+"with a later version of the panel."
+msgstr "面板尚未显示当前布局；布局指示器将在面板的后续版本中提供。"
+
+#: src/tastatur.rs:441
+msgid "Choose Keyboard Layout"
+msgstr "选择键盘布局"
+
+#: src/tastatur.rs:453
+msgid "Search, e.g. German, Switzerland, Dvorak"
+msgstr "搜索，例如 German、Switzerland、Dvorak"
+
+#: src/tastatur.rs:479
+msgid "Select"
+msgstr "选择"
+
+#: src/treiber.rs:71
+msgid "Restart the computer to load the new driver."
+msgstr "重启计算机以加载新驱动。"
+
+#: src/treiber.rs:77
+msgid "Restart …"
+msgstr "重启…"
+
+#: src/treiber.rs:78
+msgid ""
+"Opens the restart question of the session; nothing restarts without your "
+"confirmation."
+msgstr "打开会话的重启确认对话框；未经您确认不会重启任何内容。"
+
+#: src/treiber.rs:93
+msgid ""
+"ubuntu-drivers (devices, list), /sys/bus/pci/devices, dpkg, querencia-"
+"sitzung --grafik-pruefen; changes through PackageKit"
+msgstr ""
+"ubuntu-drivers（devices、list）、/sys/bus/pci/devices、dpkg、querencia-"
+"sitzung --grafik-pruefen；通过 PackageKit 更改"
+
+#: src/treiber.rs:158
+#, no-c-format
+msgid "NVIDIA driver {version} with open kernel modules"
+msgstr "NVIDIA 驱动 {version}（开源内核模块）"
+
+#: src/treiber.rs:159
+#, no-c-format
+msgid "NVIDIA driver {version}"
+msgstr "NVIDIA 驱动 {version}"
+
+#: src/treiber.rs:160
+#, no-c-format
+msgid "NVIDIA server driver {version} with open kernel modules"
+msgstr "NVIDIA 服务器驱动 {version}（开源内核模块）"
+
+#: src/treiber.rs:164
+#, no-c-format
+msgid "NVIDIA server driver {version}"
+msgstr "NVIDIA 服务器驱动 {version}"
+
+#: src/treiber.rs:168
+msgid "Free driver nouveau (Querencia default)"
+msgstr "自由驱动 nouveau（Querencia 默认）"
+
+#: src/treiber.rs:169
+#, no-c-format
+msgid "Free driver {module}"
+msgstr "自由驱动 {module}"
+
+#: src/treiber.rs:177
+#, no-c-format
+msgid "package {package}"
+msgstr "软件包 {package}"
+
+#: src/treiber.rs:179
+msgid "free"
+msgstr "自由"
+
+#: src/treiber.rs:181
+msgid "proprietary"
+msgstr "专有"
+
+#: src/treiber.rs:185
+msgid "recommended by Ubuntu"
+msgstr "Ubuntu 推荐"
+
+#: src/treiber.rs:188
+msgid "third-party source"
+msgstr "第三方源"
+
+#: src/treiber.rs:191
+msgid "in use"
+msgstr "使用中"
+
+#: src/treiber.rs:192
+msgid "installed, in use after a restart"
+msgstr "已安装，重启后使用"
+
+#: src/treiber.rs:193
+msgid "available"
+msgstr "可用"
+
+#: src/treiber.rs:194
+msgid "not installed"
+msgstr "未安装"
+
+#: src/treiber.rs:202
+msgid "Not authorized: the password was not accepted."
+msgstr "未授权：密码未被接受。"
+
+#: src/treiber.rs:203
+msgid ""
+"The password dialog of the session (polkit agent) is not running. Log out "
+"and in again."
+msgstr "会话的密码对话框（polkit 代理）未运行。请注销后重新登录。"
+
+#: src/treiber.rs:206
+msgid ""
+"Another program is installing software right now. Try again when it has "
+"finished."
+msgstr "另一个程序正在安装软件。请在其完成后重试。"
+
+#: src/treiber.rs:209
+msgid "No network connection."
+msgstr "无网络连接。"
+
+#: src/treiber.rs:211
+#, no-c-format
+msgid "Package not found: {details}"
+msgstr "未找到软件包：{details}"
+
+#: src/treiber.rs:214
+#, no-c-format
+msgid "Packages conflict: {details}"
+msgstr "软件包冲突：{details}"
+
+#: src/treiber.rs:216
+msgid "The package management (PackageKit) stopped."
+msgstr "软件包管理（PackageKit）已停止。"
+
+#: src/treiber.rs:217
+msgid "Cancelled."
+msgstr "已取消。"
+
+#: src/treiber.rs:218
+#, no-c-format
+msgid "Package management error: {code} {details}"
+msgstr "软件包管理错误：{code} {details}"
+
+#: src/treiber.rs:237
+msgid "Looking for graphics cards and drivers …"
+msgstr "正在查找显卡和驱动程序…"
+
+#: src/treiber.rs:261
+msgid "The search for drivers failed."
+msgstr "查找驱动程序失败。"
+
+#: src/treiber.rs:273
+msgid "Graphics"
+msgstr "图形"
+
+#: src/treiber.rs:291 src/treiber.rs:303
+msgid "Graphics card:"
+msgstr "显卡："
+
+#: src/treiber.rs:291
+msgid "none found"
+msgstr "未找到"
+
+#: src/treiber.rs:310
+msgid "Kernel driver:"
+msgstr "内核驱动："
+
+#: src/treiber.rs:313
+#, no-c-format
+msgid "{module} (free)"
+msgstr "{module}（自由）"
+
+#: src/treiber.rs:315
+#, no-c-format
+msgid "{module} (proprietary)"
+msgstr "{module}（专有）"
+
+#: src/treiber.rs:316
+msgid "none loaded"
+msgstr "未加载"
+
+#: src/treiber.rs:322
+msgid "OpenGL renderer:"
+msgstr "OpenGL 渲染器："
+
+#: src/treiber.rs:326
+msgid "not measured"
+msgstr "未测量"
+
+#: src/treiber.rs:333
+msgid "Graphics card OpenGL:"
+msgstr "显卡 OpenGL："
+
+#: src/treiber.rs:336
+msgid "This session:"
+msgstr "本次会话："
+
+#: src/treiber.rs:338
+msgid "OpenGL on the graphics card with the free driver"
+msgstr "使用自由驱动时显卡上的 OpenGL"
+
+#: src/treiber.rs:340
+msgid "OpenGL on the graphics card with the proprietary NVIDIA driver"
+msgstr "使用 NVIDIA 专有驱动时显卡上的 OpenGL"
+
+#: src/treiber.rs:343
+msgid "Software rendering: switched on in ~/.config/querencia/grafik.ini"
+msgstr "软件渲染：已在 ~/.config/querencia/grafik.ini 中启用"
+
+#: src/treiber.rs:345
+msgid ""
+"Software rendering: the session switched over at login because of a graphics "
+"problem with this card"
+msgstr "软件渲染：由于此显卡存在图形问题，会话在登录时已切换"
+
+#: src/treiber.rs:348
+msgid ""
+"Software rendering: no 3D acceleration, for example in a virtual machine "
+"without 3D graphics"
+msgstr "软件渲染：无 3D 加速，例如在没有 3D 图形的虚拟机中"
+
+#: src/treiber.rs:351
+msgid "unknown"
+msgstr "未知"
+
+#: src/treiber.rs:359
+msgid "Available Drivers"
+msgstr "可用驱动"
+
+#: src/treiber.rs:360
+msgid ""
+"Querencia default: the free driver. Choose the NVIDIA driver only if you "
+"need it."
+msgstr "Querencia 默认：自由驱动。仅在需要时选择 NVIDIA 驱动。"
+
+#: src/treiber.rs:365
+msgid ""
+"The list of drivers comes from the program ubuntu-drivers (package ubuntu-"
+"drivers-common), which is not installed."
+msgstr ""
+"驱动列表来自程序 ubuntu-drivers（软件包 ubuntu-drivers-common），该程序尚未安"
+"装。"
+
+#: src/treiber.rs:368
+msgid "Install ubuntu-drivers-common …"
+msgstr "安装 ubuntu-drivers-common…"
+
+#: src/treiber.rs:383
+#, no-c-format
+msgid "ubuntu-drivers did not answer: {error}"
+msgstr "ubuntu-drivers 未响应：{error}"
+
+#: src/treiber.rs:393
+msgid "This computer needs no additional drivers."
+msgstr "此计算机不需要其他驱动。"
+
+#: src/treiber.rs:454
+msgid "Search Again"
+msgstr "重新搜索"
+
+#: src/treiber.rs:466
+msgid "Revert"
+msgstr "还原"
+
+#: src/treiber.rs:467
+msgid "Apply Changes"
+msgstr "应用更改"
+
+#: src/treiber.rs:487
+msgid "Software OpenGL in the session"
+msgstr "会话中的软件 OpenGL"
+
+#: src/treiber.rs:489
+msgid ""
+"With the free nouveau driver, programs draw OpenGL through Mesa zink on the "
+"Vulkan driver NVK. On NVIDIA cards this made web pages in Messages and "
+"Firefox crash or freeze. That is why the session switches OpenGL to software "
+"(llvmpipe) at login when it finds zink on NVK. Vulkan stays on the graphics "
+"card."
+msgstr ""
+"使用自由驱动 nouveau 时，程序通过运行在 Vulkan 驱动 NVK 上的 Mesa zink 绘制 "
+"OpenGL。在 NVIDIA 显卡上，这会导致“消息”和 Firefox 中的网页崩溃或卡死。因此，"
+"当会话在登录时发现 NVK 上的 zink，会将 OpenGL 切换为软件渲染（llvmpipe）。"
+"Vulkan 仍在显卡上运行。"
+
+#: src/treiber.rs:492
+msgid ""
+"Everything keeps working, but OpenGL is drawn by the processor: video, 3D "
+"and web pages with WebGL are slower and need more memory."
+msgstr ""
+"一切仍可正常工作，但 OpenGL 由处理器绘制：视频、3D 内容和带 WebGL 的网页会更"
+"慢，并且需要更多内存。"
+
+#: src/treiber.rs:495
+msgid ""
+"The NVIDIA driver makes the fallback unnecessary: OpenGL then runs on the "
+"graphics card, and the session notices this at the next login by itself."
+msgstr ""
+"NVIDIA 驱动可免去这种回退：OpenGL 随后会在显卡上运行，会话会在下次登录时自行"
+"检测到。"
+
+#: src/treiber.rs:502
+msgid ""
+"~/.config/querencia/grafik.ini switches software OpenGL on for every login "
+"(Software-OpenGL=an)."
+msgstr ""
+"~/.config/querencia/grafik.ini 为每次登录启用软件 OpenGL（Software-"
+"OpenGL=an）。"
+
+#: src/treiber.rs:505
+msgid ""
+"~/.config/querencia/grafik.ini switches software OpenGL off for every login "
+"(Software-OpenGL=aus)."
+msgstr ""
+"~/.config/querencia/grafik.ini 为每次登录关闭软件 OpenGL（Software-"
+"OpenGL=aus）。"
+
+#: src/treiber.rs:508
+msgid ""
+"The session decides at every login (automatic). It can be fixed in ~/.config/"
+"querencia/grafik.ini: [Grafik] Software-OpenGL = an or aus."
+msgstr ""
+"每次登录时由会话自动决定。可在 ~/.config/querencia/grafik.ini 中固定："
+"[Grafik] Software-OpenGL = an 或 aus。"
+
+#: src/treiber.rs:574
+msgid "Change Driver?"
+msgstr "更换驱动？"
+
+#: src/treiber.rs:588
+msgid "These packages will be removed:"
+msgstr "将移除以下软件包："
+
+#: src/treiber.rs:590
+msgid "These packages will be installed:"
+msgstr "将安装以下软件包："
+
+#: src/treiber.rs:602
+msgid ""
+"Your password is needed. The new driver is loaded after a restart of the "
+"computer."
+msgstr "需要输入密码。新驱动将在计算机重启后加载。"
+
+#: src/treiber.rs:608
+msgid "Change Driver"
+msgstr "更换驱动"
+
+#: src/treiber.rs:657
+msgid "Connecting to the package management …"
+msgstr "正在连接软件包管理…"
+
+#: src/treiber.rs:668
+msgid "The driver was changed."
+msgstr "驱动已更换。"
+
+#: src/treiber.rs:672
+msgid "Installed."
+msgstr "已安装。"
+
+#: src/treiber.rs:737
+msgid "Removing packages …"
+msgstr "正在移除软件包…"
+
+#: src/treiber.rs:738
+msgid "Downloading and installing packages …"
+msgstr "正在下载并安装软件包…"
+
+#: src/treiber.rs:753
+msgid "Waiting for another program that installs software …"
+msgstr "正在等待另一个正在安装软件的程序…"
+
+#: src/treiber.rs:773
+#, no-c-format
+msgid "Could not open the restart question: {error}"
+msgstr "无法打开重启确认对话框：{error}"
+
+#: src/treiber.rs:845
+#, no-c-format
+msgid "{driver} is installed and is used after a restart."
+msgstr "已安装 {driver}，重启后将使用。"
+
+#: src/treiber.rs:849
+msgid "A free driver is in use."
+msgstr "正在使用自由驱动。"
+
+#: src/treiber.rs:850
+msgid "A proprietary driver is in use."
+msgstr "正在使用专有驱动。"
+
+#: src/treiber.rs:852
+#, no-c-format
+msgid "The driver {module} stays loaded until the restart."
+msgstr "驱动 {module} 会保持加载直到重启。"
+
+#: src/treiber.rs:856
+msgid "None of these drivers is loaded right now."
+msgstr "当前未加载其中任何驱动。"
+
+#: src/xkb.rs:57
+msgid "no dead keys"
+msgstr "无死键"
+
+#: src/xkb.rs:58
+msgid "with dead keys"
+msgstr "带死键"
+
+#: src/xkb.rs:59
+msgid "intl."
+msgstr "国际"
+
+#: src/xkb.rs:60
+msgid "alt. intl."
+msgstr "国际（备选）"
+
+#: src/xkb.rs:61
+msgid "with AltGr dead keys"
+msgstr "带 AltGr 死键"
+
+#: src/xkb.rs:62
+msgid "alt."
+msgstr "备选"
+
+#: src/xkb.rs:63
+msgid "legacy"
+msgstr "传统"
+
+#: src/xkb.rs:64
+msgid "extended"
+msgstr "扩展"
+
+#: src/xkb.rs:65
+msgid "dead acute"
+msgstr "尖音符死键"
+
+#: src/xkb.rs:66
+msgid "dead grave acute"
+msgstr "重音符/尖音符死键"
+
+#: src/xkb.rs:67
+msgid "dead tilde"
+msgstr "波浪号死键"
+
+#: src/xkb.rs:68
+msgid "euro on 5"
+msgstr "5 键上的欧元符号"
+
+#: src/xkb.rs:69
+msgid "phonetic"
+msgstr "音标"
+
+#: src/xkb.rs:70
+msgid "one-handed"
+msgstr "单手"
+
+#: src/xkb.rs:73
+msgid "Latin-9 only"
+msgstr "仅 Latin-9"
+
+#: src/xkb.rs:74
+msgid "programmer Dvorak"
+msgstr "程序员 Dvorak"
+
+#: src/xkb.rs:75
+msgid "classic Dvorak"
+msgstr "经典 Dvorak"
+
+#: src/xkb.rs:76
+msgid "US"
+msgstr "US"
+
+#: src/xkb.rs:77
+msgid "UK"
+msgstr "UK"
+
+#: src/xkb.rs:78
+msgid "Germany"
+msgstr "Germany"
+
+#: src/xkb.rs:79
+msgid "Austria"
+msgstr "Austria"
+
+#: src/xkb.rs:80
+msgid "Switzerland"
+msgstr "Switzerland"
+
+#: src/xkb.rs:81
+msgid "France"
+msgstr "France"
+
+#: src/xkb.rs:291
+msgid "Alt+Shift"
+msgstr "Alt+Shift"
+
+#: src/xkb.rs:292
+msgid "Ctrl+Shift"
+msgstr "Ctrl+Shift"
+
+#: src/xkb.rs:293
+msgid "Super+Space"
+msgstr "Super+Space"
+
+#: src/xkb.rs:294
+msgid "Alt+Space"
+msgstr "Alt+Space"
+
+#: src/xkb.rs:295
+msgid "Ctrl+Space"
+msgstr "Ctrl+Space"
+
+#: src/xkb.rs:296
+msgid "Alt+Ctrl"
+msgstr "Alt+Ctrl"
+
+#: src/xkb.rs:299
+msgid "Both Shift keys together"
+msgstr "左右 Shift 键同时按下"
+
+#: src/xkb.rs:301
+msgid "Both Alt keys together"
+msgstr "左右 Alt 键同时按下"
+
+#: src/xkb.rs:302
+msgid "Alt+Caps Lock"
+msgstr "Alt+Caps Lock"
+
+#: src/xkb.rs:303
+msgid "Caps Lock"
+msgstr "Caps Lock"
+
+#: src/xkb.rs:304
+msgid "Menu key"
+msgstr "菜单键"
+
+#: src/xkb.rs:305
+msgid "Right Ctrl"
+msgstr "右 Ctrl"
+
+#: src/xkb.rs:306
+msgid "Scroll Lock"
+msgstr "Scroll Lock"
+
+#: src/xkb.rs:386
+msgid "English (US) – labwc default"
+msgstr "English (US) – labwc 默认"

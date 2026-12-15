@@ -1,0 +1,809 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-screenshot\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#: data/org.querencia.Screenshot.desktop.in:12
+msgid "Take Screenshot"
+msgstr "截图"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel GenericName
+#: data/org.querencia.Screenshot.desktop.in:13
+msgid "Screenshot"
+msgstr "截图"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Screenshot.desktop.in:14
+msgid "Take a screenshot of the screen, a window or an area and annotate it"
+msgstr "截取屏幕、窗口或区域并添加标注"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Keywords (Liste, Einträge mit ; trennen und abschließen)
+#: data/org.querencia.Screenshot.desktop.in:20
+msgid "Screenshot;Capture;Screen;"
+msgstr "截图;捕获;屏幕;"
+
+#. TRANSLATORS: Werkzeuge des Editors (Menü Werkzeuge, Statuszeile).
+#: src/annotation.rs:58
+msgid "Pen"
+msgstr "画笔"
+
+#: src/annotation.rs:59
+msgid "Circle/Ellipse"
+msgstr "圆/椭圆"
+
+#: src/annotation.rs:60
+msgid "Rectangle"
+msgstr "矩形"
+
+#: src/annotation.rs:61
+msgid "Arrow"
+msgstr "箭头"
+
+#. TRANSLATORS: Werkzeug „Text“ des Editors.
+#: src/annotation.rs:63
+msgid "Text"
+msgstr "文本"
+
+#: src/annotation.rs:82
+msgid "Pen (P): draw freely while holding the mouse button"
+msgstr "画笔 (P)：按住鼠标自由绘制"
+
+#: src/annotation.rs:83
+msgid ""
+"Circle/Ellipse (E): drag to circle something – hold Shift for a round circle"
+msgstr "圆/椭圆 (E)：拖动圈出要标记的内容，按住 Shift 可画正圆"
+
+#: src/annotation.rs:86
+msgid "Rectangle (R): drag – hold Shift for a square"
+msgstr "矩形 (R)：拖动绘制，按住 Shift 可画正方形"
+
+#: src/annotation.rs:87
+msgid "Arrow (A): drag from the start to the tip"
+msgstr "箭头 (A)：从起点拖到箭头尖端"
+
+#: src/annotation.rs:88
+msgid "Text (T): click on the picture and type, Enter confirms"
+msgstr "文本 (T)：在图片上单击并输入，按 Enter 确认"
+
+#: src/annotation.rs:114
+msgid "Red"
+msgstr "红"
+
+#: src/annotation.rs:115
+msgid "Orange"
+msgstr "橙"
+
+#: src/annotation.rs:116
+msgid "Yellow"
+msgstr "黄"
+
+#: src/annotation.rs:117
+msgid "Green"
+msgstr "绿"
+
+#: src/annotation.rs:118
+msgid "Blue"
+msgstr "蓝"
+
+#: src/annotation.rs:119
+msgid "Violet"
+msgstr "紫"
+
+#: src/annotation.rs:120
+msgid "Black"
+msgstr "黑色"
+
+#: src/annotation.rs:121
+msgid "White"
+msgstr "白"
+
+#. TRANSLATORS: {hex} ist „#RRGGBB“.
+#: src/annotation.rs:235
+#, no-c-format
+msgid "custom color {hex}"
+msgstr "自定义颜色 {hex}"
+
+#: src/annotation.rs:284
+msgid "Thin"
+msgstr "细"
+
+#: src/annotation.rs:285
+msgid "Medium"
+msgstr "中"
+
+#: src/annotation.rs:286
+msgid "Thick"
+msgstr "粗"
+
+#: src/capture.rs:43
+#, no-c-format
+msgid "The capture failed (status {status})"
+msgstr "截图失败（状态 {status}）"
+
+#. TRANSLATORS: {message} ist die Fehlermeldung von grim.
+#: src/capture.rs:47
+#, no-c-format
+msgid "The capture failed: {message}"
+msgstr "截图失败：{message}"
+
+#: src/capture.rs:147
+#, no-c-format
+msgid "invalid output name {name}"
+msgstr "无效的输出名称 {name}"
+
+#: src/clipboard.rs:25
+#, no-c-format
+msgid "Copying failed (status {status})"
+msgstr "复制失败（状态 {status}）"
+
+#. TRANSLATORS: {message} ist die Fehlermeldung von wl-copy.
+#: src/clipboard.rs:29
+#, no-c-format
+msgid "Copying failed: {message}"
+msgstr "复制失败：{message}"
+
+#. TRANSLATORS: „F“ ist die feste Taste für die Farbpalette.
+#: src/editor.rs:173
+#, no-c-format
+msgid "Color: {color} – open the color palette (F)"
+msgstr "颜色：{color} – 打开调色板 (F)"
+
+#. TRANSLATORS: „S“ ist die feste Taste für die Strichstärke.
+#: src/editor.rs:185
+#, no-c-format
+msgid "Line width: {width} – open the selection (S)"
+msgstr "线宽：{width} – 打开选择菜单 (S)"
+
+#: src/editor.rs:212
+msgid "click on the picture and type text"
+msgstr "单击图片并输入文本"
+
+#: src/editor.rs:213
+msgid "draw on the picture while holding the mouse button"
+msgstr "按住鼠标在图片上绘制"
+
+#: src/editor.rs:214
+msgid "drag on the picture while holding the mouse button"
+msgstr "按住鼠标在图片上拖动"
+
+#. TRANSLATORS: Statuszeile des Editors: Bildgröße, Zoom, Werkzeug mit Hinweis, Farbe, Strichstärke, Zahl der Markierungen.
+#: src/editor.rs:217
+#, no-c-format
+msgid ""
+"{width} × {height} pixels · {zoom} % · {tool}: {hint} ({color}, {stroke}) · "
+"{n} annotation"
+msgid_plural ""
+"{width} × {height} pixels · {zoom} % · {tool}: {hint} ({color}, {stroke}) · "
+"{n} annotations"
+msgstr[0] ""
+"{width} × {height} 像素 · {zoom}% · {tool}：{hint}（{color}，{stroke}） · "
+"{n} 条标注"
+
+#. TRANSLATORS: Fenstertitel des Editors; der Programmname bleibt.
+#: src/editor.rs:278
+msgid "Querencia Screenshot – Edit"
+msgstr "Querencia Screenshot – 编辑"
+
+#: src/editor.rs:302
+msgid "Type text"
+msgstr "输入文本"
+
+#: src/editor.rs:303
+msgid "Enter confirms, Esc discards"
+msgstr "Enter 确认，Esc 放弃"
+
+#: src/editor.rs:442
+msgid "Undone"
+msgstr "已撤销"
+
+#: src/editor.rs:448
+msgid "Redone"
+msgstr "已重做"
+
+#. TRANSLATORS: Menüs des Editors (Wortschatz gedit 2.30); Zugriffstasten je Menü und in der Menüleiste verschieden halten.
+#: src/editor.rs:553
+msgid "_New Screenshot"
+msgstr "新建截图(_N)"
+
+#: src/editor.rs:555 src/editor.rs:1732
+msgid "_Save…"
+msgstr "保存(_S)…"
+
+#: src/editor.rs:556 src/instant.rs:720
+msgid "Copy to C_lipboard"
+msgstr "复制到剪贴板(_L)"
+
+#. TRANSLATORS: Menü Datei; im Deutschen „S_chließen“ (S ist „Speichern“).
+#: src/editor.rs:560
+msgctxt "File menu"
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#: src/editor.rs:562
+msgid "_File"
+msgstr "文件(_F)"
+
+#: src/editor.rs:565
+msgid "_Undo"
+msgstr "撤销(_U)"
+
+#: src/editor.rs:566
+msgid "_Redo"
+msgstr "重做(_R)"
+
+#: src/editor.rs:569
+msgid "Remove _All Annotations…"
+msgstr "移除所有标注(_A)…"
+
+#: src/editor.rs:573
+msgid "_Edit"
+msgstr "编辑(_E)"
+
+#: src/editor.rs:591 src/editor.rs:870
+msgid "_Custom Color…"
+msgstr "自定义颜色(_C)…"
+
+#. TRANSLATORS: Abschnittstitel im Menü Werkzeuge.
+#: src/editor.rs:593 src/editor.rs:911
+msgid "Color"
+msgstr "颜色"
+
+#: src/editor.rs:602
+msgid "Set _Line Width…"
+msgstr "设置线宽(_L)…"
+
+#. TRANSLATORS: Abschnittstitel im Menü Werkzeuge.
+#: src/editor.rs:604 src/editor.rs:1120 src/editor.rs:1211
+msgid "Line Width"
+msgstr "线宽"
+
+#: src/editor.rs:605
+msgid "_Tools"
+msgstr "工具(_T)"
+
+#: src/editor.rs:608
+msgid "_Fit to Window"
+msgstr "适应窗口(_F)"
+
+#: src/editor.rs:609
+msgid "_View"
+msgstr "视图(_V)"
+
+#. TRANSLATORS: Name der Taste in Menükürzeln (wie GTK, „Strg+N“).
+#: src/editor.rs:664
+msgctxt "keyboard label"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#. TRANSLATORS: Name der Taste in Menükürzeln (wie GTK, „Umschalt+Strg+Z“).
+#: src/editor.rs:666
+msgctxt "keyboard label"
+msgid "Shift"
+msgstr "Shift"
+
+#: src/editor.rs:873
+msgid "Choose any color in the color dialog"
+msgstr "在颜色对话框中选择任意颜色"
+
+#: src/editor.rs:934
+msgid "Custom Color"
+msgstr "自定义颜色"
+
+#: src/editor.rs:955
+msgid "Choose a hue and a shade or type “#RRGGBB”."
+msgstr "选择色调和深浅，或输入“#RRGGBB”。"
+
+#: src/editor.rs:960 src/ui.rs:227
+msgid "Cancel"
+msgstr "取消"
+
+#: src/editor.rs:962
+msgid "Apply"
+msgstr "应用"
+
+#: src/editor.rs:997
+#, no-c-format
+msgid "Color chosen: {color}"
+msgstr "已选择颜色：{color}"
+
+#: src/editor.rs:1136
+msgid "Line width in pixels"
+msgstr "线宽（像素）"
+
+#: src/editor.rs:1312
+msgid "New"
+msgstr "新建"
+
+#: src/editor.rs:1315
+msgid "New screenshot (Ctrl+N)"
+msgstr "新建截图 (Ctrl+N)"
+
+#: src/editor.rs:1319
+msgid "Save"
+msgstr "保存"
+
+#: src/editor.rs:1322
+msgid "Save the picture with annotations as PNG (Ctrl+S)"
+msgstr "将带标注的图片保存为 PNG (Ctrl+S)"
+
+#: src/editor.rs:1328
+msgid "Copy"
+msgstr "复制"
+
+#: src/editor.rs:1331
+msgid "Copy the picture with annotations to the clipboard (Ctrl+C)"
+msgstr "将带标注的图片复制到剪贴板 (Ctrl+C)"
+
+#: src/editor.rs:1339
+msgid "Undo: remove the last annotation (Ctrl+Z)"
+msgstr "撤销：移除最后一个标注 (Ctrl+Z)"
+
+#: src/editor.rs:1346
+msgid "Redo (Ctrl+Shift+Z)"
+msgstr "重做 (Ctrl+Shift+Z)"
+
+#: src/editor.rs:1353
+msgid "Remove all annotations – the screenshot stays"
+msgstr "移除所有标注 – 保留截图"
+
+#: src/editor.rs:1370
+msgid "Fit"
+msgstr "适应"
+
+#: src/editor.rs:1371
+msgid "Fit the picture to the window; off: original size with scroll bars"
+msgstr "使图片适应窗口；关闭时按原始大小显示并使用滚动条"
+
+#: src/editor.rs:1622
+msgid "Type text – Enter confirms, Esc discards"
+msgstr "输入文本 – Enter 确认，Esc 放弃"
+
+#: src/editor.rs:1641
+msgid "Text discarded"
+msgstr "已放弃文本"
+
+#: src/editor.rs:1697
+msgid "Cancelled"
+msgstr "已取消"
+
+#: src/editor.rs:1723
+msgid "Changes are not saved"
+msgstr "更改尚未保存"
+
+#: src/editor.rs:1724
+msgid ""
+"The annotations have changed since they were last saved or were never saved. "
+"Closing loses these changes."
+msgstr "自上次保存以来标注已有更改，或标注从未保存。关闭将丢失这些更改。"
+
+#: src/editor.rs:1730
+msgid "Close _without Saving"
+msgstr "不保存并关闭(_W)"
+
+#: src/editor.rs:1731 src/editor.rs:1793 src/instant.rs:723 src/instant.rs:902
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: src/editor.rs:1764
+msgid "Closing cancelled"
+msgstr "已取消关闭"
+
+#: src/editor.rs:1791
+msgid "Remove all annotations?"
+msgstr "要移除所有标注吗？"
+
+#: src/editor.rs:1792
+msgid "The screenshot itself is kept. Ctrl+Z brings the annotations back."
+msgstr "截图本身会保留。按 Ctrl+Z 可恢复标注。"
+
+#: src/editor.rs:1793
+msgid "_Remove"
+msgstr "移除(_R)"
+
+#: src/editor.rs:1811
+msgid "All annotations removed"
+msgstr "已移除所有标注"
+
+#: src/editor.rs:1824
+#, no-c-format
+msgid "Not saved: {error}"
+msgstr "未保存：{error}"
+
+#. TRANSLATORS: {description} beschreibt die Aufnahme („Screen“).
+#: src/editor.rs:1835
+#, no-c-format
+msgid "{description} with {n} annotation"
+msgid_plural "{description} with {n} annotations"
+msgstr[0] "{description}，共 {n} 条标注"
+
+#: src/editor.rs:1864
+#, no-c-format
+msgid "Saved: {path}"
+msgstr "已保存：{path}"
+
+#: src/editor.rs:1893
+#, no-c-format
+msgid "Not copied: {error}"
+msgstr "未复制：{error}"
+
+#: src/editor.rs:1905
+msgid ""
+"Copied through GTK (wl-copy is missing) – valid only while the editor is open"
+msgstr "已通过 GTK 复制（缺少 wl-copy）– 仅在编辑器打开期间有效"
+
+#: src/editor.rs:1909
+msgid "Cannot copy: wl-copy is missing"
+msgstr "无法复制：缺少 wl-copy"
+
+#: src/editor.rs:1915 src/instant.rs:848
+msgid "Copying to the clipboard…"
+msgstr "正在复制到剪贴板…"
+
+#: src/editor.rs:1925
+#, no-c-format
+msgid "Copied to the clipboard (image/png, {n} annotation)"
+msgid_plural "Copied to the clipboard (image/png, {n} annotations)"
+msgstr[0] "已复制到剪贴板（image/png，{n} 条标注）"
+
+#: src/editor.rs:1932
+msgid "Copying ended unexpectedly"
+msgstr "复制意外终止"
+
+#: src/geometry.rs:35
+msgid "No selection"
+msgstr "没有选区"
+
+#: src/geometry.rs:36
+#, no-c-format
+msgid "Invalid geometry: {text}"
+msgstr "无效的几何数据：{text}"
+
+#: src/geometry.rs:40
+#, no-c-format
+msgid "Invalid size: {width}×{height} pixels"
+msgstr "无效的尺寸：{width}×{height} 像素"
+
+#: src/instant.rs:72
+msgid "Screen"
+msgstr "屏幕"
+
+#: src/instant.rs:73
+msgid "Area"
+msgstr "区域"
+
+#. TRANSLATORS: {output} ist der Name des Bildschirms (z. B. HDMI-A-1).
+#: src/instant.rs:81
+#, no-c-format
+msgid "Window “{title}” (full screen on {output})"
+msgstr "窗口“{title}”（在 {output} 上全屏）"
+
+#: src/instant.rs:89
+msgid "No active window – whole screen"
+msgstr "没有活动窗口 – 截取整个屏幕"
+
+#. TRANSLATORS: {area} ist das Rechteck „x,y BxH“ in Bildschirmpixeln.
+#: src/instant.rs:185
+#, no-c-format
+msgid "Window “{title}”, framed with the mouse ({area})"
+msgstr "窗口“{title}”，用鼠标框选（{area}）"
+
+#: src/instant.rs:192
+#, no-c-format
+msgid "Window, framed with the mouse ({area})"
+msgstr "窗口，用鼠标框选（{area}）"
+
+#. TRANSLATORS: {area} ist das Rechteck „x,y BxH“ in Bildschirmpixeln.
+#: src/instant.rs:289
+#, no-c-format
+msgid "Window “{title}” (selected {area})"
+msgstr "窗口“{title}”（已选择 {area}）"
+
+#. TRANSLATORS: „partly covered“: darüberliegende Fenster sind mit im Bild.
+#: src/instant.rs:290
+#, no-c-format
+msgid ""
+"Window “{title}” (selected {area}, partly covered – windows on top are in "
+"the picture)"
+msgstr "窗口“{title}”（已选择 {area}，部分被遮挡 – 上层窗口也会出现在图中）"
+
+#: src/instant.rs:296
+#, no-c-format
+msgid "Window “{title}” (selected {area}, maximized)"
+msgstr "窗口“{title}”（已选择 {area}，已最大化）"
+
+#: src/instant.rs:298
+#, no-c-format
+msgid "Window (selected {area})"
+msgstr "窗口（已选择 {area}）"
+
+#: src/instant.rs:299
+#, no-c-format
+msgid ""
+"Window (selected {area}, partly covered – windows on top are in the picture)"
+msgstr "窗口（已选择 {area}，部分被遮挡 – 上层窗口也会出现在图中）"
+
+#: src/instant.rs:303
+#, no-c-format
+msgid "Window (selected {area}, maximized)"
+msgstr "窗口（已选择 {area}，已最大化）"
+
+#: src/instant.rs:312 src/render.rs:30
+#, no-c-format
+msgid "Cannot read the picture: {error}"
+msgstr "无法读取图片：{error}"
+
+#: src/instant.rs:376 src/ui.rs:408
+msgid "The capture ended unexpectedly."
+msgstr "截图意外终止。"
+
+#: src/instant.rs:504
+msgid "Screenshot Failed"
+msgstr "截图失败"
+
+#: src/instant.rs:516
+msgid "Close"
+msgstr "关闭"
+
+#: src/instant.rs:558
+#, no-c-format
+msgid "“{path}” is not a folder – please choose another folder."
+msgstr "“{path}”不是文件夹 – 请选择其他文件夹。"
+
+#: src/instant.rs:564
+#, no-c-format
+msgid "No permission to write to “{path}” – please choose another folder."
+msgstr "无权写入“{path}” – 请选择其他文件夹。"
+
+#: src/instant.rs:577
+#, no-c-format
+msgid ""
+"“{path}” is missing and cannot be created – please choose another folder."
+msgstr "“{path}”不存在且无法创建 – 请选择其他文件夹。"
+
+#: src/instant.rs:637
+msgid "Save Screenshot"
+msgstr "保存截图"
+
+#: src/instant.rs:664
+#, no-c-format
+msgid "{width} × {height} pixels"
+msgstr "{width} × {height} 像素"
+
+#: src/instant.rs:669
+msgid "unknown size"
+msgstr "未知大小"
+
+#. TRANSLATORS: Speicherdialog. Zugriffstasten von „_Name:“, „Save in _folder:“, „Copy to C_lipboard“, „_Cancel“, „_Save“ verschieden halten.
+#: src/instant.rs:682
+msgid "_Name:"
+msgstr "名称(_N)："
+
+#: src/instant.rs:692
+msgid "Save in _folder:"
+msgstr "保存到文件夹(_F)："
+
+#: src/instant.rs:705
+msgid "Choose another folder…"
+msgstr "选择其他文件夹…"
+
+#: src/instant.rs:727
+msgid "_Save"
+msgstr "保存(_S)"
+
+#: src/instant.rs:834
+msgid ""
+"Copied through GTK (wl-copy is missing): valid only while this window stays "
+"open."
+msgstr "已通过 GTK 复制（缺少 wl-copy）：仅在此窗口保持打开期间有效。"
+
+#: src/instant.rs:840
+msgid "Cannot copy: wl-copy is missing."
+msgstr "无法复制：缺少 wl-copy。"
+
+#: src/instant.rs:860
+msgid "Copied to the clipboard (image/png)."
+msgstr "已复制到剪贴板（image/png）。"
+
+#: src/instant.rs:865
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#: src/instant.rs:870
+msgid "Copying ended unexpectedly."
+msgstr "复制意外终止。"
+
+#: src/instant.rs:894
+msgid "Choose a Folder for the Screenshot"
+msgstr "选择截图保存文件夹"
+
+#. TRANSLATORS: Knopf im Ordnerdialog.
+#: src/instant.rs:904
+msgid "_Select"
+msgstr "选择(_S)"
+
+#: src/instant.rs:933
+msgid "Only local folders are supported."
+msgstr "仅支持本地文件夹。"
+
+#: src/main.rs:93
+#, no-c-format
+msgid "Cannot read “{path}”: {error}"
+msgstr "无法读取“{path}”：{error}"
+
+#. TRANSLATORS: Datei und Grund, z. B. „“a.png”: The capture is not a PNG image“.
+#: src/main.rs:103
+#, no-c-format
+msgid "“{path}”: {error}"
+msgstr "“{path}”：{error}"
+
+#. TRANSLATORS: Beschreibung einer geöffneten Datei (Speicherdialog).
+#: src/main.rs:118
+#, no-c-format
+msgid "File “{name}”"
+msgstr "文件“{name}”"
+
+#: src/render.rs:35
+#, no-c-format
+msgid "Drawing failed: {error}"
+msgstr "绘制失败：{error}"
+
+#: src/runner.rs:57
+#, no-c-format
+msgid "The program “{program}” is not installed"
+msgstr "未安装程序“{program}”"
+
+#: src/runner.rs:61
+#, no-c-format
+msgid "“{program}” could not be started: {error}"
+msgstr "无法启动“{program}”：{error}"
+
+#: src/runner.rs:65
+#, no-c-format
+msgid "The output of “{program}” is too large; the program was stopped"
+msgstr "“{program}”的输出过大，该程序已停止"
+
+#: src/runner.rs:69
+#, no-c-format
+msgid ""
+"The output of “{program}” could not be read ({error}); the program was "
+"stopped"
+msgstr "无法读取“{program}”的输出（{error}），该程序已停止"
+
+#. TRANSLATORS: steht als {error} in „The output of … could not be read ({error})“.
+#: src/runner.rs:180
+msgid "the reading thread ended unexpectedly"
+msgstr "读取线程意外终止"
+
+#: src/screenshot.rs:29
+msgid "The capture is empty"
+msgstr "截图为空"
+
+#: src/screenshot.rs:30
+msgid "The capture is not a PNG image"
+msgstr "截图不是 PNG 图像"
+
+#: src/screenshot.rs:31
+#, no-c-format
+msgid "The capture is too large ({size} MiB)"
+msgstr "截图过大（{size} MiB）"
+
+#: src/storage.rs:36
+#, no-c-format
+msgid "Cannot create the folder “{path}”: {error}"
+msgstr "无法创建文件夹“{path}”：{error}"
+
+#: src/storage.rs:43
+#, no-c-format
+msgid "“{path}” is not a folder"
+msgstr "“{path}”不是文件夹"
+
+#: src/storage.rs:47
+#, no-c-format
+msgid "No free file name in “{path}”"
+msgstr "“{path}”中没有可用的文件名"
+
+#: src/storage.rs:52
+#, no-c-format
+msgid "No permission to write to “{path}” – please choose another folder"
+msgstr "无权写入“{path}” – 请选择其他文件夹"
+
+#: src/storage.rs:57
+#, no-c-format
+msgid "Cannot write “{path}”: {error}"
+msgstr "无法写入“{path}”：{error}"
+
+#: src/storage.rs:64
+#, no-c-format
+msgid "“{path}” already exists – please choose another name"
+msgstr "“{path}”已存在 – 请选择其他名称"
+
+#: src/storage.rs:69
+#, no-c-format
+msgid "Invalid file name: {reason}"
+msgstr "无效的文件名：{reason}"
+
+#. TRANSLATORS: Gründe hinter „Invalid file name: “, klein ohne Punkt.
+#: src/storage.rs:133
+msgid "the name is empty"
+msgstr "名称为空"
+
+#: src/storage.rs:136
+msgid "“/” is not allowed in the name"
+msgstr "名称中不允许使用“/”"
+
+#: src/storage.rs:139
+msgid "control characters are not allowed in the name"
+msgstr "名称中不允许使用控制字符"
+
+#: src/storage.rs:142
+msgid "“.” and “..” are not file names"
+msgstr "“.”和“..”不是有效文件名"
+
+#: src/storage.rs:150
+msgid "the name is too long (at most 255 bytes)"
+msgstr "名称过长（最多 255 字节）"
+
+#. TRANSLATORS: Fenster ohne Titel und App-ID, steht in „Window “{title}” …“.
+#: src/toplevel.rs:67
+msgid "untitled"
+msgstr "未命名"
+
+#: src/ui.rs:77
+msgid "Grab the whole _screen"
+msgstr "截取整个屏幕(_S)"
+
+#: src/ui.rs:78
+msgid "Everything that can be seen on the screen (all screens in one picture)."
+msgstr "截取屏幕上可见的所有内容（所有屏幕合并为一张图片）。"
+
+#: src/ui.rs:81
+msgid "_Frame a window"
+msgstr "框选窗口(_F)"
+
+#: src/ui.rs:82
+msgid ""
+"Click a window: detected windows are highlighted when the pointer moves over "
+"them. Frame other windows with the mouse. A full-screen window is captured "
+"directly."
+msgstr ""
+"单击窗口：指针移过时，检测到的窗口会高亮显示。可用鼠标框选其他窗口。全屏窗口"
+"将直接截取。"
+
+#: src/ui.rs:89
+msgid "Select an _area"
+msgstr "选择区域(_A)"
+
+#: src/ui.rs:90
+msgid "Drag a rectangle while holding the mouse button. Esc cancels."
+msgstr "按住鼠标拖动以绘制矩形。按 Esc 取消。"
+
+#: src/ui.rs:208
+msgid "What would you like to capture?"
+msgstr "要截取什么？"
+
+#: src/ui.rs:215
+msgid "After the capture the editor opens for annotating, saving and copying."
+msgstr "截取后会打开编辑器，可添加标注、保存和复制。"
+
+#: src/ui.rs:267
+#, no-c-format
+msgid ""
+"Missing programs: {programs}. Window and area need slurp, copying needs wl-"
+"copy (package wl-clipboard)."
+msgstr ""
+"缺少程序：{programs}。窗口和区域功能需要 slurp，复制功能需要 wl-copy（软件包 "
+"wl-clipboard）。"
+
+#: src/ui.rs:402
+msgid "Cancelled – nothing captured."
+msgstr "已取消 – 未截取内容。"

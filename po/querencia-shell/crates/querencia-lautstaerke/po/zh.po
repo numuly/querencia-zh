@@ -1,0 +1,152 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-lautstaerke\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/main.rs:33
+msgid "Volume Control"
+msgstr "音量控制"
+
+#: src/main.rs:83 src/main.rs:135 src/main.rs:628
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#: src/main.rs:84
+msgid "_Quit"
+msgstr "退出(_Q)"
+
+#: src/main.rs:86
+msgid "_About"
+msgstr "关于(_A)"
+
+#: src/main.rs:88
+msgid "_File"
+msgstr "文件(_F)"
+
+#: src/main.rs:89
+msgid "_Help"
+msgstr "帮助(_H)"
+
+#: src/main.rs:124
+msgid "_Playback"
+msgstr "播放(_P)"
+
+#: src/main.rs:128
+msgid "_Recording"
+msgstr "录音(_R)"
+
+#: src/main.rs:132
+msgid "_Applications"
+msgstr "应用程序(_A)"
+
+#: src/main.rs:161 src/model.rs:287
+msgid "Connecting to the audio service…"
+msgstr "正在连接音频服务…"
+
+#: src/main.rs:164
+msgid ""
+"No audio service. As soon as PipeWire or PulseAudio is running, the volume "
+"control connects by itself."
+msgstr "无音频服务。一旦 PipeWire 或 PulseAudio 运行，音量控制就会自动连接。"
+
+#: src/main.rs:193
+#, no-c-format
+msgid "{percent} %"
+msgstr "{percent} %"
+
+#: src/main.rs:235
+msgid "_Mute"
+msgstr "静音(_M)"
+
+#: src/main.rs:238
+msgid "_Output device:"
+msgstr "输出设备(_O)："
+
+#: src/main.rs:240
+msgid "_Input device:"
+msgstr "输入设备(_I)："
+
+#: src/main.rs:247
+msgid "_Volume:"
+msgstr "音量(_V)："
+
+#: src/main.rs:341
+msgid "No device"
+msgstr "无设备"
+
+#: src/main.rs:424
+msgid "No application is playing or recording sound right now."
+msgstr "当前没有应用在播放或录制声音。"
+
+#: src/main.rs:503
+msgid "Mute"
+msgstr "静音"
+
+#: src/main.rs:560
+#, no-c-format
+msgid "{stream} (recording)"
+msgstr "{stream}（录音中）"
+
+#: src/main.rs:572
+#, no-c-format
+msgid "About {program}"
+msgstr "关于 {program}"
+
+#: src/main.rs:592
+#, no-c-format
+msgid "Version {version}"
+msgstr "版本 {version}"
+
+#: src/main.rs:596
+msgid "Adjust the volume of devices and applications"
+msgstr "调节设备和应用的音量"
+
+#: src/main.rs:597
+msgid "Part of Querencia Desktop"
+msgstr "Querencia Desktop 的组成部分"
+
+#: src/main.rs:600
+msgid "Audio service: none"
+msgstr "音频服务：无"
+
+#: src/main.rs:602
+#, no-c-format
+msgid "Audio service: {server}"
+msgstr "音频服务：{server}"
+
+#: src/main.rs:604
+#, no-c-format
+msgid "License: {license}"
+msgstr "许可证：{license}"
+
+#: src/model.rs:286
+msgid "No audio service"
+msgstr "无音频服务"
+
+#: src/model.rs:289
+msgid "No output device"
+msgstr "无输出设备"
+
+#: src/model.rs:294
+#, no-c-format
+msgid "Volume: muted ({percent} %)"
+msgstr "音量：已静音（{percent} %）"
+
+#: src/model.rs:296
+#, no-c-format
+msgid "Volume: {percent} %"
+msgstr "音量：{percent} %"
+
+#: src/model.rs:298
+#, no-c-format
+msgid "Device: {device}"
+msgstr "设备：{device}"

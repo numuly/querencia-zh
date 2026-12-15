@@ -1,0 +1,1196 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-software\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#: data/org.querencia.Software.desktop.in:11
+msgid "Software"
+msgstr "软件"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel GenericName
+#: data/org.querencia.Software.desktop.in:12
+msgid "Software Manager"
+msgstr "软件管理器"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Software.desktop.in:13
+msgid "Install, remove and update programs"
+msgstr "安装、移除和更新程序"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Keywords (Liste, Einträge mit ; trennen und abschließen)
+#: data/org.querencia.Software.desktop.in:19
+msgid "software;packages;install;remove;update;apps;store;"
+msgstr "软件;软件包;安装;移除;更新;应用;商店;"
+
+#: src/dialoge.rs:142
+#, no-c-format
+msgid "About {name}"
+msgstr "关于 {name}"
+
+#: src/dialoge.rs:171
+msgid ""
+"Install, update and remove\n"
+"applications for Querencia Desktop.\n"
+"\n"
+"Based on PackageKit and AppStream."
+msgstr ""
+"安装、更新和移除\n"
+"Querencia Desktop 的应用程序。\n"
+"\n"
+"基于 PackageKit 和 AppStream。"
+
+#: src/dialoge.rs:177
+msgid "Alpha – not released for everyday use."
+msgstr "Alpha 版——尚未面向日常使用发布。"
+
+#: src/dialoge.rs:200
+msgid "License: GNU GPL, version 3 or later"
+msgstr "许可证：GNU GPL，第 3 版或更高版本"
+
+#: src/dialoge.rs:209 src/dialoge.rs:260
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#: src/dialoge.rs:238 src/dialoge.rs:354 src/dialoge.rs:424 src/dialoge.rs:468
+#: src/dialoge.rs:508
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#. TRANSLATORS: button; its access key must differ from “_Cancel”
+#: src/dialoge.rs:240
+msgid "_Try Anyway"
+msgstr "仍要尝试(_T)"
+
+#: src/dialoge.rs:329
+msgid "Confirm Removal"
+msgstr "确认移除"
+
+#: src/dialoge.rs:334
+#, no-c-format
+msgid "Do you really want to remove “{name}”?"
+msgstr "确定要移除“{name}”吗？"
+
+#: src/dialoge.rs:342
+#, no-c-format
+msgid "The following package will be removed as well ({n}):"
+msgid_plural "The following packages will be removed as well ({n}):"
+msgstr[0] "还将移除以下软件包（{n}）："
+
+#: src/dialoge.rs:355
+msgid "_Remove"
+msgstr "移除(_R)"
+
+#: src/dialoge.rs:376
+msgid "Confirm Installation"
+msgstr "确认安装"
+
+#: src/dialoge.rs:381
+#, no-c-format
+msgid "Do you want to install “{name}”?"
+msgstr "要安装“{name}”吗？"
+
+#: src/dialoge.rs:390
+#, no-c-format
+msgid "The following additional package will be installed ({n}):"
+msgid_plural "The following additional packages will be installed ({n}):"
+msgstr[0] "还将安装以下附加软件包（{n}）："
+
+#: src/dialoge.rs:398
+#, no-c-format
+msgid "Download size: {size}"
+msgstr "下载大小：{size}"
+
+#: src/dialoge.rs:411
+#, no-c-format
+msgid "To do this, the following package will be removed ({n}):"
+msgid_plural "To do this, the following packages will be removed ({n}):"
+msgstr[0] "为此，将移除以下软件包（{n}）："
+
+#: src/dialoge.rs:425
+msgid "_Install"
+msgstr "安装(_I)"
+
+#: src/dialoge.rs:446
+msgid "Operation Is Taking a Long Time"
+msgstr "操作耗时较长"
+
+#: src/dialoge.rs:453
+msgid "The operation reports no progress"
+msgstr "操作未报告任何进度"
+
+#: src/dialoge.rs:456
+#, no-c-format
+msgid ""
+"{status}\n"
+"\n"
+"You can keep waiting or cancel the operation."
+msgstr ""
+"{status}\n"
+"\n"
+"您可以继续等待，或取消该操作。"
+
+#. TRANSLATORS: button; its access key must differ from “_Cancel”
+#: src/dialoge.rs:470
+msgid "_Keep Waiting"
+msgstr "继续等待(_K)"
+
+#: src/dialoge.rs:487
+msgid "Package Manager Busy"
+msgstr "软件包管理器正忙"
+
+#: src/dialoge.rs:492
+msgid "The package manager is busy right now"
+msgstr "软件包管理器当前正忙"
+
+#: src/dialoge.rs:495
+#, no-c-format
+msgid ""
+"{reason}\n"
+"\n"
+"Another program (for example an update in the background) holds the package "
+"lock. You can wait and try again, or cancel the operation."
+msgstr ""
+"{reason}\n"
+"\n"
+"其他程序（例如后台更新）占用了软件包锁。您可以等待后重试，或取消该操作。"
+
+#. TRANSLATORS: button; its access key must differ from “_Cancel”
+#: src/dialoge.rs:510
+msgid "_Wait"
+msgstr "等待(_W)"
+
+#: src/echt.rs:72
+#, no-c-format
+msgid "PackageKit did not answer within {seconds} s"
+msgstr "PackageKit 在 {seconds} 秒内未响应"
+
+#: src/echt.rs:184
+msgid ""
+"Read-only mode (QS_NUR_LESEN): operations that change the system are disabled"
+msgstr "只读模式（QS_NUR_LESEN）：已禁用会更改系统的操作"
+
+#: src/fenster.rs:96
+msgid "_Check for Updates"
+msgstr "检查更新(_C)"
+
+#: src/fenster.rs:99
+msgid "_Quit"
+msgstr "退出(_Q)"
+
+#: src/fenster.rs:103
+msgid "_Find"
+msgstr "查找(_F)"
+
+#: src/fenster.rs:107
+msgid "_All Software"
+msgstr "所有软件(_A)"
+
+#: src/fenster.rs:109
+msgid "_Installed"
+msgstr "已安装(_I)"
+
+#: src/fenster.rs:113
+msgid "_Updates"
+msgstr "更新(_U)"
+
+#: src/fenster.rs:117
+msgid "_Expert List"
+msgstr "专家列表(_E)"
+
+#. TRANSLATORS: Help menu; both entries open the web browser. Access keys must be unique within the menu
+#: src/fenster.rs:125
+msgid "Online _Help"
+msgstr "在线帮助(_H)"
+
+#: src/fenster.rs:126
+msgid "_Report a Bug"
+msgstr "报告错误(_R)"
+
+#: src/fenster.rs:129
+msgid "_About"
+msgstr "关于(_A)"
+
+#: src/fenster.rs:133
+msgid "_File"
+msgstr "文件(_F)"
+
+#: src/fenster.rs:134
+msgid "_Edit"
+msgstr "编辑(_E)"
+
+#: src/fenster.rs:135
+msgid "_View"
+msgstr "视图(_V)"
+
+#: src/fenster.rs:136
+msgid "_Help"
+msgstr "帮助(_H)"
+
+#: src/fenster.rs:348
+msgid "Search software…"
+msgstr "搜索软件…"
+
+#: src/fenster.rs:365 src/fenster.rs:1104
+msgid "No applications found."
+msgstr "未找到应用程序。"
+
+#: src/fenster.rs:398
+msgid "Check Again"
+msgstr "重新检查"
+
+#: src/fenster.rs:400
+msgid "Check the network connection again"
+msgstr "请重新检查网络连接"
+
+#: src/fenster.rs:499 src/fenster.rs:1102
+msgid "Loading catalog…"
+msgstr "正在加载目录…"
+
+#: src/fenster.rs:524
+#, no-c-format
+msgid "The catalog could not be loaded: {error}"
+msgstr "无法加载目录：{error}"
+
+#: src/fenster.rs:528
+msgid "The catalog could not be loaded: read error"
+msgstr "无法加载目录：读取错误"
+
+#: src/fenster.rs:538
+msgid "← _Back"
+msgstr "← 返回(_B)"
+
+#: src/fenster.rs:561 src/fenster.rs:703 src/fenster.rs:2037 src/logik.rs:105
+msgid "Install"
+msgstr "安装"
+
+#: src/fenster.rs:602
+msgid "Version"
+msgstr "版本"
+
+#: src/fenster.rs:603
+msgid "Size"
+msgstr "大小"
+
+#: src/fenster.rs:604
+msgid "License"
+msgstr "许可证"
+
+#: src/fenster.rs:605
+msgid "Website"
+msgstr "网站"
+
+#. TRANSLATORS: progress bar button; German keeps its old access key
+#: src/fenster.rs:659
+msgctxt "progress bar"
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: src/fenster.rs:985
+#, no-c-format
+msgid "Checked for updates: {n} available"
+msgid_plural "Checked for updates: {n} available"
+msgstr[0] "已检查更新：有 {n} 项可用"
+
+#: src/fenster.rs:994
+#, no-c-format
+msgid "Package source not reachable: {error}"
+msgstr "无法访问软件包源：{error}"
+
+#: src/fenster.rs:1009
+msgid "Checking for updates…"
+msgstr "正在检查更新…"
+
+#: src/fenster.rs:1046
+msgid "Type at least two characters to search all packages."
+msgstr "输入至少两个字符以搜索所有软件包。"
+
+#: src/fenster.rs:1064 src/fenster.rs:1076
+msgid "Searching…"
+msgstr "正在搜索…"
+
+#: src/fenster.rs:1068
+#, no-c-format
+msgid "Search failed: {error}"
+msgstr "搜索失败：{error}"
+
+#: src/fenster.rs:1136
+#, no-c-format
+msgid "{view} – Search “{text}”: {n} result"
+msgid_plural "{view} – Search “{text}”: {n} results"
+msgstr[0] "{view} – 搜索“{text}”：{n} 个结果"
+
+#: src/fenster.rs:1143 src/i18n.rs:136 src/i18n.rs:145
+#, no-c-format
+msgid "{view} – {n} package"
+msgid_plural "{view} – {n} packages"
+msgstr[0] "{view} – {n} 个软件包"
+
+#: src/fenster.rs:1150
+#, no-c-format
+msgid "{view} – {n} application"
+msgid_plural "{view} – {n} applications"
+msgstr[0] "{view} – {n} 个应用程序"
+
+#. TRANSLATORS: sidebar entry with the number of available updates
+#: src/fenster.rs:1172
+#, no-c-format
+msgid "Updates ({n})"
+msgstr "更新（{n}）"
+
+#: src/fenster.rs:1194
+#, no-c-format
+msgid ""
+"Catalog: {n} application, {installed} installed · last check for updates "
+"{time}"
+msgid_plural ""
+"Catalog: {n} applications, {installed} installed · last check for updates "
+"{time}"
+msgstr[0] "目录：{n} 个应用程序，已安装 {installed} 个 · 上次检查更新 {time}"
+
+#: src/fenster.rs:1200
+#, no-c-format
+msgid ""
+"Catalog: {n} application, {installed} installed · no check for updates yet"
+msgid_plural ""
+"Catalog: {n} applications, {installed} installed · no check for updates yet"
+msgstr[0] "目录：{n} 个应用程序，已安装 {installed} 个 · 尚未检查更新"
+
+#: src/fenster.rs:1240
+msgid "checking…"
+msgstr "正在检查…"
+
+#: src/fenster.rs:1300 src/main.rs:210
+#, no-c-format
+msgid "Network: {state}"
+msgstr "网络：{state}"
+
+#: src/fenster.rs:1493
+msgid "Operation in Progress"
+msgstr "操作正在进行"
+
+#: src/fenster.rs:1494
+msgid ""
+"Another operation is already running. Please wait until it has finished, or "
+"cancel it."
+msgstr "另一个操作正在进行。请等待该操作完成，或取消该操作。"
+
+#: src/fenster.rs:1562 src/fremdtexte.rs:54
+msgid "Preparing…"
+msgstr "正在准备…"
+
+#: src/fenster.rs:1651
+msgid "Reattached: package manager operation in progress"
+msgstr "已重新连接：软件包管理器操作正在进行"
+
+#: src/fenster.rs:1677
+msgid "An earlier package manager operation has finished."
+msgstr "先前的软件包管理器操作已完成。"
+
+#: src/fenster.rs:1688 src/fenster.rs:1692 src/fremdtexte.rs:55
+msgid "Cancelling…"
+msgstr "正在取消…"
+
+#: src/fenster.rs:1730
+msgid "Simulation finished, waiting for confirmation…"
+msgstr "模拟完成，正在等待确认…"
+
+#: src/fenster.rs:1747
+msgid "Confirmed, removing…"
+msgstr "已确认，正在移除…"
+
+#: src/fenster.rs:1749
+msgid "Confirmed, installing…"
+msgstr "已确认，正在安装…"
+
+#: src/fenster.rs:1826
+msgid "Waiting for the package lock…"
+msgstr "正在等待软件包锁…"
+
+#: src/fenster.rs:1838
+msgid "Another program is using the package manager right now."
+msgstr "其他程序当前正在使用软件包管理器。"
+
+#: src/fenster.rs:1843
+msgid "Trying again…"
+msgstr "正在重试…"
+
+#: src/fenster.rs:1881
+#, no-c-format
+msgid "{name}: operation failed"
+msgstr "{name}：操作失败"
+
+#: src/fenster.rs:1900
+#, no-c-format
+msgid "{name}: operation cancelled."
+msgstr "{name}：操作已取消。"
+
+#: src/fenster.rs:2038 src/logik.rs:103
+msgid "Remove"
+msgstr "移除"
+
+#: src/fenster.rs:2039 src/logik.rs:101
+msgid "Update"
+msgstr "更新"
+
+#: src/fenster.rs:2040
+msgid "Refresh software sources"
+msgstr "刷新软件源"
+
+#: src/fenster.rs:2048
+#, no-c-format
+msgid "Install: {name} ({package})"
+msgstr "安装：{name}（{package}）"
+
+#: src/fenster.rs:2049
+#, no-c-format
+msgid "Remove: {name} ({package})"
+msgstr "移除：{name}（{package}）"
+
+#: src/fenster.rs:2050
+#, no-c-format
+msgid "Update: {name} ({package})"
+msgstr "更新：{name}（{package}）"
+
+#: src/fenster.rs:2052
+#, no-c-format
+msgid "Refresh software sources: {name} ({package})"
+msgstr "刷新软件源：{name}（{package}）"
+
+#: src/fenster.rs:2061
+#, no-c-format
+msgid "{name} was installed."
+msgstr "{name} 已安装。"
+
+#: src/fenster.rs:2062
+#, no-c-format
+msgid "{name} was removed."
+msgstr "{name} 已移除。"
+
+#: src/fenster.rs:2063
+#, no-c-format
+msgid "{name} was updated."
+msgstr "{name} 已更新。"
+
+#: src/fenster.rs:2064
+#, no-c-format
+msgid "{name} was completed."
+msgstr "{name} 已完成。"
+
+#: src/fenster.rs:2066
+#, no-c-format
+msgid "{name} was installed. A restart is required."
+msgstr "{name} 已安装，需要重启。"
+
+#: src/fenster.rs:2069
+#, no-c-format
+msgid "{name} was removed. A restart is required."
+msgstr "{name} 已移除，需要重启。"
+
+#: src/fenster.rs:2072
+#, no-c-format
+msgid "{name} was updated. A restart is required."
+msgstr "{name} 已更新，需要重启。"
+
+#: src/fenster.rs:2074
+#, no-c-format
+msgid "{name} was completed. A restart is required."
+msgstr "{name} 已完成，需要重启。"
+
+#: src/fremdtexte.rs:23
+msgid "Accessories"
+msgstr "附件"
+
+#: src/fremdtexte.rs:24
+msgid "Office"
+msgstr "办公"
+
+#: src/fremdtexte.rs:25
+msgid "Graphics"
+msgstr "图形"
+
+#: src/fremdtexte.rs:26
+msgid "Internet"
+msgstr "互联网"
+
+#: src/fremdtexte.rs:27
+msgid "Sound & Video"
+msgstr "声音和视频"
+
+#: src/fremdtexte.rs:28
+msgid "Games"
+msgstr "游戏"
+
+#: src/fremdtexte.rs:29
+msgid "Programming"
+msgstr "编程"
+
+#: src/fremdtexte.rs:30
+msgid "Education"
+msgstr "教育"
+
+#: src/fremdtexte.rs:31
+msgid "System Tools"
+msgstr "系统工具"
+
+#: src/fremdtexte.rs:32
+msgid "Other"
+msgstr "其他"
+
+#: src/fremdtexte.rs:53
+msgid "Started"
+msgstr "已启动"
+
+#: src/fremdtexte.rs:56
+msgid "A restart will be required"
+msgstr "将需要重启"
+
+#: src/fremdtexte.rs:58
+msgid "Lost the connection to the package manager, trying to reconnect…"
+msgstr "与软件包管理器的连接已断开，正在尝试重新连接…"
+
+#: src/fremdtexte.rs:61
+msgid "Waiting for a running package manager transaction…"
+msgstr "正在等待进行中的软件包管理器事务…"
+
+#: src/fremdtexte.rs:75
+#, no-c-format
+msgid "An earlier package manager transaction is still running…"
+msgid_plural "{n} earlier package manager transactions are still running…"
+msgstr[0] "仍有 {n} 个先前的软件包管理器事务正在运行…"
+
+#: src/fremdtexte.rs:91
+#, no-c-format
+msgid "No progress for {n} minute. Keep waiting or cancel?"
+msgid_plural "No progress for {n} minutes. Keep waiting or cancel?"
+msgstr[0] "已 {n} 分钟没有进度。继续等待还是取消？"
+
+#: src/fremdtexte.rs:97
+#, no-c-format
+msgid "No progress for {n} second. Keep waiting or cancel?"
+msgid_plural "No progress for {n} seconds. Keep waiting or cancel?"
+msgstr[0] "已 {n} 秒没有进度。继续等待还是取消？"
+
+#: src/fremdtexte.rs:111
+msgctxt "PackageKit status"
+msgid "Unknown"
+msgstr "未知"
+
+#: src/fremdtexte.rs:112
+msgctxt "PackageKit status"
+msgid "Waiting…"
+msgstr "正在等待…"
+
+#: src/fremdtexte.rs:113
+msgctxt "PackageKit status"
+msgid "Preparing…"
+msgstr "正在准备…"
+
+#: src/fremdtexte.rs:114
+msgctxt "PackageKit status"
+msgid "Running…"
+msgstr "正在运行…"
+
+#: src/fremdtexte.rs:115
+msgctxt "PackageKit status"
+msgid "Querying…"
+msgstr "正在查询…"
+
+#: src/fremdtexte.rs:116
+msgctxt "PackageKit status"
+msgid "Getting information…"
+msgstr "正在获取信息…"
+
+#: src/fremdtexte.rs:117
+msgctxt "PackageKit status"
+msgid "Removing…"
+msgstr "正在移除…"
+
+#: src/fremdtexte.rs:119
+msgctxt "PackageKit status"
+msgid "Refreshing software sources…"
+msgstr "正在刷新软件源…"
+
+#: src/fremdtexte.rs:121
+msgctxt "PackageKit status"
+msgid "Downloading…"
+msgstr "正在下载…"
+
+#: src/fremdtexte.rs:122
+msgctxt "PackageKit status"
+msgid "Installing…"
+msgstr "正在安装…"
+
+#: src/fremdtexte.rs:123
+msgctxt "PackageKit status"
+msgid "Updating…"
+msgstr "正在更新…"
+
+#: src/fremdtexte.rs:124
+msgctxt "PackageKit status"
+msgid "Cleaning up…"
+msgstr "正在清理…"
+
+#: src/fremdtexte.rs:126
+msgctxt "PackageKit status"
+msgid "Replacing obsolete packages…"
+msgstr "正在替换过时的软件包…"
+
+#: src/fremdtexte.rs:128
+msgctxt "PackageKit status"
+msgid "Resolving dependencies…"
+msgstr "正在解析依赖关系…"
+
+#: src/fremdtexte.rs:129
+msgctxt "PackageKit status"
+msgid "Checking signatures…"
+msgstr "正在检查签名…"
+
+#: src/fremdtexte.rs:130
+msgctxt "PackageKit status"
+msgid "Testing changes…"
+msgstr "正在测试更改…"
+
+#: src/fremdtexte.rs:131
+msgctxt "PackageKit status"
+msgid "Committing changes…"
+msgstr "正在提交更改…"
+
+#: src/fremdtexte.rs:132
+msgctxt "PackageKit status"
+msgid "Requesting data…"
+msgstr "正在请求数据…"
+
+#: src/fremdtexte.rs:133
+msgctxt "PackageKit status"
+msgid "Finished"
+msgstr "已完成"
+
+#: src/fremdtexte.rs:134
+msgctxt "PackageKit status"
+msgid "Cancelling…"
+msgstr "正在取消…"
+
+#: src/fremdtexte.rs:136
+msgctxt "PackageKit status"
+msgid "Downloading repository information…"
+msgstr "正在下载仓库信息…"
+
+#: src/fremdtexte.rs:139
+msgctxt "PackageKit status"
+msgid "Downloading the list of packages…"
+msgstr "正在下载软件包列表…"
+
+#: src/fremdtexte.rs:141
+msgctxt "PackageKit status"
+msgid "Downloading file lists…"
+msgstr "正在下载文件列表…"
+
+#: src/fremdtexte.rs:143
+msgctxt "PackageKit status"
+msgid "Downloading lists of changes…"
+msgstr "正在下载更改列表…"
+
+#: src/fremdtexte.rs:145
+msgctxt "PackageKit status"
+msgid "Downloading groups…"
+msgstr "正在下载组…"
+
+#: src/fremdtexte.rs:147
+msgctxt "PackageKit status"
+msgid "Downloading update information…"
+msgstr "正在下载更新信息…"
+
+#: src/fremdtexte.rs:149
+msgctxt "PackageKit status"
+msgid "Repackaging files…"
+msgstr "正在重新打包文件…"
+
+#: src/fremdtexte.rs:150
+msgctxt "PackageKit status"
+msgid "Loading cache…"
+msgstr "正在加载缓存…"
+
+#: src/fremdtexte.rs:151
+msgctxt "PackageKit status"
+msgid "Scanning applications…"
+msgstr "正在扫描应用程序…"
+
+#: src/fremdtexte.rs:152
+msgctxt "PackageKit status"
+msgid "Generating package lists…"
+msgstr "正在生成软件包列表…"
+
+#: src/fremdtexte.rs:154
+msgctxt "PackageKit status"
+msgid "Waiting for the package manager lock…"
+msgstr "正在等待软件包管理器锁…"
+
+#: src/fremdtexte.rs:157
+msgctxt "PackageKit status"
+msgid "Waiting for authentication…"
+msgstr "正在等待身份验证…"
+
+#: src/fremdtexte.rs:160
+msgctxt "PackageKit status"
+msgid "Checking running applications…"
+msgstr "正在检查正在运行的应用程序…"
+
+#: src/fremdtexte.rs:163
+msgctxt "PackageKit status"
+msgid "Checking applications in use…"
+msgstr "正在检查正在使用的应用程序…"
+
+#: src/fremdtexte.rs:165
+msgctxt "PackageKit status"
+msgid "Checking libraries in use…"
+msgstr "正在检查正在使用的库…"
+
+#: src/fremdtexte.rs:166
+msgctxt "PackageKit status"
+msgid "Copying files…"
+msgstr "正在复制文件…"
+
+#: src/fremdtexte.rs:167
+msgctxt "PackageKit status"
+msgid "Running hooks…"
+msgstr "正在运行钩子…"
+
+#: src/fremdtexte.rs:168
+msgctxt "PackageKit status"
+msgid "Working…"
+msgstr "正在处理…"
+
+#: src/fremdtexte.rs:169
+msgctxt "PackageKit status"
+msgid "Setting up…"
+msgstr "正在设置…"
+
+#: src/fremdtexte.rs:181
+msgid "Not Authorized"
+msgstr "未授权"
+
+#: src/fremdtexte.rs:182
+msgid ""
+"Permission to manage software was not granted. Either the authorization "
+"dialog was cancelled, the password was wrong, or the policy (polkit) does "
+"not allow this action for your account."
+msgstr ""
+"未授予管理软件的权限。可能是授权对话框被取消、密码错误，或者策略（polkit）不"
+"允许您的账户执行此操作。"
+
+#: src/fremdtexte.rs:187
+msgid ""
+"Try again and confirm the authorization dialog, or contact your system "
+"administrator."
+msgstr "请重试并确认授权对话框，或联系系统管理员。"
+
+#: src/fremdtexte.rs:193
+msgid "Authorization Dialog Missing"
+msgstr "缺少授权对话框"
+
+#: src/fremdtexte.rs:194
+msgid ""
+"The session’s authorization dialog (polkit agent) is missing. Without it, no "
+"program can install or remove packages. In Querencia Desktop, the session "
+"starts it as “querencia-polkit-agent”."
+msgstr ""
+"会话的授权对话框（polkit 代理）缺失。没有它，任何程序都无法安装或移除软件包。"
+"在 Querencia Desktop 中，会话会以“querencia-polkit-agent”启动它。"
+
+#: src/fremdtexte.rs:199
+msgid ""
+"Start the authorization dialog from a terminal in the session (“querencia-"
+"polkit-agent”) or log in again once it is set up, then repeat the operation."
+msgstr ""
+"请在会话的终端中启动授权对话框（“querencia-polkit-agent”），或在配置好后重新"
+"登录，然后重试此操作。"
+
+#: src/fremdtexte.rs:206
+msgid "Package Manager Is Busy"
+msgstr "软件包管理器正忙"
+
+#: src/fremdtexte.rs:208
+msgid ""
+"Another program is using the package manager right now, for example "
+"automatic updates (unattended-upgrades) or “apt” in a terminal."
+msgstr ""
+"另一个程序正在使用软件包管理器，例如自动更新（unattended-upgrades）或终端中"
+"的“apt”。"
+
+#: src/fremdtexte.rs:213
+#, no-c-format
+msgid ""
+"Another program is using the package manager right now: {program}. As long "
+"as it is running, Querencia Software cannot change any packages."
+msgstr ""
+"另一个程序正在使用软件包管理器：{program}。在它运行期间，Querencia Software "
+"无法更改任何软件包。"
+
+#: src/fremdtexte.rs:219
+msgid ""
+"Wait until the other program has finished; Querencia Software tries again "
+"every 10 seconds (for up to 5 minutes). Or cancel."
+msgstr ""
+"请等待其他程序完成；Querencia Software 每 10 秒重试一次（最多 5 分钟）。也可"
+"以取消。"
+
+#: src/fremdtexte.rs:225 src/netz.rs:469
+msgid "No Network Connection"
+msgstr "无网络连接"
+
+#: src/fremdtexte.rs:226
+msgid ""
+"The software sources cannot be reached. Either there is no connection to the "
+"internet, or the mirror server does not respond."
+msgstr "无法访问软件源。可能是没有互联网连接，或者镜像服务器无响应。"
+
+#: src/fremdtexte.rs:230
+msgid "Check the network connection and then try again."
+msgstr "请检查网络连接，然后重试。"
+
+#: src/fremdtexte.rs:233
+msgid "Package Not Found"
+msgstr "未找到软件包"
+
+#: src/fremdtexte.rs:234
+#, no-c-format
+msgid ""
+"The package “{package}” is not available in the configured software sources, "
+"or the list of sources is out of date."
+msgstr "已配置的软件源中没有软件包“{package}”，或者软件源列表已过期。"
+
+#: src/fremdtexte.rs:239
+msgid ""
+"Refresh the software sources (File → Check for Updates) and search again."
+msgstr "请刷新软件源（文件 → 检查更新），然后重新搜索。"
+
+#: src/fremdtexte.rs:242
+msgid "Dependencies Cannot Be Resolved"
+msgstr "无法解析依赖关系"
+
+#: src/fremdtexte.rs:243
+#, no-c-format
+msgid ""
+"The change conflicts with other installed packages or needs packages that "
+"are not available. Message from the package manager: {details}"
+msgstr ""
+"此更改与已安装的其他软件包冲突，或需要不可用的软件包。软件包管理器的消息："
+"{details}"
+
+#: src/fremdtexte.rs:248
+msgid ""
+"Leave the system unchanged; check the updates or resolve the conflict with "
+"an expert tool (apt)."
+msgstr "保持系统不变；检查更新，或使用专家工具（apt）解决冲突。"
+
+#: src/fremdtexte.rs:254
+msgid "Lost Connection to the Package Manager"
+msgstr "与软件包管理器的连接中断"
+
+#: src/fremdtexte.rs:255
+msgid ""
+"The PackageKit service was stopped or restarted during the operation. "
+"Querencia Software tried once to resume the operation; that did not succeed. "
+"The package database stays consistent, but the operation may not have "
+"finished."
+msgstr ""
+"操作期间 PackageKit 服务被停止或重启。Querencia Software 尝试了一次恢复操作，"
+"但未成功。软件包数据库保持一致，但操作可能尚未完成。"
+
+#: src/fremdtexte.rs:261
+msgid ""
+"Check whether the package is installed (view “Installed”) and repeat the "
+"operation if necessary."
+msgstr "检查软件包是否已安装（查看“已安装”视图），必要时重试操作。"
+
+#: src/fremdtexte.rs:267
+msgid "Operation Cancelled"
+msgstr "操作已取消"
+
+#: src/fremdtexte.rs:268
+msgid ""
+"The operation was cancelled at your request. Files already downloaded stay "
+"in the cache. If the cancellation only took effect during setup, some "
+"packages may already be installed or removed."
+msgstr ""
+"操作已按您的要求取消。已下载的文件仍保留在缓存中。如果取消仅在设置阶段生效，"
+"部分软件包可能已经安装或移除。"
+
+#: src/fremdtexte.rs:273
+msgid ""
+"If necessary, check the state in the view “Installed”, and start the "
+"operation again if you want to carry it out after all."
+msgstr "如有必要，请检查“已安装”视图中的状态；如果仍要执行该操作，请重新开始。"
+
+#: src/fremdtexte.rs:279
+msgid "Package Manager Does Not Respond"
+msgstr "软件包管理器无响应"
+
+#: src/fremdtexte.rs:280
+msgid ""
+"PackageKit did not answer in time. The service may be overloaded or hanging."
+msgstr "PackageKit 未及时响应。服务可能过载或挂起。"
+
+#: src/fremdtexte.rs:281
+msgid ""
+"Try again in a few minutes. If that does not help, log in again or restart "
+"the computer."
+msgstr "请几分钟后重试。如果问题仍然存在，请重新登录或重启计算机。"
+
+#: src/fremdtexte.rs:287
+msgid "Package Manager Error"
+msgstr "软件包管理器错误"
+
+#: src/fremdtexte.rs:289
+#, no-c-format
+msgid "PackageKit reports the error “{code}”. Details: none"
+msgstr "PackageKit 报告错误“{code}”。详情：无"
+
+#: src/fremdtexte.rs:294
+#, no-c-format
+msgid "PackageKit reports the error “{code}”. Details: {details}"
+msgstr "PackageKit 报告错误“{code}”。详情：{details}"
+
+#: src/fremdtexte.rs:299
+msgid ""
+"Try again later. If the error persists, note the error code and look in the "
+"log ~/.local/state/querencia/software.log."
+msgstr ""
+"请稍后重试。如果错误持续，请记下错误代码并查看日志 ~/.local/state/querencia/"
+"software.log。"
+
+#. TRANSLATORS: address of the online help; only change the language code (German …/de/docs/…)
+#: src/hilfe.rs:29
+msgid "https://querencialinux.org/en/docs/installing-software"
+msgstr "https://querencialinux.org/en/docs/installing-software"
+
+#: src/logik.rs:24
+msgid "All Software"
+msgstr "所有软件"
+
+#: src/logik.rs:26 src/logik.rs:90
+msgid "Installed"
+msgstr "已安装"
+
+#: src/logik.rs:27
+msgid "Updates"
+msgstr "更新"
+
+#: src/logik.rs:28
+msgid "Expert List"
+msgstr "专家列表"
+
+#: src/logik.rs:88
+msgid "Update available"
+msgstr "有可用更新"
+
+#: src/logik.rs:92
+msgid "Available"
+msgstr "可用"
+
+#: src/logik.rs:94
+msgid "Not available"
+msgstr "不可用"
+
+#. TRANSLATORS: size of a package below 1 KiB
+#: src/logik.rs:332
+#, no-c-format
+msgid "{n} byte"
+msgid_plural "{n} bytes"
+msgstr[0] "{n} 字节"
+
+#. TRANSLATORS: decimal separator in sizes such as “1.5 MiB”
+#: src/logik.rs:335
+msgctxt "decimal separator"
+msgid "."
+msgstr "."
+
+#: src/logik.rs:344
+msgid ""
+"You are not allowed to install or remove software. The request was denied."
+msgstr "您无权安装或移除软件。请求被拒绝。"
+
+#: src/logik.rs:347
+msgid "The session’s authorization dialog (polkit agent) is missing."
+msgstr "会话的授权对话框（polkit 代理）缺失。"
+
+#: src/logik.rs:349
+#, no-c-format
+msgid "The package manager is busy right now ({program})."
+msgstr "软件包管理器当前正忙（{program}）。"
+
+#: src/logik.rs:353
+msgid "No network connection."
+msgstr "无网络连接。"
+
+#: src/logik.rs:355
+#, no-c-format
+msgid "The package “{package}” was not found."
+msgstr "未找到软件包“{package}”。"
+
+#: src/logik.rs:358
+#, no-c-format
+msgid "Conflicting dependencies: {details}"
+msgstr "依赖关系冲突：{details}"
+
+#: src/logik.rs:361
+msgid "The package manager (PackageKit) was stopped during the operation."
+msgstr "操作期间软件包管理器（PackageKit）被停止。"
+
+#: src/logik.rs:363
+msgid "The operation was cancelled."
+msgstr "操作已取消。"
+
+#: src/netz.rs:336
+msgid "online (PackageKit)"
+msgstr "在线（PackageKit）"
+
+#: src/netz.rs:337
+msgid "online (network available)"
+msgstr "在线（网络可用）"
+
+#: src/netz.rs:339
+msgid "online (archive reachable), PackageKit: offline"
+msgstr "在线（可访问软件源），PackageKit：离线"
+
+#: src/netz.rs:341
+msgid "online (archive reachable)"
+msgstr "在线（可访问软件源）"
+
+#: src/netz.rs:343
+#, no-c-format
+msgid "offline: {host} not reachable ({reason})"
+msgstr "离线：无法访问 {host}（{reason}）"
+
+#: src/netz.rs:347
+msgid "offline: no network and no APT source to check"
+msgstr "离线：无网络且没有可检查的 APT 源"
+
+#: src/netz.rs:374
+msgid ""
+"PackageKit considers the system offline because NetworkManager is installed "
+"but does not manage the network."
+msgstr "PackageKit 认为系统离线，因为已安装 NetworkManager 但它未管理网络。"
+
+#: src/netz.rs:378
+msgid ""
+"Remedy: set the netplan renderer to NetworkManager, or remove NetworkManager."
+msgstr ""
+"解决方法：将 netplan 渲染器设置为 NetworkManager，或移除 NetworkManager。"
+
+#: src/netz.rs:384 src/netz.rs:497
+msgid ""
+"PackageKit considers the system offline and may refuse to download packages."
+msgstr "PackageKit 认为系统离线，可能会拒绝下载软件包。"
+
+#: src/netz.rs:390
+#, no-c-format
+msgid "PackageKit: {state}"
+msgstr "PackageKit：{state}"
+
+#: src/netz.rs:395
+msgid "online"
+msgstr "在线"
+
+#: src/netz.rs:396
+msgid "offline"
+msgstr "离线"
+
+#: src/netz.rs:397
+msgid "no answer"
+msgstr "无响应"
+
+#: src/netz.rs:402
+#, no-c-format
+msgid "Network monitor (GLib): {state}"
+msgstr "网络监视器（GLib）：{state}"
+
+#: src/netz.rs:407
+msgid "network available"
+msgstr "网络可用"
+
+#: src/netz.rs:409
+msgid "no network"
+msgstr "无网络"
+
+#: src/netz.rs:415
+#, no-c-format
+msgid "Software source {uri}: reachable ({answer})"
+msgstr "软件源 {uri}：可访问（{answer}）"
+
+#: src/netz.rs:419
+#, no-c-format
+msgid "Software source {uri}: not reachable ({reason})"
+msgstr "软件源 {uri}：无法访问（{reason}）"
+
+#: src/netz.rs:423
+msgid "Software source: none found in /etc/apt"
+msgstr "软件源：在 /etc/apt 中未找到"
+
+#: src/netz.rs:462
+#, no-c-format
+msgid "Querencia Software could not reach the software source {uri}."
+msgstr "Querencia Software 无法访问软件源 {uri}。"
+
+#: src/netz.rs:466
+msgid "Querencia Software found no software source in /etc/apt to check."
+msgstr "Querencia Software 在 /etc/apt 中未找到可检查的软件源。"
+
+#: src/netz.rs:474
+msgid ""
+"Packages that are already in the apt cache can be installed without a "
+"network; “Try Anyway” starts the operation. While offline, Querencia "
+"Software checks again every 30 seconds."
+msgstr ""
+"已在 apt 缓存中的软件包可在无网络时安装；“仍要尝试”将开始操作。离线期间，"
+"Querencia Software 每 30 秒重新检查一次。"
+
+#: src/netz.rs:480
+msgid ""
+"Check the network connection. While offline, Querencia Software checks again "
+"every 30 seconds; “Check Again” in the status bar checks at once."
+msgstr ""
+"请检查网络连接。离线期间，Querencia Software 每 30 秒重新检查一次；状态栏中的"
+"“重新检查”可立即检查。"
+
+#: src/netz.rs:500
+msgid "PackageKit Reports No Network"
+msgstr "PackageKit 报告无网络"
+
+#: src/netz.rs:503
+#, no-c-format
+msgid ""
+"The software source {uri} is reachable, but PackageKit refuses to download "
+"packages."
+msgstr "软件源 {uri} 可访问，但 PackageKit 拒绝下载软件包。"
+
+#: src/netz.rs:510
+msgid "PackageKit notices the change by itself; then try again."
+msgstr "PackageKit 会自行检测到该更改；之后请重试。"
+
+#: src/netz.rs:550
+msgid "no APT source found"
+msgstr "未找到 APT 源"
+
+#: src/netz.rs:602 src/netz.rs:759
+#, no-c-format
+msgid "no answer within {seconds} s"
+msgstr "{seconds} 秒内无响应"
+
+#: src/netz.rs:623
+msgid "TCP connection, TLS not checked"
+msgstr "TCP 连接，未检查 TLS"
+
+#: src/netz.rs:643
+msgid "no HTTP answer"
+msgstr "无 HTTP 响应"

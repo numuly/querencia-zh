@@ -1,0 +1,514 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-schnatter\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#: data/org.querencia.Schnatter.desktop.in:13 src/huelle/dialoge.rs:171
+#: src/huelle/fenster.rs:57 src/huelle/fenster.rs:60 src/huelle/mod.rs:126
+#: src/main.rs:87
+msgid "Schnatter"
+msgstr "Schnatter"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel GenericName
+#: data/org.querencia.Schnatter.desktop.in:14
+msgid "Wrapper for WhatsApp Web"
+msgstr "WhatsApp 网页版封装器"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Schnatter.desktop.in:15 src/huelle/dialoge.rs:264
+msgid "WhatsApp Web in its own window"
+msgstr "在独立窗口中运行 WhatsApp 网页版"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Keywords (Liste, Einträge mit ; trennen und abschließen)
+#: data/org.querencia.Schnatter.desktop.in:21
+msgid "WhatsApp;Chat;Messenger;Messages;Wrapper;"
+msgstr "WhatsApp;聊天;即时通讯;消息;封装器;"
+
+#: src/huelle/dialoge.rs:225
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#. TRANSLATORS: Fenstertitel des Info-Dialogs
+#: src/huelle/dialoge.rs:249
+msgid "About Schnatter"
+msgstr "关于 Schnatter"
+
+#: src/huelle/dialoge.rs:255
+#, no-c-format
+msgid "Schnatter {version}"
+msgstr "Schnatter {version}"
+
+#: src/huelle/dialoge.rs:265
+msgid ""
+"Not a product of WhatsApp or Meta and not affiliated with them.\n"
+"WhatsApp is a trademark of its owner. Calls are not possible."
+msgstr ""
+"不是 WhatsApp 或 Meta 的产品，与它们没有任何关联。\n"
+"WhatsApp 是其所有者的商标。无法进行通话。"
+
+#: src/huelle/dialoge.rs:271
+msgid "Alpha – not released for everyday use."
+msgstr "Alpha 版——尚未面向日常使用发布。"
+
+#: src/huelle/dialoge.rs:292
+msgid "License: GPL-3.0-or-later"
+msgstr "许可证：GPL-3.0-or-later"
+
+#: src/huelle/dialoge.rs:293
+#, no-c-format
+msgid "Web engine: WebKitGTK {version} (LGPL)"
+msgstr "网页引擎：WebKitGTK {version}（LGPL）"
+
+#: src/huelle/dialoge.rs:314 src/huelle/dialoge.rs:351
+#, no-c-format
+msgid "Web page graphics: {renderer}"
+msgstr "网页图形：{renderer}"
+
+#: src/huelle/dialoge.rs:316
+msgid "determining…"
+msgstr "正在检测…"
+
+#: src/huelle/dialoge.rs:323
+msgid ""
+"Software graphics, switched on automatically: OpenGL runs through zink on "
+"nouveau here."
+msgstr "软件图形，已自动开启：此处 OpenGL 通过 nouveau 上的 zink 运行。"
+
+#: src/huelle/dialoge.rs:327
+msgid "Software graphics, switched on automatically: the graphics test failed."
+msgstr "软件图形，已自动开启：图形测试失败。"
+
+#: src/huelle/dialoge.rs:329
+msgid "Software graphics, switched on in the preferences."
+msgstr "软件图形，已在首选项中开启。"
+
+#: src/huelle/dialoge.rs:331
+msgid "Graphics settings come from the environment of the session."
+msgstr "图形设置来自会话的环境。"
+
+#: src/huelle/dialoge.rs:333
+msgid "Software graphics are switched off in the preferences."
+msgstr "软件图形已在首选项中关闭。"
+
+#: src/huelle/dialoge.rs:334
+msgid "Graphics hardware as chosen by Mesa."
+msgstr "由 Mesa 选择的图形硬件。"
+
+#: src/huelle/dialoge.rs:347
+msgid "unknown"
+msgstr "未知"
+
+#: src/huelle/dialoge.rs:366
+msgid "Schnatter Help"
+msgstr "Schnatter 帮助"
+
+#: src/huelle/dialoge.rs:372
+msgid "What this is"
+msgstr "这是什么"
+
+#: src/huelle/dialoge.rs:373
+msgid ""
+"Schnatter shows WhatsApp Web in its own window. It is not a product of "
+"WhatsApp or Meta and not affiliated with them; your messages go directly "
+"between this window and WhatsApp."
+msgstr ""
+"Schnatter 在独立窗口中显示 WhatsApp 网页版。它不是 WhatsApp 或 Meta 的产品，"
+"与它们没有任何关联；您的消息直接在此窗口与 WhatsApp 之间传输。"
+
+#: src/huelle/dialoge.rs:380
+msgid "Signing in"
+msgstr "登录"
+
+#: src/huelle/dialoge.rs:381
+msgid ""
+"Open WhatsApp on your phone, choose “Linked devices”, then “Link a device”, "
+"and scan the QR code in the window. You stay signed in until you log out."
+msgstr ""
+"在手机上打开 WhatsApp，选择“已关联的设备”，再选择“关联设备”，然后扫描窗口中的"
+"二维码。在退出登录之前，您会一直保持登录状态。"
+
+#: src/huelle/dialoge.rs:388
+msgid "No calls"
+msgstr "不支持通话"
+
+#: src/huelle/dialoge.rs:389
+msgid ""
+"Voice and video calls are not possible: the web engine of Ubuntu is built "
+"without WebRTC. Take calls on your phone. Voice messages work."
+msgstr ""
+"无法进行语音和视频通话：Ubuntu 的网页引擎在构建时未包含 WebRTC。请在手机上接"
+"听通话。语音消息可以正常使用。"
+
+#: src/huelle/dialoge.rs:396
+msgid "Notifications"
+msgstr "通知"
+
+#: src/huelle/dialoge.rs:397
+msgid ""
+"New messages are announced by the notification area of the desktop while the "
+"window is open. Closing the window quits the program; then there are no "
+"notifications."
+msgstr ""
+"窗口打开期间，新消息会通过桌面通知区域提醒。关闭窗口会退出程序，之后将不再收"
+"到通知。"
+
+#: src/huelle/dialoge.rs:404
+msgid "Downloads"
+msgstr "下载"
+
+#: src/huelle/dialoge.rs:405
+msgid ""
+"Downloaded files go to your Downloads folder without a question; a file "
+"never overwrites another one. A notification offers to open the file or its "
+"folder."
+msgstr ""
+"下载的文件会直接保存到“下载”文件夹，不会询问；文件不会覆盖其他文件。通知中会"
+"提供打开文件或其所在文件夹的选项。"
+
+#: src/huelle/dialoge.rs:412
+msgid "Microphone, camera, clipboard"
+msgstr "麦克风、摄像头、剪贴板"
+
+#: src/huelle/dialoge.rs:413
+msgid ""
+"The page asks once for each; the answer is remembered. Edit → Preferences "
+"forgets the answers."
+msgstr ""
+"页面会针对每项权限询问一次，并记住回答。可通过“编辑 → 首选项”清除这些回答。"
+
+#: src/huelle/dialoge.rs:419
+msgid "Logging out"
+msgstr "退出登录"
+
+#: src/huelle/dialoge.rs:420
+msgid ""
+"File → Log Out and Delete Data removes everything this program stored for "
+"WhatsApp Web on this computer. Your chats stay on your phone."
+msgstr ""
+"“文件 → 退出登录并删除数据”会删除本程序在这台计算机上为 WhatsApp 网页版存储的"
+"所有内容。聊天记录仍保留在手机上。"
+
+#: src/huelle/dialoge.rs:462
+msgid "Schnatter Preferences"
+msgstr "Schnatter 首选项"
+
+#: src/huelle/dialoge.rs:471
+msgid "Browser identification"
+msgstr "浏览器标识"
+
+#: src/huelle/dialoge.rs:472
+msgid "_Standard of the web engine (WhatsApp sees Safari on a Mac)"
+msgstr "网页引擎的标准设置（WhatsApp 会看到 Mac 上的 Safari）(_S)"
+
+#: src/huelle/dialoge.rs:476
+msgid "_Linux identification without site exceptions"
+msgstr "Linux 标识（不设网站例外）(_L)"
+
+#: src/huelle/dialoge.rs:482
+msgid ""
+"Changing it reloads the page. If WhatsApp Web stops working, switch back."
+msgstr "更改后会重新加载页面。如果 WhatsApp 网页版无法使用，请切换回来。"
+
+#: src/huelle/dialoge.rs:509
+msgid "Sound"
+msgstr "声音"
+
+#: src/huelle/dialoge.rs:510
+msgid "_Play sounds and voice messages"
+msgstr "播放声音和语音消息(_P)"
+
+#: src/huelle/dialoge.rs:521
+msgid "Software graphics"
+msgstr "软件图形"
+
+#: src/huelle/dialoge.rs:526
+msgid "_Automatic: only where the graphics driver is known to fail"
+msgstr "自动：仅在已知图形驱动会出故障时使用(_A)"
+
+#: src/huelle/dialoge.rs:528
+msgid "_On: always draw web pages in software"
+msgstr "开启：始终以软件方式绘制网页(_O)"
+
+#: src/huelle/dialoge.rs:529
+msgid "Off: always use the graphics _hardware"
+msgstr "关闭：始终使用图形硬件(_H)"
+
+#: src/huelle/dialoge.rs:545
+msgid ""
+"Software graphics avoid crashes with some graphics drivers. A change takes "
+"effect the next time Schnatter starts."
+msgstr ""
+"软件图形可避免某些图形驱动导致崩溃。更改将在下次启动 Schnatter 时生效。"
+
+#: src/huelle/dialoge.rs:556
+msgid "Remembered permissions"
+msgstr "已记住的权限"
+
+#: src/huelle/dialoge.rs:577
+msgid "_Forget Answers"
+msgstr "清除回答(_F)"
+
+#: src/huelle/dialoge.rs:606
+msgid "Microphone"
+msgstr "麦克风"
+
+#: src/huelle/dialoge.rs:607
+msgid "Camera"
+msgstr "摄像头"
+
+#: src/huelle/dialoge.rs:608
+msgid "Reading the clipboard"
+msgstr "读取剪贴板"
+
+#: src/huelle/dialoge.rs:614
+msgid "allowed"
+msgstr "允许"
+
+#: src/huelle/dialoge.rs:615
+msgid "denied"
+msgstr "拒绝"
+
+#: src/huelle/dialoge.rs:616
+msgid "not asked yet"
+msgstr "尚未询问"
+
+#: src/huelle/downloads.rs:42
+msgid "download"
+msgstr "下载"
+
+#: src/huelle/downloads.rs:133 src/i18n.rs:132
+msgid "Download finished"
+msgstr "下载完成"
+
+#: src/huelle/downloads.rs:136
+msgid "Open"
+msgstr "打开"
+
+#: src/huelle/downloads.rs:137
+msgid "Open Folder"
+msgstr "打开文件夹"
+
+#: src/huelle/downloads.rs:148
+msgid "Download failed"
+msgstr "下载失败"
+
+#: src/huelle/downloads.rs:149
+#, no-c-format
+msgid "“{name}” could not be downloaded."
+msgstr "“{name}”无法下载。"
+
+#: src/huelle/fenster.rs:55
+#, no-c-format
+msgid "{program} – test page"
+msgstr "{program} – 测试页面"
+
+#: src/huelle/fenster.rs:266
+#, no-c-format
+msgid "{service} could not be loaded: {error}"
+msgstr "{service} 无法加载：{error}"
+
+#: src/huelle/fenster.rs:428
+msgid "The page stopped unexpectedly and was reloaded."
+msgstr "页面意外停止，已重新加载。"
+
+#: src/huelle/fenster.rs:432
+msgid ""
+"The page stopped unexpectedly several times. Reload it when you are ready."
+msgstr "页面多次意外停止。准备好后请重新加载。"
+
+#: src/huelle/fenster.rs:526
+#, no-c-format
+msgid "Log out of {service} and delete its data?"
+msgstr "要退出 {service} 并删除其数据吗？"
+
+#: src/huelle/fenster.rs:530
+msgid ""
+"Everything this program stored on this computer is deleted: the sign-in, "
+"cached chats and media, and the remembered permissions. Your chats stay on "
+"your phone. Downloaded files are kept."
+msgstr ""
+"本程序在此计算机上存储的所有内容都将被删除：登录信息、缓存的聊天记录和媒体，"
+"以及已记住的权限。聊天记录仍保留在手机上。已下载的文件会保留。"
+
+#: src/huelle/fenster.rs:535 src/huelle/navigation.rs:180
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: src/huelle/fenster.rs:536
+msgid "_Log Out and Delete"
+msgstr "退出登录并删除(_L)"
+
+#: src/huelle/fenster.rs:600 src/huelle/menue.rs:88
+msgid "_Reload"
+msgstr "重新加载(_R)"
+
+#: src/huelle/fenster.rs:603
+msgid "Close"
+msgstr "关闭"
+
+#: src/huelle/menue.rs:94
+msgid "_Log Out and Delete Data…"
+msgstr "退出登录并删除数据(_L)…"
+
+#: src/huelle/menue.rs:100
+msgid "_Quit"
+msgstr "退出(_Q)"
+
+#: src/huelle/menue.rs:112
+msgid "Cu_t"
+msgstr "剪切(_T)"
+
+#: src/huelle/menue.rs:118
+msgid "_Copy"
+msgstr "复制(_C)"
+
+#: src/huelle/menue.rs:124
+msgid "_Paste"
+msgstr "粘贴(_P)"
+
+#: src/huelle/menue.rs:131
+msgid "Select _All"
+msgstr "全选(_A)"
+
+#: src/huelle/menue.rs:137
+msgid "Pr_eferences"
+msgstr "首选项(_E)"
+
+#: src/huelle/menue.rs:149
+msgid "Zoom _In"
+msgstr "放大(_I)"
+
+#: src/huelle/menue.rs:155
+msgid "Zoom _Out"
+msgstr "缩小(_O)"
+
+#: src/huelle/menue.rs:161
+msgid "_Normal Size"
+msgstr "实际大小(_N)"
+
+#: src/huelle/menue.rs:168
+msgid "_Full Screen"
+msgstr "全屏(_F)"
+
+#: src/huelle/menue.rs:179
+msgid "_Contents"
+msgstr "内容(_C)"
+
+#: src/huelle/menue.rs:184
+msgid "_About"
+msgstr "关于(_A)"
+
+#: src/huelle/menue.rs:193
+msgid "_File"
+msgstr "文件(_F)"
+
+#: src/huelle/menue.rs:194
+msgid "_Edit"
+msgstr "编辑(_E)"
+
+#: src/huelle/menue.rs:195
+msgid "_View"
+msgstr "视图(_V)"
+
+#: src/huelle/menue.rs:196
+msgid "_Help"
+msgstr "帮助(_H)"
+
+#: src/huelle/mod.rs:46
+#, no-c-format
+msgid ""
+"{program} is still running. Close it and start Schnatter again: it then "
+"takes over the sign-in and the settings."
+msgstr ""
+"{program} 仍在运行。请关闭它，然后重新启动 Schnatter：届时会接管登录信息和设"
+"置。"
+
+#: src/huelle/mod.rs:51
+#, no-c-format
+msgid ""
+"The folders of the previous version could not be taken over: {error}. "
+"Nothing was deleted."
+msgstr "无法沿用旧版本的文件夹：{error}。未删除任何内容。"
+
+#: src/huelle/mod.rs:82
+#, no-c-format
+msgid "The data folder cannot be used: {error}"
+msgstr "无法使用数据文件夹：{error}"
+
+#: src/huelle/navigation.rs:173
+msgid "Open the link with another program?"
+msgstr "要用其他程序打开此链接吗？"
+
+#: src/huelle/navigation.rs:174
+#, no-c-format
+msgid ""
+"The link is not a web or email address. Opening it starts the program that "
+"is registered for “{scheme}:” addresses with this target:"
+msgstr ""
+"该链接不是网址或电子邮件地址。打开它会启动已注册处理“{scheme}:”地址的程序，并"
+"传入以下目标："
+
+#: src/huelle/navigation.rs:181
+msgid "_Open Link"
+msgstr "打开链接(_O)"
+
+#: src/huelle/rechte.rs:91
+msgid "Your answer is remembered. Edit → Preferences can forget it again."
+msgstr "您的回答将被记住。可在“编辑 → 首选项”中再次清除。"
+
+#: src/huelle/rechte.rs:94
+#, no-c-format
+msgid "Allow {service} to use the microphone?"
+msgstr "允许 {service} 使用麦克风吗？"
+
+#: src/huelle/rechte.rs:100
+msgid "The microphone is needed to record voice messages."
+msgstr "录制语音消息需要使用麦克风。"
+
+#: src/huelle/rechte.rs:104
+#, no-c-format
+msgid "Allow {service} to use the camera?"
+msgstr "允许 {service} 使用摄像头吗？"
+
+#: src/huelle/rechte.rs:107
+msgid "The camera is needed to take photos. Calls are not possible."
+msgstr "拍照需要使用摄像头。无法进行通话。"
+
+#: src/huelle/rechte.rs:111
+#, no-c-format
+msgid "Allow {service} to read the clipboard?"
+msgstr "允许 {service} 读取剪贴板吗？"
+
+#: src/huelle/rechte.rs:117
+msgid ""
+"The page can then read what you copied, also from other programs. Pasting "
+"with Ctrl+V works without this."
+msgstr ""
+"之后页面便可读取您复制的内容，包括来自其他程序的内容。使用 Ctrl+V 粘贴无需此"
+"权限。"
+
+#: src/huelle/rechte.rs:223
+msgid "_Deny"
+msgstr "拒绝(_D)"
+
+#: src/huelle/rechte.rs:224
+msgid "_Allow"
+msgstr "允许(_A)"
+
+#: src/huelle/umzug.rs:45
+msgid "Querencia Web Wrapper"
+msgstr "Querencia 网页封装器"
+
+#: src/huelle/umzug.rs:46
+msgid "Querencia Messages"
+msgstr "Querencia 消息"

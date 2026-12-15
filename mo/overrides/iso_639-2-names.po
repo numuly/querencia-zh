@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-zh display language names\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh maintainers\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Chinese"
+msgstr "中文"
+
+msgid "Dutch"
+msgstr "荷兰语"
+
+msgid "English"
+msgstr "英语"
+
+msgid "French"
+msgstr "法语"
+
+msgid "German"
+msgstr "德语"
+
+msgid "Italian"
+msgstr "意大利语"
+
+msgid "Spanish; Castilian"
+msgstr "西班牙语"

@@ -1,0 +1,270 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-netzwerk\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/kernel.rs:294
+#, no-c-format
+msgid "{path} not readable: {error}"
+msgstr "无法读取 {path}：{error}"
+
+#: src/model.rs:40
+msgid "Managed by systemd-networkd, display only"
+msgstr "由 systemd-networkd 管理，仅供显示"
+
+#: src/model.rs:43
+msgid "No NetworkManager found, display only"
+msgstr "未找到 NetworkManager，仅供显示"
+
+#. TRANSLATORS: security of a wireless network
+#: src/model.rs:162
+msgid "none"
+msgstr "无"
+
+#: src/model.rs:164
+msgid "WPA/WPA2 Personal"
+msgstr "WPA/WPA2 个人版"
+
+#: src/model.rs:165
+msgid "WPA3 Personal"
+msgstr "WPA3 个人版"
+
+#: src/model.rs:166
+msgid "WPA/WPA2 Enterprise"
+msgstr "WPA/WPA2 企业版"
+
+#: src/model.rs:297
+#, no-c-format
+msgid "Wired Network ({interface})"
+msgstr "有线网络（{interface}）"
+
+#: src/model.rs:302
+#, no-c-format
+msgid "Wireless ({interface})"
+msgstr "无线网络（{interface}）"
+
+#: src/model.rs:310
+msgid "connected"
+msgstr "已连接"
+
+#: src/model.rs:311
+msgid "connecting…"
+msgstr "正在连接…"
+
+#: src/model.rs:312
+msgid "disconnecting…"
+msgstr "正在断开…"
+
+#: src/model.rs:313
+msgid "Connection failed"
+msgstr "连接失败"
+
+#: src/model.rs:314
+msgid "not managed"
+msgstr "未管理"
+
+#: src/model.rs:316
+msgid "Cable unplugged"
+msgstr "网线未插入"
+
+#: src/model.rs:318
+msgid "not available"
+msgstr "不可用"
+
+#: src/model.rs:319
+msgid "disconnected"
+msgstr "未连接"
+
+#: src/model.rs:477
+msgid "No network service"
+msgstr "无网络服务"
+
+#: src/model.rs:483
+msgid "Network: reading…"
+msgstr "网络：正在读取…"
+
+#: src/model.rs:497
+#, no-c-format
+msgid "Connecting to the wireless network “{ssid}”…"
+msgstr "正在连接无线网络“{ssid}”…"
+
+#: src/model.rs:501
+#, no-c-format
+msgid "{device}: connecting…"
+msgstr "{device}：正在连接…"
+
+#: src/model.rs:507
+#, no-c-format
+msgid "Wired network “{name}” connected ({interface})"
+msgstr "有线网络“{name}”已连接（{interface}）"
+
+#: src/model.rs:511
+#, no-c-format
+msgid "Wired network {interface} connected"
+msgstr "有线网络 {interface} 已连接"
+
+#: src/model.rs:521
+#, no-c-format
+msgid "Wireless network “{name}” connected, signal {signal} %"
+msgstr "无线网络“{name}”已连接，信号 {signal}%"
+
+#: src/model.rs:525
+#, no-c-format
+msgid "Wireless network connected, signal {signal} %"
+msgstr "无线网络已连接，信号 {signal}%"
+
+#: src/model.rs:529
+#, no-c-format
+msgid "Wireless network “{name}” connected ({interface})"
+msgstr "无线网络“{name}”已连接（{interface}）"
+
+#: src/model.rs:533
+#, no-c-format
+msgid "Wireless network connected ({interface})"
+msgstr "无线网络已连接（{interface}）"
+
+#: src/model.rs:541
+#, no-c-format
+msgid "Address: {address}"
+msgstr "地址：{address}"
+
+#: src/model.rs:549
+msgid "No network cable plugged in"
+msgstr "未插入网线"
+
+#: src/model.rs:550
+msgid "Airplane mode is on"
+msgstr "飞行模式已开启"
+
+#: src/model.rs:551
+msgid "Wireless is disabled"
+msgstr "无线功能已禁用"
+
+#: src/model.rs:552
+msgid "Networking is disabled"
+msgstr "网络已禁用"
+
+#: src/model.rs:553
+msgid "No network device"
+msgstr "无网络设备"
+
+#: src/model.rs:554
+msgid "No network connection"
+msgstr "无网络连接"
+
+#: src/model.rs:569
+#, no-c-format
+msgid "{gbit} Gbit/s"
+msgstr "{gbit} Gbit/s"
+
+#. TRANSLATORS: a speed with one decimal; German writes a comma
+#: src/model.rs:572
+#, no-c-format
+msgid "{whole}.{tenth} Gbit/s"
+msgstr "{whole}.{tenth} Gbit/s"
+
+#: src/model.rs:581
+#, no-c-format
+msgid "{mbit} Mbit/s"
+msgstr "{mbit} Mbit/s"
+
+#. TRANSLATORS: a frequency band; German writes a decimal comma
+#: src/model.rs:589
+msgid "2.4 GHz"
+msgstr "2.4 GHz"
+
+#: src/model.rs:666
+msgid "Interface"
+msgstr "接口"
+
+#: src/model.rs:669
+#, no-c-format
+msgid "{interface} (wired)"
+msgstr "{interface}（有线）"
+
+#: src/model.rs:671
+#, no-c-format
+msgid "{interface} (wireless)"
+msgstr "{interface}（无线）"
+
+#: src/model.rs:677
+msgid "State"
+msgstr "状态"
+
+#: src/model.rs:680
+msgid "Connection"
+msgstr "连接"
+
+#: src/model.rs:683
+msgid "Hardware Address"
+msgstr "硬件地址"
+
+#: src/model.rs:686
+msgid "Driver"
+msgstr "驱动程序"
+
+#: src/model.rs:689
+msgid "Speed"
+msgstr "速度"
+
+#: src/model.rs:693
+msgid "Network"
+msgstr "网络"
+
+#: src/model.rs:696
+msgid "Security"
+msgstr "安全"
+
+#: src/model.rs:699
+msgid "Frequency Band"
+msgstr "频段"
+
+#: src/model.rs:703
+msgid "Signal"
+msgstr "信号"
+
+#: src/model.rs:710
+msgid "Managed by"
+msgstr "管理程序"
+
+#: src/model.rs:713
+msgid "systemd-networkd (display only)"
+msgstr "systemd-networkd（仅供显示）"
+
+#: src/model.rs:714
+msgid "unknown (display only)"
+msgstr "未知（仅供显示）"
+
+#: src/model.rs:721 src/model.rs:724 src/model.rs:750 src/model.rs:758
+msgid "Address"
+msgstr "地址"
+
+#: src/model.rs:726
+msgid "Netmask"
+msgstr "子网掩码"
+
+#: src/model.rs:730 src/model.rs:761
+msgid "Default Gateway"
+msgstr "默认网关"
+
+#: src/model.rs:756
+#, no-c-format
+msgid "{address} (local)"
+msgstr "{address}（本地）"
+
+#: src/model.rs:774
+msgid "General"
+msgstr "常规"
+
+#: src/service.rs:257
+msgid "Nothing can be changed without NetworkManager"
+msgstr "没有 NetworkManager，无法更改任何设置"

@@ -1,0 +1,570 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-systemmonitor\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#. TRANSLATORS: Desktop-Datei, Schlüssel GenericName
+#. TRANSLATORS: Fenstertitel und Titel der Rückfragen.
+#: data/org.querencia.Systemmonitor.desktop.in:9
+#: data/org.querencia.Systemmonitor.desktop.in:10 src/main.rs:31
+msgid "System Monitor"
+msgstr "系统监视器"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Systemmonitor.desktop.in:11
+msgid "View current processes and monitor system state"
+msgstr "查看当前进程并监视系统状态"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Keywords (Liste, Einträge mit ; trennen und abschließen)
+#: data/org.querencia.Systemmonitor.desktop.in:17
+msgid "Monitor;System;Process;CPU;Memory;Network;"
+msgstr "监视器;系统;进程;CPU;内存;网络;"
+
+#: src/dateisystemliste.rs:206
+msgid "Device"
+msgstr "设备"
+
+#: src/dateisystemliste.rs:207
+msgid "Directory"
+msgstr "目录"
+
+#: src/dateisystemliste.rs:208
+msgid "Type"
+msgstr "类型"
+
+#: src/dateisystemliste.rs:211
+msgid "Total"
+msgstr "总计"
+
+#: src/dateisystemliste.rs:217
+msgid "Free"
+msgstr "空闲"
+
+#: src/dateisystemliste.rs:220
+msgid "Available"
+msgstr "可用"
+
+#: src/dateisystemliste.rs:226
+msgid "Used"
+msgstr "已用"
+
+#: src/dateisystemliste.rs:259
+msgid "Show _all file systems (also tmpfs, overlay, squashfs)"
+msgstr "显示所有文件系统（包括 tmpfs、overlay、squashfs）(_A)"
+
+#: src/daten/prozesse.rs:56
+msgid "Running"
+msgstr "运行中"
+
+#: src/daten/prozesse.rs:57
+msgid "Sleeping"
+msgstr "睡眠"
+
+#: src/daten/prozesse.rs:58
+msgid "Waiting (I/O)"
+msgstr "等待（I/O）"
+
+#: src/daten/prozesse.rs:59
+msgid "Zombie"
+msgstr "僵尸"
+
+#: src/daten/prozesse.rs:60
+msgid "Stopped"
+msgstr "已停止"
+
+#: src/daten/prozesse.rs:61
+msgid "Traced"
+msgstr "被跟踪"
+
+#: src/daten/prozesse.rs:62
+msgid "Idle"
+msgstr "空闲"
+
+#: src/daten/prozesse.rs:63
+msgid "Dead"
+msgstr "死亡"
+
+#: src/daten/prozesse.rs:64
+msgid "Unknown"
+msgstr "未知"
+
+#: src/daten/prozesse.rs:228
+msgid "No permission (process of another user)"
+msgstr "无权限（其他用户的进程）"
+
+#: src/dialoge.rs:158 src/dialoge.rs:243
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: src/dialoge.rs:188 src/dialoge.rs:379 src/dialoge.rs:477
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#: src/dialoge.rs:207
+msgid "Change Priority"
+msgstr "更改优先级"
+
+#: src/dialoge.rs:212
+#, no-c-format
+msgid "Change the priority of process “{name}” (PID {pid})"
+msgstr "更改进程“{name}”（PID {pid}）的优先级"
+
+#: src/dialoge.rs:230
+msgid "Very High"
+msgstr "非常高"
+
+#: src/dialoge.rs:232
+msgid "Normal"
+msgstr "正常"
+
+#: src/dialoge.rs:233
+msgid "Very Low"
+msgstr "非常低"
+
+#: src/dialoge.rs:234
+msgid ""
+"Nice value: lower values mean higher priority.\n"
+"Without root privileges the priority can only be lowered."
+msgstr ""
+"Nice 值：数值越低优先级越高。\n"
+"没有 root 权限时只能降低优先级。"
+
+#. TRANSLATORS: Knopf; Zugriffstaste verschieden von „_Cancel“.
+#: src/dialoge.rs:245
+msgid "Change _Priority"
+msgstr "更改优先级(_P)"
+
+#: src/dialoge.rs:257
+msgid "The priority could not be changed."
+msgstr "无法更改优先级。"
+
+#: src/dialoge.rs:306
+#, no-c-format
+msgid "Properties of “{name}” (PID {pid})"
+msgstr "“{name}”（PID {pid}）的属性"
+
+#. TRANSLATORS: Datumsformat für „Started:“ (strftime wie GLib).
+#: src/dialoge.rs:323
+msgid "%Y-%m-%d %H:%M:%S"
+msgstr "%Y-%m-%d %H:%M:%S"
+
+#: src/dialoge.rs:325
+msgid "unknown"
+msgstr "未知"
+
+#: src/dialoge.rs:327
+msgid "(kernel thread, no command line)"
+msgstr "（内核线程，无命令行）"
+
+#. TRANSLATORS: Zeilen im Dialog „Properties“.
+#: src/dialoge.rs:332
+msgid "Process name:"
+msgstr "进程名称："
+
+#: src/dialoge.rs:333
+msgid "User:"
+msgstr "用户："
+
+#: src/dialoge.rs:334
+msgid "PID:"
+msgstr "PID："
+
+#: src/dialoge.rs:335
+msgid "Status:"
+msgstr "状态："
+
+#: src/dialoge.rs:339
+msgid "Memory (RSS):"
+msgstr "内存（RSS）："
+
+#: src/dialoge.rs:342
+msgid "Priority (Nice):"
+msgstr "优先级（Nice）："
+
+#: src/dialoge.rs:343
+msgid "Started:"
+msgstr "启动时间："
+
+#: src/dialoge.rs:344
+msgid "Command line:"
+msgstr "命令行："
+
+#: src/dialoge.rs:345
+msgid "not readable"
+msgstr "无法读取"
+
+#: src/dialoge.rs:349
+msgid "Working directory:"
+msgstr "工作目录："
+
+#: src/dialoge.rs:355
+msgid "Open Files"
+msgstr "打开的文件"
+
+#: src/dialoge.rs:366
+msgid "(none)"
+msgstr "（无）"
+
+#: src/dialoge.rs:368
+#, no-c-format
+msgid "Not readable: {reason}"
+msgstr "无法读取：{reason}"
+
+#. TRANSLATORS: Adresse der Online-Hilfe; nur das Sprachkürzel anpassen (deutsch …/de/docs/).
+#: src/dialoge.rs:401
+msgid "https://querencialinux.org/en/docs/"
+msgstr "https://querencialinux.org/en/docs/"
+
+#. TRANSLATORS: Fenstertitel des Info-Dialogs; deutsch mit dem Eigennamen „Querencia Systemmonitor“, englisch mit dem Namen aus dem Anwendungsmenü.
+#: src/dialoge.rs:417
+msgid "About System Monitor"
+msgstr "关于系统监视器"
+
+#. TRANSLATORS: Programmname und Version im Info-Dialog; deutsch „Querencia Systemmonitor {version}“.
+#: src/dialoge.rs:428
+#, no-c-format
+msgid "System Monitor {version}"
+msgstr "系统监视器 {version}"
+
+#: src/dialoge.rs:436
+msgid ""
+"System monitor for Querencia Desktop\n"
+"modelled on the GNOME 2 System Monitor:\n"
+"processes, resources, file systems."
+msgstr ""
+"Querencia Desktop 的系统监视器\n"
+"仿照 GNOME 2 系统监视器设计：\n"
+"进程、资源、文件系统。"
+
+#: src/dialoge.rs:442
+#, no-c-format
+msgid "GTK {version} · data from /proc"
+msgstr "GTK {version} · 数据来自 /proc"
+
+#: src/dialoge.rs:455
+msgid "Alpha – not released for everyday use."
+msgstr "Alpha 版——尚未面向日常使用发布。"
+
+#: src/dialoge.rs:468
+msgid "License: GPL-3.0-or-later"
+msgstr "许可证：GPL-3.0-or-later"
+
+#: src/fenster.rs:79 src/fenster.rs:534
+msgid "_End Process"
+msgstr "结束进程(_E)"
+
+#: src/fenster.rs:80 src/fenster.rs:544
+msgid "_Kill Process"
+msgstr "强制结束进程(_K)"
+
+#: src/fenster.rs:82
+msgid "Change P_riority…"
+msgstr "更改优先级(_R)…"
+
+#: src/fenster.rs:83
+msgid "_Properties"
+msgstr "属性(_P)"
+
+#: src/fenster.rs:91
+msgid "_User"
+msgstr "用户(_U)"
+
+#: src/fenster.rs:92
+msgid "_PID"
+msgstr "PID(_P)"
+
+#: src/fenster.rs:93
+msgid "% _CPU"
+msgstr "% _CPU"
+
+#: src/fenster.rs:94
+msgid "_Memory"
+msgstr "内存(_M)"
+
+#: src/fenster.rs:95
+msgid "_Nice"
+msgstr "Nice(_N)"
+
+#: src/fenster.rs:96
+msgid "_Status"
+msgstr "状态(_S)"
+
+#. TRANSLATORS: Menüleiste (gnome-system-monitor 2.x): Monitor, Edit, View, Help; Zugriffstasten je Menü verschieden halten.
+#: src/fenster.rs:106
+msgid "_Monitor"
+msgstr "监视(_M)"
+
+#: src/fenster.rs:108
+msgid "_Refresh"
+msgstr "刷新(_R)"
+
+#: src/fenster.rs:109
+msgid "_Quit"
+msgstr "退出(_Q)"
+
+#: src/fenster.rs:115
+msgid "_Search for Process…"
+msgstr "搜索进程(_S)…"
+
+#: src/fenster.rs:117
+msgid "_Edit"
+msgstr "编辑(_E)"
+
+#: src/fenster.rs:120
+msgid "A_ll Processes"
+msgstr "所有进程(_L)"
+
+#: src/fenster.rs:121
+msgid "M_y Processes"
+msgstr "我的进程(_Y)"
+
+#: src/fenster.rs:122
+msgid "_Active Processes"
+msgstr "活动进程(_A)"
+
+#: src/fenster.rs:127
+#, no-c-format
+msgid "{n} second"
+msgid_plural "{n} seconds"
+msgstr[0] "{n} 秒"
+
+#: src/fenster.rs:141
+msgid "Update _Interval"
+msgstr "更新间隔(_I)"
+
+#: src/fenster.rs:142
+msgid "_Columns"
+msgstr "列(_C)"
+
+#: src/fenster.rs:146
+msgid "Show All _File Systems"
+msgstr "显示所有文件系统(_F)"
+
+#: src/fenster.rs:148
+msgid "_View"
+msgstr "视图(_V)"
+
+#: src/fenster.rs:150
+msgid "_Help"
+msgstr "帮助(_H)"
+
+#. TRANSLATORS: Hilfe-Menü; Online-Hilfe und Fehlermeldung öffnen den Browser. Zugriffstasten im Menü verschieden halten.
+#: src/fenster.rs:155
+msgid "Online _Help"
+msgstr "在线帮助(_H)"
+
+#: src/fenster.rs:156
+msgid "_Report a Bug"
+msgstr "报告错误(_R)"
+
+#: src/fenster.rs:158
+msgid "_About"
+msgstr "关于(_A)"
+
+#. TRANSLATORS: Reiter wie gnome-system-monitor 2.x.
+#: src/fenster.rs:221
+msgid "_Processes"
+msgstr "进程(_P)"
+
+#: src/fenster.rs:225
+msgid "_Resources"
+msgstr "资源(_R)"
+
+#: src/fenster.rs:229
+msgid "_File Systems"
+msgstr "文件系统(_F)"
+
+#. TRANSLATORS: Statuszeile; „–“ steht, bis der erste Wert da ist.
+#: src/fenster.rs:234 src/fenster.rs:476
+#, no-c-format
+msgid "CPU: {value}"
+msgstr "CPU：{value}"
+
+#: src/fenster.rs:236 src/ressourcen.rs:439
+#, no-c-format
+msgid "Memory: {value}"
+msgstr "内存：{value}"
+
+#: src/fenster.rs:238 src/fenster.rs:486
+#, no-c-format
+msgid "Processes: {value}"
+msgstr "进程：{value}"
+
+#: src/fenster.rs:478
+#, no-c-format
+msgid "Memory: {used} of {total}"
+msgstr "内存：{used} / {total}"
+
+#: src/fenster.rs:519 src/fenster.rs:580
+msgid "Processes of other users are only shown."
+msgstr "其他用户的进程仅供查看。"
+
+#: src/fenster.rs:520
+msgid "Only your own processes can be ended, killed or changed in priority."
+msgstr "您只能结束、强制结束自己的进程或更改其优先级。"
+
+#: src/fenster.rs:527
+#, no-c-format
+msgid "End the process “{name}” (PID {pid})?"
+msgstr "要结束进程“{name}”（PID {pid}）吗？"
+
+#: src/fenster.rs:531
+msgid ""
+"Ending a process may lose unsaved data. The process receives the signal "
+"SIGTERM and can still clean up."
+msgstr ""
+"结束进程可能导致未保存的数据丢失。该进程会收到 SIGTERM 信号，仍可进行清理。"
+
+#: src/fenster.rs:537
+#, no-c-format
+msgid "Kill the process “{name}” (PID {pid})?"
+msgstr "要强制结束进程“{name}”（PID {pid}）吗？"
+
+#: src/fenster.rs:541
+msgid ""
+"Killing a process loses unsaved data. The process receives the signal "
+"SIGKILL and stops immediately."
+msgstr "强制结束进程会丢失未保存的数据。该进程会收到 SIGKILL 信号并立即停止。"
+
+#: src/fenster.rs:562
+#, no-c-format
+msgid "“{name}” (PID {pid}) could not be ended."
+msgstr "无法结束“{name}”（PID {pid}）。"
+
+#: src/fenster.rs:581
+msgid "The priority can only be changed for your own processes."
+msgstr "只能更改您自己进程的优先级。"
+
+#: src/prozessliste.rs:255
+msgid "Process Name"
+msgstr "进程名称"
+
+#: src/prozessliste.rs:256
+msgid "User"
+msgstr "用户"
+
+#: src/prozessliste.rs:257
+msgid "PID"
+msgstr "PID"
+
+#: src/prozessliste.rs:258
+msgid "% CPU"
+msgstr "% CPU"
+
+#: src/prozessliste.rs:261
+msgid "Memory"
+msgstr "内存"
+
+#: src/prozessliste.rs:267
+msgid "Nice"
+msgstr "Nice"
+
+#: src/prozessliste.rs:268
+msgid "Status"
+msgstr "状态"
+
+#: src/prozessliste.rs:290
+msgid "Search for a process (name, PID, user)"
+msgstr "搜索进程（名称、PID、用户）"
+
+#: src/prozessliste.rs:296
+msgid "_Search:"
+msgstr "搜索(_S)："
+
+#. TRANSLATORS: Knopf unter der Prozessliste (im Deutschen „_Prozess beenden“).
+#: src/prozessliste.rs:312
+msgctxt "button"
+msgid "_End Process"
+msgstr "结束进程(_E)"
+
+#: src/ressourcen.rs:311
+#, no-c-format
+msgid "CPU total: {value}"
+msgstr "CPU 总计：{value}"
+
+#: src/ressourcen.rs:316
+#, no-c-format
+msgid "CPU{number}: {value}"
+msgstr "CPU{number}：{value}"
+
+#: src/ressourcen.rs:441
+#, no-c-format
+msgid "Swap: {value}"
+msgstr "交换空间：{value}"
+
+#: src/ressourcen.rs:469
+#, no-c-format
+msgid "Received: {value}"
+msgstr "已接收：{value}"
+
+#: src/ressourcen.rs:471
+#, no-c-format
+msgid "Sent: {value}"
+msgstr "已发送：{value}"
+
+#: src/ressourcen.rs:481
+msgid "CPU History"
+msgstr "CPU 历史记录"
+
+#: src/ressourcen.rs:486
+msgid "Memory and Swap History"
+msgstr "内存和交换空间历史记录"
+
+#: src/ressourcen.rs:491
+msgid "Network History"
+msgstr "网络历史记录"
+
+#: src/ressourcen.rs:551
+#, no-c-format
+msgid "Memory: {used} ({percent}) of {total}"
+msgstr "内存：{used}（{percent}）/ {total}"
+
+#: src/ressourcen.rs:559
+#, no-c-format
+msgid "Swap: {used} ({percent}) of {total}"
+msgstr "交换空间：{used}（{percent}）/ {total}"
+
+#: src/ressourcen.rs:578
+#, no-c-format
+msgid "Received: {rate} (total {sum})"
+msgstr "已接收：{rate}（总计 {sum}）"
+
+#: src/ressourcen.rs:585
+#, no-c-format
+msgid "Sent: {rate} (total {sum})"
+msgstr "已发送：{rate}（总计 {sum}）"
+
+#: src/sys.rs:47
+msgid "No permission for this process."
+msgstr "无权访问此进程。"
+
+#: src/sys.rs:48
+msgid "Access denied."
+msgstr "访问被拒绝。"
+
+#: src/sys.rs:49
+msgid "The process no longer exists."
+msgstr "该进程已不存在。"
+
+#: src/sys.rs:58
+msgid "This process must not be ended."
+msgstr "不能结束此进程。"
+
+#: src/sys.rs:91
+msgid "Invalid process ID."
+msgstr "无效的进程 ID。"
+
+#: src/sys.rs:102
+msgid ""
+"Without root privileges the priority can only be lowered (higher nice value)."
+msgstr "没有 root 权限时只能降低优先级（增大 nice 值）。"

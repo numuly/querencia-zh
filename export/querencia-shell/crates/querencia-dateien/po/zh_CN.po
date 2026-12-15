@@ -1,0 +1,1959 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-dateien\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#: data/org.querencia.Dateien.desktop.in:4 src/main.rs:139
+msgid "Files"
+msgstr "文件"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel GenericName
+#: data/org.querencia.Dateien.desktop.in:5
+msgid "File Manager"
+msgstr "文件管理器"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Dateien.desktop.in:6
+msgid "Browse folders and manage files"
+msgstr "浏览文件夹并管理文件"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Keywords (Liste, Einträge mit ; trennen und abschließen)
+#: data/org.querencia.Dateien.desktop.in:7
+msgid "folder;file manager;files;explorer;"
+msgstr "文件夹;文件管理器;文件;资源管理器;"
+
+#: src/adressleiste.rs:198
+msgid "Show the folders before"
+msgstr "显示前面的文件夹"
+
+#: src/adressleiste.rs:199
+msgid "Show the folders after"
+msgstr "显示后面的文件夹"
+
+#: src/adressleiste.rs:206 src/eigenschaften_dialog.rs:459
+msgid "Location:"
+msgstr "位置："
+
+#: src/adressleiste.rs:456 src/orte.rs:20 src/regeln.rs:325
+#: src/seitenleiste.rs:83
+msgid "File System"
+msgstr "文件系统"
+
+#: src/adressleiste.rs:534
+#, no-c-format
+msgid "The location “{location}” could not be found."
+msgstr "找不到位置“{location}”。"
+
+#: src/ansicht.rs:518
+msgid "Renaming is not possible in this view."
+msgstr "无法在此视图中重命名。"
+
+#: src/ansichtskern.rs:1372
+msgid "Only one item can be renamed at a time."
+msgstr "一次只能重命名一个项目。"
+
+#: src/ansichtsregeln.rs:173 src/suche/ergebnisse.rs:58
+msgid "Name"
+msgstr "名称"
+
+#: src/ansichtsregeln.rs:174 src/einstellungen.rs:241
+#: src/suche/ergebnisse.rs:64
+msgid "Size"
+msgstr "大小"
+
+#: src/ansichtsregeln.rs:175 src/einstellungen.rs:243
+#: src/suche/ergebnisse.rs:65
+msgid "Type"
+msgstr "类型"
+
+#: src/ansichtsregeln.rs:176 src/einstellungen.rs:242
+#: src/suche/ergebnisse.rs:66
+msgid "Date Modified"
+msgstr "修改日期"
+
+#: src/ansichtsregeln.rs:177 src/eigenschaften_dialog.rs:304
+msgid "Permissions"
+msgstr "权限"
+
+#: src/ansichtsregeln.rs:178
+msgid "Owner"
+msgstr "所有者"
+
+#: src/ansichtsregeln.rs:179
+msgid "Group"
+msgstr "组"
+
+#. TRANSLATORS: no access at all for group or others (Nautilus 2.30)
+#: src/eigenschaften_dialog.rs:60
+msgctxt "permissions"
+msgid "None"
+msgstr "无"
+
+#: src/eigenschaften_dialog.rs:63
+msgid "List files only"
+msgstr "仅列出文件"
+
+#: src/eigenschaften_dialog.rs:64
+msgid "Access files"
+msgstr "访问文件"
+
+#: src/eigenschaften_dialog.rs:65
+msgid "Create and delete files"
+msgstr "创建和删除文件"
+
+#: src/eigenschaften_dialog.rs:67
+msgid "Read-only"
+msgstr "只读"
+
+#: src/eigenschaften_dialog.rs:68
+msgid "Read and write"
+msgstr "读写"
+
+#. TRANSLATORS: date and time of the last change (strftime format of GLib's GDateTime)
+#: src/eigenschaften_dialog.rs:132 src/konflikt.rs:106
+msgid "%Y-%m-%d %H:%M"
+msgstr "%Y-%m-%d %H:%M"
+
+#: src/eigenschaften_dialog.rs:134
+msgid "unknown"
+msgstr "未知"
+
+#: src/eigenschaften_dialog.rs:232
+#, no-c-format
+msgid "{n} item, totalling {size}"
+msgid_plural "{n} items, totalling {size}"
+msgstr[0] "{n} 个项目，共 {size}"
+
+#: src/eigenschaften_dialog.rs:239
+#, no-c-format
+msgid "{contents} (some contents unreadable)"
+msgstr "{contents}（部分内容无法读取）"
+
+#: src/eigenschaften_dialog.rs:279
+#, no-c-format
+msgid "The properties of “{name}” cannot be read."
+msgstr "无法读取“{name}”的属性。"
+
+#: src/eigenschaften_dialog.rs:291
+#, no-c-format
+msgid "“{name}” Properties"
+msgstr "“{name}”的属性"
+
+#: src/eigenschaften_dialog.rs:300
+msgid "Basic"
+msgstr "基本"
+
+#: src/eigenschaften_dialog.rs:313
+msgid "Open With"
+msgstr "打开方式"
+
+#: src/eigenschaften_dialog.rs:322 src/einstellungen.rs:403 src/info.rs:186
+#: src/menue.rs:304 src/umbenennen.rs:233
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#: src/eigenschaften_dialog.rs:385
+msgid "Name:"
+msgstr "名称："
+
+#: src/eigenschaften_dialog.rs:393
+msgid "Link"
+msgstr "链接"
+
+#: src/eigenschaften_dialog.rs:400
+msgid "Type:"
+msgstr "类型："
+
+#: src/eigenschaften_dialog.rs:406
+msgid "Link target:"
+msgstr "链接目标："
+
+#: src/eigenschaften_dialog.rs:412
+msgid "counting …"
+msgstr "正在计数…"
+
+#: src/eigenschaften_dialog.rs:413
+msgid "Contents:"
+msgstr "内容："
+
+#: src/eigenschaften_dialog.rs:446
+msgid "Size:"
+msgstr "大小："
+
+#: src/eigenschaften_dialog.rs:467
+msgid "Free space:"
+msgstr "可用空间："
+
+#: src/eigenschaften_dialog.rs:475
+msgid "Accessed:"
+msgstr "访问时间："
+
+#: src/eigenschaften_dialog.rs:486
+msgid "Modified:"
+msgstr "修改时间："
+
+#: src/eigenschaften_dialog.rs:499
+#, no-c-format
+msgid "The permissions of “{name}” could not be determined."
+msgstr "无法确定“{name}”的权限。"
+
+#: src/eigenschaften_dialog.rs:520
+msgid "Owner:"
+msgstr "所有者："
+
+#: src/eigenschaften_dialog.rs:524 src/eigenschaften_dialog.rs:554
+#: src/eigenschaften_dialog.rs:561
+msgid "Access:"
+msgstr "访问权限："
+
+#: src/eigenschaften_dialog.rs:525 src/eigenschaften_dialog.rs:529
+msgid "Group:"
+msgstr "组："
+
+#: src/eigenschaften_dialog.rs:526 src/eigenschaften_dialog.rs:559
+msgid "Others:"
+msgstr "其他："
+
+#: src/eigenschaften_dialog.rs:570
+msgid "Allow _executing file as program"
+msgstr "允许将文件作为程序执行(_E)"
+
+#: src/eigenschaften_dialog.rs:580
+msgid "Execute:"
+msgstr "执行："
+
+#: src/eigenschaften_dialog.rs:584
+msgid "You are not the owner, so you cannot change these permissions."
+msgstr "您不是所有者，因此无法更改这些权限。"
+
+#: src/eigenschaften_dialog.rs:618
+msgid "The permissions could not be changed."
+msgstr "无法更改权限。"
+
+#: src/eigenschaften_dialog.rs:630
+#, no-c-format
+msgid "Select an application to open “{type}” and other files of this type:"
+msgstr "选择用于打开“{type}”及其他此类文件的应用程序："
+
+#: src/eigenschaften_dialog.rs:647
+msgid "No applications are installed for this type."
+msgstr "尚未安装可打开此类型的应用程序。"
+
+#: src/einstellungen.rs:98
+msgid "Default View"
+msgstr "默认视图"
+
+#: src/einstellungen.rs:101
+msgid "_View new folders using:"
+msgstr "新文件夹的显示方式(_V)："
+
+#: src/einstellungen.rs:111
+msgid "_Arrange items:"
+msgstr "排列项目(_A)："
+
+#: src/einstellungen.rs:113
+msgid "By Name"
+msgstr "按名称"
+
+#: src/einstellungen.rs:114
+msgid "By Size"
+msgstr "按大小"
+
+#: src/einstellungen.rs:115
+msgid "By Type"
+msgstr "按类型"
+
+#: src/einstellungen.rs:116
+msgid "By Modification Date"
+msgstr "按修改日期"
+
+#: src/einstellungen.rs:123
+msgid "Sort _folders before files"
+msgstr "文件夹排在文件之前(_F)"
+
+#: src/einstellungen.rs:128
+msgid "Show _hidden files"
+msgstr "显示隐藏文件(_H)"
+
+#: src/einstellungen.rs:135
+msgid "Default Zoom Levels"
+msgstr "默认缩放级别"
+
+#: src/einstellungen.rs:138
+msgid "Icon _view:"
+msgstr "图标视图(_V)："
+
+#: src/einstellungen.rs:144
+msgid "_List view:"
+msgstr "列表视图(_L)："
+
+#: src/einstellungen.rs:174
+msgid "_Double click to open items"
+msgstr "双击打开项目(_D)"
+
+#: src/einstellungen.rs:180
+msgid "_Single click to open items"
+msgstr "单击打开项目(_S)"
+
+#: src/einstellungen.rs:185 src/einstellungen.rs:395
+msgid "Behavior"
+msgstr "行为"
+
+#: src/einstellungen.rs:187
+msgid "Executable Text Files"
+msgstr "可执行文本文件"
+
+#: src/einstellungen.rs:189
+msgid "When _opened:"
+msgstr "打开时(_O)："
+
+#: src/einstellungen.rs:191
+msgid "Ask each time"
+msgstr "每次询问"
+
+#: src/einstellungen.rs:192
+msgid "View them"
+msgstr "查看"
+
+#: src/einstellungen.rs:193
+msgid "Run them"
+msgstr "运行"
+
+#: src/einstellungen.rs:201 src/orte.rs:13 src/reiter/mod.rs:193
+#: src/seitenleiste.rs:95
+msgid "Trash"
+msgstr "回收站"
+
+#: src/einstellungen.rs:204
+msgid "Ask before _emptying the trash or deleting files"
+msgstr "清空回收站或删除文件前询问(_E)"
+
+#: src/einstellungen.rs:210
+msgid "Include a Dele_te command that bypasses the trash"
+msgstr "包含绕过回收站的删除命令(_T)"
+
+#. TRANSLATORS: column of the search results: the folder of a hit
+#: src/einstellungen.rs:218 src/suche/ergebnisse.rs:60
+msgid "Location"
+msgstr "位置"
+
+#: src/einstellungen.rs:220
+msgid "Always use the location _entry instead of the path buttons"
+msgstr "始终使用位置输入框而非路径按钮(_E)"
+
+#: src/einstellungen.rs:227
+msgid "Tabs"
+msgstr "标签页"
+
+#: src/einstellungen.rs:229
+msgid "_Restore tabs at start"
+msgstr "启动时恢复标签页(_R)"
+
+#: src/einstellungen.rs:240
+msgid "None"
+msgstr "无"
+
+#: src/einstellungen.rs:249
+msgid "Icon Captions"
+msgstr "图标说明"
+
+#: src/einstellungen.rs:252
+msgid "_Below the name:"
+msgstr "名称下方(_B)："
+
+#: src/einstellungen.rs:259
+msgid "From 150 % _also:"
+msgstr "从 150% 起也显示(_A)："
+
+#: src/einstellungen.rs:268
+msgid "Date"
+msgstr "日期"
+
+#: src/einstellungen.rs:270
+msgid "_Format:"
+msgstr "格式(_F)："
+
+#: src/einstellungen.rs:272
+msgid "As the region"
+msgstr "与地区设置一致"
+
+#: src/einstellungen.rs:273
+msgid "ISO 8601"
+msgstr "ISO 8601"
+
+#: src/einstellungen.rs:282 src/regeln.rs:96
+msgid "Compact View"
+msgstr "紧凑视图"
+
+#: src/einstellungen.rs:284
+msgid "A_ll columns have the same width"
+msgstr "所有列宽度相同(_L)"
+
+#: src/einstellungen.rs:295 src/einstellungen.rs:397
+msgid "List Columns"
+msgstr "列表中的列"
+
+#: src/einstellungen.rs:297
+msgid "_Size"
+msgstr "大小(_S)"
+
+#: src/einstellungen.rs:301
+msgid "_Type"
+msgstr "类型(_T)"
+
+#: src/einstellungen.rs:302
+msgid "_Date Modified"
+msgstr "修改日期(_D)"
+
+#: src/einstellungen.rs:306
+msgid "_Permissions"
+msgstr "权限(_P)"
+
+#: src/einstellungen.rs:310
+msgid "_Owner"
+msgstr "所有者(_O)"
+
+#: src/einstellungen.rs:314
+msgid "_Group"
+msgstr "组(_G)"
+
+#: src/einstellungen.rs:320
+msgid "The name is always shown."
+msgstr "名称始终显示。"
+
+#: src/einstellungen.rs:330
+msgid "Always"
+msgstr "始终"
+
+#: src/einstellungen.rs:331
+msgid "Local files only"
+msgstr "仅本地文件"
+
+#: src/einstellungen.rs:332
+msgid "Never"
+msgstr "从不"
+
+#: src/einstellungen.rs:338
+msgid "Thumbnails"
+msgstr "缩略图"
+
+#: src/einstellungen.rs:341
+msgid "_Show thumbnails:"
+msgstr "显示缩略图(_S)："
+
+#: src/einstellungen.rs:348
+msgid "_Only for files smaller than:"
+msgstr "仅对小于此大小的文件显示(_O)："
+
+#: src/einstellungen.rs:360
+msgid "Folders"
+msgstr "文件夹"
+
+#: src/einstellungen.rs:362
+msgid "_Count number of items:"
+msgstr "统计项目数量(_C)："
+
+#: src/einstellungen.rs:385
+msgid "File Management Preferences"
+msgstr "文件管理首选项"
+
+#: src/einstellungen.rs:394
+msgid "Views"
+msgstr "视图"
+
+#: src/einstellungen.rs:396
+msgid "Display"
+msgstr "显示"
+
+#: src/einstellungen.rs:398
+msgid "Preview"
+msgstr "预览"
+
+#: src/einstellungen.rs:402 src/menue.rs:774
+#: src/netzwerk/verbinden_dialog.rs:219
+msgid "_Help"
+msgstr "帮助(_H)"
+
+#: src/entpacken.rs:103
+#, no-c-format
+msgid "The Archive Manager could not be started: {error}"
+msgstr "无法启动归档管理器：{error}"
+
+#: src/entpacken.rs:126
+msgid "_Extract Here"
+msgstr "解压到此处(_E)"
+
+#: src/fortschritt.rs:54
+#, no-c-format
+msgid "Copying “{name}” to “{target}”"
+msgstr "正在将“{name}”复制到“{target}”"
+
+#: src/fortschritt.rs:58
+#, no-c-format
+msgid "Copying {n} file to “{target}”"
+msgid_plural "Copying {n} files to “{target}”"
+msgstr[0] "正在将 {n} 个文件复制到“{target}”"
+
+#: src/fortschritt.rs:64
+#, no-c-format
+msgid "Moving “{name}” to “{target}”"
+msgstr "正在将“{name}”移动到“{target}”"
+
+#: src/fortschritt.rs:68
+#, no-c-format
+msgid "Moving {n} file to “{target}”"
+msgid_plural "Moving {n} files to “{target}”"
+msgstr[0] "正在将 {n} 个文件移动到“{target}”"
+
+#: src/fortschritt.rs:74
+#, no-c-format
+msgid "Moving “{name}” to the trash"
+msgstr "正在将“{name}”移到回收站"
+
+#: src/fortschritt.rs:75
+#, no-c-format
+msgid "Moving {n} file to the trash"
+msgid_plural "Moving {n} files to the trash"
+msgstr[0] "正在将 {n} 个文件移到回收站"
+
+#: src/fortschritt.rs:81
+#, no-c-format
+msgid "Deleting “{name}”"
+msgstr "正在删除“{name}”"
+
+#: src/fortschritt.rs:82
+#, no-c-format
+msgid "Deleting {n} file"
+msgid_plural "Deleting {n} files"
+msgstr[0] "正在删除 {n} 个文件"
+
+#: src/fortschritt.rs:83
+msgid "Emptying the trash"
+msgstr "正在清空回收站"
+
+#: src/fortschritt.rs:84
+#, no-c-format
+msgid "Working on “{name}”"
+msgstr "正在处理“{name}”"
+
+#: src/fortschritt.rs:92
+#, no-c-format
+msgid "{n} second left"
+msgid_plural "{n} seconds left"
+msgstr[0] "还剩 {n} 秒"
+
+#: src/fortschritt.rs:100
+#, no-c-format
+msgid "{n} minute left"
+msgid_plural "{n} minutes left"
+msgstr[0] "还剩 {n} 分钟"
+
+#: src/fortschritt.rs:103
+#, no-c-format
+msgid "{n} hour left"
+msgid_plural "{n} hours left"
+msgstr[0] "还剩 {n} 小时"
+
+#: src/fortschritt.rs:112
+#, no-c-format
+msgid "{done} of {total}"
+msgstr "已完成 {done}，共 {total}"
+
+#: src/fortschritt.rs:122
+#, no-c-format
+msgid "{amount} — {left} ({rate}/s)"
+msgstr "{amount} — 剩余 {left}（{rate}/秒）"
+
+#: src/fortschritt.rs:134
+#, no-c-format
+msgid "{done} of {n} file"
+msgid_plural "{done} of {n} files"
+msgstr[0] "{done} / {n} 个文件"
+
+#: src/fortschritt.rs:194
+msgid "Copying Files"
+msgstr "正在复制文件"
+
+#: src/fortschritt.rs:196
+msgid "Moving Files"
+msgstr "正在移动文件"
+
+#: src/fortschritt.rs:198
+msgid "Moving Files to the Trash"
+msgstr "正在将文件移到回收站"
+
+#: src/fortschritt.rs:200
+msgid "Deleting Files"
+msgstr "正在删除文件"
+
+#: src/fortschritt.rs:202
+msgid "Emptying the Trash"
+msgstr "正在清空回收站"
+
+#: src/fortschritt.rs:204 src/fortschritt.rs:368
+msgid "File Operations"
+msgstr "文件操作"
+
+#: src/fortschritt.rs:411 src/operationen.rs:885 src/operationen.rs:918
+msgid "Cancel"
+msgstr "取消"
+
+#: src/fortschritt.rs:455
+msgid "Preparing…"
+msgstr "正在准备…"
+
+#. TRANSLATORS: Dezimalzeichen in Größen („3.4 GB“, deutsch „3,4 GB“)
+#: src/i18n.rs:128
+msgctxt "decimal separator"
+msgid "."
+msgstr "."
+
+#: src/i18n.rs:150 src/regeln.rs:233
+#, no-c-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} 个项目"
+
+#. TRANSLATORS: address of the online help; only change the language code (German …/de/docs/).
+#: src/info.rs:81
+msgid "https://querencialinux.org/en/docs/"
+msgstr "https://querencialinux.org/en/docs/"
+
+#. TRANSLATORS: title of the about dialog
+#: src/info.rs:133
+msgid "About Files"
+msgstr "关于文件"
+
+#. TRANSLATORS: program name and version in the about dialog; German „Querencia Dateien {version}“.
+#: src/info.rs:145
+#, no-c-format
+msgid "Files {version}"
+msgstr "文件 {version}"
+
+#: src/info.rs:151
+msgid ""
+"Classic file manager for Querencia Desktop\n"
+"modelled on Nautilus 2.30."
+msgstr ""
+"Querencia Desktop 的经典文件管理器\n"
+"仿照 Nautilus 2.30 设计。"
+
+#: src/info.rs:158
+#, no-c-format
+msgid "Querencia Desktop {release}"
+msgstr "Querencia Desktop {release}"
+
+#: src/info.rs:164
+msgid "Beta – not released for everyday use."
+msgstr "测试版——尚未面向日常使用发布。"
+
+#: src/info.rs:179
+msgid "License: GPL-3.0-or-later"
+msgstr "许可证：GPL-3.0-or-later"
+
+#: src/info.rs:180
+msgid "Contains code from Strata, MIT"
+msgstr "包含来自 Strata 的代码（MIT 许可）"
+
+#: src/konflikt.rs:38 src/konflikt.rs:50 src/konflikt.rs:62
+msgid "File conflict"
+msgstr "文件冲突"
+
+#: src/konflikt.rs:39
+#, no-c-format
+msgid "Replace folder “{name}”?"
+msgstr "要替换文件夹“{name}”吗？"
+
+#: src/konflikt.rs:42 src/konflikt.rs:66
+#, no-c-format
+msgid "Another folder with the same name already exists in “{folder}”."
+msgstr "“{folder}”中已存在同名文件夹。"
+
+#: src/konflikt.rs:46
+msgid "Replacing it will remove all files in the folder."
+msgstr "替换后，该文件夹中的所有文件都将被删除。"
+
+#: src/konflikt.rs:51
+#, no-c-format
+msgid "Replace file “{name}”?"
+msgstr "要替换文件“{name}”吗？"
+
+#: src/konflikt.rs:54
+#, no-c-format
+msgid "Another file with the same name already exists in “{folder}”."
+msgstr "“{folder}”中已存在同名文件。"
+
+#: src/konflikt.rs:58
+msgid "Replacing it will overwrite its content."
+msgstr "替换后将覆盖其内容。"
+
+#: src/konflikt.rs:63
+#, no-c-format
+msgid "Merge folder “{name}”?"
+msgstr "要合并文件夹“{name}”吗？"
+
+#: src/konflikt.rs:70
+msgid ""
+"Merging will ask for confirmation before replacing any files in the folder "
+"that conflict with the files being copied."
+msgstr "合并时，如果要替换文件夹中与正在复制的文件冲突的文件，会先请求确认。"
+
+#: src/konflikt.rs:77
+msgid "No trash"
+msgstr "无回收站"
+
+#: src/konflikt.rs:78
+#, no-c-format
+msgid ""
+"Cannot move “{name}” to the trash. Do you want to delete it immediately?"
+msgstr "无法将“{name}”移到回收站。要立即删除它吗？"
+
+#: src/konflikt.rs:82
+msgid "This place has no trash. Deleted items cannot be restored."
+msgstr "此位置没有回收站。已删除的项目无法恢复。"
+
+#: src/konflikt.rs:85
+msgid "Error"
+msgstr "错误"
+
+#: src/konflikt.rs:86
+#, no-c-format
+msgid "“{name}” could not be handled."
+msgstr "无法处理“{name}”。"
+
+#: src/konflikt.rs:96
+#, no-c-format
+msgid "Size: {size}"
+msgstr "大小：{size}"
+
+#: src/konflikt.rs:108
+#, no-c-format
+msgid "Last modified: {when}"
+msgstr "上次修改：{when}"
+
+#: src/konflikt.rs:220
+msgid "Original file"
+msgstr "原文件"
+
+#: src/konflikt.rs:221
+msgid "Replace with"
+msgstr "替换为"
+
+#: src/konflikt.rs:240
+msgid "Select a new _name for the destination"
+msgstr "为目标选择新名称(_N)"
+
+#: src/konflikt.rs:246
+msgid "Apply this action to all _files"
+msgstr "将此操作应用于所有文件(_F)"
+
+#: src/konflikt.rs:254 src/netzwerk/anmeldung.rs:347
+#: src/netzwerk/verbinden_dialog.rs:220 src/oeffnen.rs:246 src/oeffnen.rs:327
+#: src/oeffnen.rs:332
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: src/konflikt.rs:259 src/konflikt.rs:270 src/konflikt.rs:285
+#: src/konflikt.rs:292
+msgid "_Skip"
+msgstr "跳过(_S)"
+
+#: src/konflikt.rs:261 src/konflikt.rs:272
+msgid "Re_name"
+msgstr "重命名(_N)"
+
+#: src/konflikt.rs:265 src/konflikt.rs:276
+msgid "_Replace"
+msgstr "替换(_R)"
+
+#: src/konflikt.rs:280
+msgid "_Merge"
+msgstr "合并(_M)"
+
+#: src/konflikt.rs:287
+msgid "_Delete"
+msgstr "删除(_D)"
+
+#: src/konflikt.rs:294
+msgid "_Retry"
+msgstr "重试(_R)"
+
+#: src/kontextmenue.rs:127
+#, no-c-format
+msgid "Open with “{app}”"
+msgstr "用“{app}”打开"
+
+#: src/kontextmenue.rs:131 src/menue.rs:258 src/seitenleiste.rs:559
+#: src/suche/ergebnisse.rs:391
+msgid "_Open"
+msgstr "打开(_O)"
+
+#: src/kontextmenue.rs:135 src/menue.rs:264 src/seitenleiste.rs:566
+msgid "Open in New _Tab"
+msgstr "在新标签页中打开(_T)"
+
+#: src/kontextmenue.rs:139 src/menue.rs:270 src/seitenleiste.rs:573
+msgid "Open in New _Window"
+msgstr "在新窗口中打开(_W)"
+
+#: src/kontextmenue.rs:156 src/menue.rs:275
+msgid "Open Wit_h"
+msgstr "用其他应用打开(_H)"
+
+#: src/kontextmenue.rs:168 src/menue.rs:332
+msgid "Cu_t"
+msgstr "剪切(_T)"
+
+#: src/kontextmenue.rs:169 src/menue.rs:338
+msgid "_Copy"
+msgstr "复制(_C)"
+
+#: src/kontextmenue.rs:173
+msgid "Paste Into Folder"
+msgstr "粘贴到文件夹"
+
+#: src/kontextmenue.rs:178 src/kontextmenue.rs:180 src/menue.rs:364
+msgid "_Rename…"
+msgstr "重命名(_R)…"
+
+#: src/kontextmenue.rs:189 src/menue.rs:367
+msgid "Mo_ve to Trash"
+msgstr "移到回收站(_V)"
+
+#: src/kontextmenue.rs:190 src/kontextmenue.rs:199 src/kontextmenue.rs:266
+#: src/menue.rs:285
+msgid "_Properties"
+msgstr "属性(_P)"
+
+#: src/kontextmenue.rs:197 src/menue.rs:378
+msgid "_Restore"
+msgstr "还原(_R)"
+
+#: src/kontextmenue.rs:198 src/menue.rs:373
+msgid "_Delete…"
+msgstr "删除(_D)…"
+
+#: src/kontextmenue.rs:208 src/menue.rs:677
+msgid "No templates installed"
+msgstr "未安装模板"
+
+#: src/kontextmenue.rs:218 src/menue.rs:687
+msgid "Empty File"
+msgstr "空文件"
+
+#: src/kontextmenue.rs:223 src/menue.rs:248
+msgid "Create _Folder"
+msgstr "新建文件夹(_F)"
+
+#: src/kontextmenue.rs:225 src/menue.rs:254
+msgid "Create _Document"
+msgstr "新建文档(_D)"
+
+#: src/kontextmenue.rs:235 src/menue.rs:450
+msgid "By _Name"
+msgstr "按名称(_N)"
+
+#: src/kontextmenue.rs:236 src/menue.rs:451
+msgid "By _Size"
+msgstr "按大小(_S)"
+
+#: src/kontextmenue.rs:237 src/menue.rs:452
+msgid "By _Type"
+msgstr "按类型(_T)"
+
+#: src/kontextmenue.rs:238 src/menue.rs:453
+msgid "By Modification _Date"
+msgstr "按修改日期(_D)"
+
+#: src/kontextmenue.rs:246 src/menue.rs:417
+msgid "Arran_ge Items"
+msgstr "排列项目(_G)"
+
+#: src/kontextmenue.rs:250 src/menue.rs:455
+msgid "Re_versed Order"
+msgstr "反向排序(_V)"
+
+#: src/kontextmenue.rs:258 src/menue.rs:344
+msgid "_Paste"
+msgstr "粘贴(_P)"
+
+#: src/kontextmenue.rs:261 src/menue.rs:421
+msgid "Zoom _In"
+msgstr "放大(_I)"
+
+#: src/kontextmenue.rs:262 src/menue.rs:427
+msgid "Zoom _Out"
+msgstr "缩小(_O)"
+
+#: src/kontextmenue.rs:263 src/menue.rs:433
+msgid "Normal Si_ze"
+msgstr "实际大小(_Z)"
+
+#. TRANSLATORS: shortcut shown in the Go menu, deutsch „<Alt>Pos1“
+#: src/menue.rs:212
+msgctxt "accel"
+msgid "<Alt>Home"
+msgstr "<Alt>Home"
+
+#: src/menue.rs:234
+msgid "New _Tab"
+msgstr "新建标签页(_T)"
+
+#: src/menue.rs:240
+msgid "New _Window"
+msgstr "新建窗口(_W)"
+
+#: src/menue.rs:279 src/seitenleiste.rs:633
+msgid "Connect to _Server…"
+msgstr "连接到服务器(_S)…"
+
+#: src/menue.rs:291 src/seitenleiste.rs:622
+msgid "_Empty Trash…"
+msgstr "清空回收站(_E)…"
+
+#: src/menue.rs:298
+msgid "Close _All Windows"
+msgstr "关闭所有窗口(_A)"
+
+#: src/menue.rs:318 src/operationen.rs:1078
+msgid "_Undo"
+msgstr "撤销(_U)"
+
+#: src/menue.rs:324 src/operationen.rs:1080
+msgid "_Redo"
+msgstr "重做(_R)"
+
+#: src/menue.rs:352
+msgid "Select _All"
+msgstr "全选(_A)"
+
+#: src/menue.rs:358
+msgid "_Invert Selection"
+msgstr "反选(_I)"
+
+#: src/menue.rs:381
+msgid "Prefere_nces"
+msgstr "首选项(_N)"
+
+#: src/menue.rs:393
+msgid "_Stop"
+msgstr "停止(_S)"
+
+#: src/menue.rs:399
+msgid "_Reload"
+msgstr "重新加载(_R)"
+
+#: src/menue.rs:406
+msgid "_Toolbar"
+msgstr "工具栏(_T)"
+
+#: src/menue.rs:407
+msgid "Side _Pane"
+msgstr "侧边栏(_P)"
+
+#: src/menue.rs:408
+msgid "Location _Bar"
+msgstr "位置栏(_B)"
+
+#: src/menue.rs:409
+msgid "St_atusbar"
+msgstr "状态栏(_A)"
+
+#: src/menue.rs:413
+msgid "Show _Hidden Files"
+msgstr "显示隐藏文件(_H)"
+
+#: src/menue.rs:440
+msgid "_Icons"
+msgstr "图标(_I)"
+
+#: src/menue.rs:441
+msgid "_List"
+msgstr "列表(_L)"
+
+#: src/menue.rs:442
+msgid "_Compact"
+msgstr "紧凑(_C)"
+
+#: src/menue.rs:463
+msgid "Open _Parent"
+msgstr "打开父文件夹(_P)"
+
+#: src/menue.rs:469
+msgid "_Back"
+msgstr "后退(_B)"
+
+#: src/menue.rs:474
+msgid "_Forward"
+msgstr "前进(_F)"
+
+#: src/menue.rs:478
+msgid "_Home Folder"
+msgstr "主目录(_H)"
+
+#: src/menue.rs:483
+msgid "_Computer"
+msgstr "计算机(_C)"
+
+#: src/menue.rs:485
+msgid "_Trash"
+msgstr "回收站(_T)"
+
+#: src/menue.rs:492
+msgid "_Network"
+msgstr "网络(_N)"
+
+#: src/menue.rs:499
+msgid "_Location…"
+msgstr "位置(_L)…"
+
+#: src/menue.rs:502
+msgid "_Search…"
+msgstr "搜索(_S)…"
+
+#: src/menue.rs:515
+msgid "Online _Help"
+msgstr "在线帮助(_H)"
+
+#: src/menue.rs:520
+msgid "_Report a Bug"
+msgstr "报告错误(_R)"
+
+#: src/menue.rs:522
+msgid "_About"
+msgstr "关于(_A)"
+
+#: src/menue.rs:625
+msgid "_Add Bookmark"
+msgstr "添加书签(_A)"
+
+#: src/menue.rs:768
+msgid "_File"
+msgstr "文件(_F)"
+
+#: src/menue.rs:769
+msgid "_Edit"
+msgstr "编辑(_E)"
+
+#: src/menue.rs:770
+msgid "_View"
+msgstr "视图(_V)"
+
+#: src/menue.rs:771
+msgid "_Go"
+msgstr "转到(_G)"
+
+#: src/menue.rs:772
+msgid "_Bookmarks"
+msgstr "书签(_B)"
+
+#: src/menue.rs:773
+msgid "_Tabs"
+msgstr "标签页(_T)"
+
+#: src/netzwerk/adresse.rs:36
+msgid "SSH (SFTP)"
+msgstr "SSH (SFTP)"
+
+#: src/netzwerk/adresse.rs:37
+msgid "Windows share (SMB)"
+msgstr "Windows 共享 (SMB)"
+
+#: src/netzwerk/adresse.rs:38
+msgid "FTP (with login)"
+msgstr "FTP（需要登录）"
+
+#: src/netzwerk/adresse.rs:39
+msgid "WebDAV (HTTP)"
+msgstr "WebDAV (HTTP)"
+
+#: src/netzwerk/adresse.rs:40
+msgid "Secure WebDAV (HTTPS)"
+msgstr "安全 WebDAV (HTTPS)"
+
+#: src/netzwerk/adresse.rs:41
+msgid "Custom location"
+msgstr "自定义位置"
+
+#: src/netzwerk/adresse.rs:104
+msgid "Enter the name or the address of the server."
+msgstr "输入服务器的名称或地址。"
+
+#: src/netzwerk/adresse.rs:105
+msgid ""
+"The server name must not contain spaces, slashes or “@”. Enter the user name "
+"in its own field."
+msgstr "服务器名称不能包含空格、斜杠或“@”。请在单独的字段中输入用户名。"
+
+#: src/netzwerk/adresse.rs:109
+msgid "The port must be a number from 1 to 65535."
+msgstr "端口必须是 1 到 65535 之间的数字。"
+
+#: src/netzwerk/adresse.rs:110
+msgid "Enter the address of the server."
+msgstr "输入服务器的地址。"
+
+#: src/netzwerk/adresse.rs:111
+#, no-c-format
+msgid "The address needs a protocol at the start, for example “{example}”."
+msgstr "地址开头需要协议，例如“{example}”。"
+
+#: src/netzwerk/adresse.rs:115
+msgid "That is not a valid server address."
+msgstr "这不是有效的服务器地址。"
+
+#: src/netzwerk/adresse.rs:116
+msgid "The address does not name a server."
+msgstr "该地址未指明服务器。"
+
+#: src/netzwerk/adresse.rs:117
+#, no-c-format
+msgid ""
+"“{scheme}” is not a network protocol. Use smb://, sftp://, ftp:// or dav://."
+msgstr "“{scheme}”不是网络协议。请使用 smb://、sftp://、ftp:// 或 dav://。"
+
+#: src/netzwerk/adresse.rs:121
+#, no-c-format
+msgid ""
+"This system cannot connect to “{scheme}” servers. The package “gvfs-"
+"backends” provides them."
+msgstr ""
+"此系统无法连接到“{scheme}”服务器。软件包“gvfs-backends”提供了相关支持。"
+
+#: src/netzwerk/adresse.rs:126
+msgid ""
+"Do not write the password into the address. It is asked for when connecting."
+msgstr "请勿将密码写入地址。连接时会询问密码。"
+
+#: src/netzwerk/anmeldung.rs:269
+#, no-c-format
+msgid "You log in as “{user}”."
+msgstr "您将作为“{user}”登录。"
+
+#: src/netzwerk/anmeldung.rs:272
+msgid "The login failed. Check the user name and the password."
+msgstr "登录失败。请检查用户名和密码。"
+
+#: src/netzwerk/anmeldung.rs:280
+msgid "Password Required"
+msgstr "需要密码"
+
+#: src/netzwerk/anmeldung.rs:288
+msgid "Connect _anonymously"
+msgstr "匿名连接(_A)"
+
+#: src/netzwerk/anmeldung.rs:289
+msgid "Connect as u_ser:"
+msgstr "以用户身份连接(_S)："
+
+#: src/netzwerk/anmeldung.rs:315 src/netzwerk/verbinden_dialog.rs:156
+msgid "_User name:"
+msgstr "用户名(_U)："
+
+#: src/netzwerk/anmeldung.rs:322
+msgid "_Domain:"
+msgstr "域(_D)："
+
+#: src/netzwerk/anmeldung.rs:329
+msgid "_Password:"
+msgstr "密码(_P)："
+
+#: src/netzwerk/anmeldung.rs:332
+msgid "_Remember password"
+msgstr "记住密码(_R)"
+
+#: src/netzwerk/anmeldung.rs:335
+msgid ""
+"The password is kept in the keyring of your session and used for this server "
+"next time."
+msgstr "密码保存在您的会话密钥环中，下次连接此服务器时会使用。"
+
+#: src/netzwerk/anmeldung.rs:348 src/netzwerk/verbinden_dialog.rs:221
+msgid "C_onnect"
+msgstr "连接(_O)"
+
+#: src/netzwerk/anmeldung.rs:474
+msgid "Verify Server Identity"
+msgstr "验证服务器身份"
+
+#: src/netzwerk/anmeldung.rs:476 src/netzwerk/verbinden_dialog.rs:77
+msgid "Connect to Server"
+msgstr "连接到服务器"
+
+#: src/netzwerk/anmeldung.rs:589
+#, no-c-format
+msgid ""
+"The connection was stopped: while logging in, the server showed a different "
+"key than the fingerprint you confirmed ({fingerprint}). ssh has saved that "
+"other key. Remove it with “{command}” and ask the administrator of the "
+"server for the right fingerprint before you connect again."
+msgstr ""
+"连接已停止：登录时服务器显示的密钥与您确认的指纹（{fingerprint}）不同。ssh 已"
+"保存另一个密钥。连接前请使用“{command}”删除该密钥，并向服务器管理员询问正确的"
+"指纹。"
+
+#: src/netzwerk/einhaengen.rs:201 src/netzwerk/mod.rs:81
+#, no-c-format
+msgid "Connecting to “{server}” …"
+msgstr "正在连接“{server}”…"
+
+#: src/netzwerk/einhaengen.rs:280
+#, no-c-format
+msgid "Could not connect to “{server}”."
+msgstr "无法连接到“{server}”。"
+
+#: src/netzwerk/einhaengen.rs:319
+#, no-c-format
+msgid ""
+"The server did not answer within {seconds} seconds. Check that it is "
+"switched on and reachable, then try again."
+msgstr "服务器在 {seconds} 秒内未响应。请检查其是否已开启且可访问，然后重试。"
+
+#: src/netzwerk/einhaengen.rs:427 src/netzwerk/mod.rs:86
+#, no-c-format
+msgid "Not connected to “{server}”."
+msgstr "未连接到“{server}”。"
+
+#: src/netzwerk/gvfs_texte.rs:50
+#, no-c-format
+msgid "Message from the system: {message}"
+msgstr "来自系统的消息：{message}"
+
+#: src/netzwerk/gvfs_texte.rs:76
+msgid ""
+"The identity of the server could not be confirmed, so no connection was "
+"made. Ask the administrator of the server for its key fingerprint before you "
+"try again."
+msgstr ""
+"无法确认服务器身份，因此未建立连接。重试前请向服务器管理员询问其密钥指纹。"
+
+#: src/netzwerk/gvfs_texte.rs:82
+msgid ""
+"The server did not accept the user name or the password. Check both and try "
+"again."
+msgstr "服务器未接受用户名或密码。请检查用户名和密码后重试。"
+
+#: src/netzwerk/gvfs_texte.rs:87
+msgid ""
+"This system cannot open this kind of server address. The package “gvfs-"
+"backends” provides the network protocols."
+msgstr ""
+"此系统无法打开此类服务器地址。软件包“gvfs-backends”提供了网络协议支持。"
+
+#: src/netzwerk/gvfs_texte.rs:105
+msgid "The server could not be found. Check its name or address."
+msgstr "找不到服务器。请检查其名称或地址。"
+
+#: src/netzwerk/gvfs_texte.rs:113
+msgid ""
+"The server refused the connection. Check the type of service and the port, "
+"and whether the service runs on the server."
+msgstr "服务器拒绝了连接。请检查服务类型和端口，以及该服务是否在服务器上运行。"
+
+#: src/netzwerk/gvfs_texte.rs:124
+msgid ""
+"The server did not answer in time. Check that it is switched on and "
+"reachable."
+msgstr "服务器未及时响应。请检查其是否已开启且可访问。"
+
+#: src/netzwerk/gvfs_texte.rs:136
+msgid ""
+"The server cannot be reached. Check the network connection of this computer."
+msgstr "无法访问服务器。请检查这台计算机的网络连接。"
+
+#: src/netzwerk/gvfs_texte.rs:141
+msgid ""
+"The server did not provide a list of its shared folders. Enter the name of "
+"the share in the dialog “Connect to Server”."
+msgstr "服务器未提供共享文件夹列表。请在“连接到服务器”对话框中输入共享名称。"
+
+#: src/netzwerk/gvfs_texte.rs:153
+msgid ""
+"The shared folder or the folder does not exist on this server. Check the "
+"share and the folder."
+msgstr "此服务器上不存在该共享文件夹或文件夹。请检查共享名称和文件夹。"
+
+#: src/netzwerk/gvfs_texte.rs:157
+msgid "The connection to the server was closed. Connect again."
+msgstr "与服务器的连接已关闭。请重新连接。"
+
+#: src/netzwerk/gvfs_texte.rs:168
+msgid ""
+"The connection to the server broke off. Check the address, the port and "
+"whether the service runs on the server."
+msgstr "与服务器的连接中断。请检查地址、端口以及该服务是否在服务器上运行。"
+
+#: src/netzwerk/gvfs_texte.rs:172
+msgid "The connection to the server failed."
+msgstr "与服务器的连接失败。"
+
+#: src/netzwerk/gvfs_texte.rs:223
+#, no-c-format
+msgid "The identity of the server “{host}” is not known yet."
+msgstr "尚未获知服务器“{host}”的身份。"
+
+#: src/netzwerk/gvfs_texte.rs:230
+#, no-c-format
+msgid ""
+"The server sent this key fingerprint:\n"
+"{fingerprint}\n"
+"Compare it with the fingerprint you know from the administrator of the "
+"server."
+msgstr ""
+"服务器发送了此密钥指纹：\n"
+"{fingerprint}\n"
+"请将其与您从服务器管理员处获知的指纹进行比较。"
+
+#: src/netzwerk/gvfs_texte.rs:238
+msgid ""
+"This is normal when you connect to this server for the first time. If you "
+"connected before, the server may have been replaced, or someone may be "
+"pretending to be the server."
+msgstr ""
+"首次连接此服务器时这是正常的。如果您之前连接过，服务器可能已被替换，或者有人"
+"正在冒充该服务器。"
+
+#: src/netzwerk/gvfs_texte.rs:260
+#, no-c-format
+msgid ""
+"Querencia Dateien read the key of the server over a separate connection. "
+"Fingerprint of the {key_type} key:\n"
+"{fingerprint}\n"
+"Compare it with the fingerprint you know from the administrator of the "
+"server."
+msgstr ""
+"Querencia Dateien 通过单独的连接读取服务器密钥。{key_type} 密钥的指纹：\n"
+"{fingerprint}\n"
+"请将其与您从服务器管理员处获知的指纹进行比较。"
+
+#: src/netzwerk/gvfs_texte.rs:269
+msgid ""
+"The fingerprint of the server key could not be read, so it cannot be "
+"compared here. Confirm it with the administrator of the server before you "
+"connect."
+msgstr ""
+"无法读取服务器密钥的指纹，因此无法在此比较。连接前请与服务器管理员确认该指"
+"纹。"
+
+#: src/netzwerk/gvfs_texte.rs:345
+#, no-c-format
+msgid ""
+"Enter the password for the shared folder “{share}” on the server “{host}”."
+msgstr "输入服务器“{host}”上共享文件夹“{share}”的密码。"
+
+#: src/netzwerk/gvfs_texte.rs:349
+#, no-c-format
+msgid ""
+"Enter user name and password for the shared folder “{share}” on the server "
+"“{host}”."
+msgstr "输入服务器“{host}”上共享文件夹“{share}”的用户名和密码。"
+
+#: src/netzwerk/gvfs_texte.rs:354
+#, no-c-format
+msgid "Enter user name and password for “{name}”."
+msgstr "输入“{name}”的用户名和密码。"
+
+#: src/netzwerk/gvfs_texte.rs:358
+#, no-c-format
+msgid "Enter the password of “{user}” on the server “{host}”."
+msgstr "输入服务器“{host}”上“{user}”的密码。"
+
+#: src/netzwerk/gvfs_texte.rs:362
+#, no-c-format
+msgid "Enter the password for “{name}”."
+msgstr "请输入“{name}”的密码。"
+
+#: src/netzwerk/gvfs_texte.rs:363
+msgid "Enter the password of the proxy server."
+msgstr "输入代理服务器的密码。"
+
+#: src/netzwerk/gvfs_texte.rs:394 src/netzwerk/gvfs_texte.rs:396
+msgid "Connect _Anyway"
+msgstr "仍然连接(_A)"
+
+#: src/netzwerk/gvfs_texte.rs:395 src/netzwerk/gvfs_texte.rs:397
+msgid "_Cancel Connection"
+msgstr "取消连接(_C)"
+
+#: src/netzwerk/mod.rs:128
+#, no-c-format
+msgid "The bookmark could not be saved: {error}"
+msgstr "无法保存书签：{error}"
+
+#: src/netzwerk/netzansicht.rs:68
+msgid "No computers found in the network – File → Connect to Server…"
+msgstr "网络中没有找到计算机 – 文件 → 连接到服务器…"
+
+#: src/netzwerk/verbinden_dialog.rs:79
+msgid "Connect to a server"
+msgstr "连接到服务器"
+
+#: src/netzwerk/verbinden_dialog.rs:80
+msgid ""
+"Choose the type of server and enter its name. The password is asked for when "
+"connecting."
+msgstr "选择服务器类型并输入其名称。连接时会要求输入密码。"
+
+#: src/netzwerk/verbinden_dialog.rs:102
+msgid "Add _bookmark"
+msgstr "添加书签(_B)"
+
+#: src/netzwerk/verbinden_dialog.rs:109
+msgid "for example server.example or 192.0.2.7"
+msgstr "例如 server.example 或 192.0.2.7"
+
+#: src/netzwerk/verbinden_dialog.rs:110
+msgid "for example smb://server/share or \\\\server\\share"
+msgstr "例如 smb://server/share 或 \\\\server\\share"
+
+#: src/netzwerk/verbinden_dialog.rs:136
+msgid "Service _type:"
+msgstr "服务类型(_T)："
+
+#: src/netzwerk/verbinden_dialog.rs:137
+msgid "_Server:"
+msgstr "服务器(_S)："
+
+#: src/netzwerk/verbinden_dialog.rs:138
+msgid "_Location (URI):"
+msgstr "位置 (URI)(_L)："
+
+#: src/netzwerk/verbinden_dialog.rs:142
+msgid "Optional information:"
+msgstr "可选信息："
+
+#: src/netzwerk/verbinden_dialog.rs:153
+msgid "_Port:"
+msgstr "端口(_P)："
+
+#: src/netzwerk/verbinden_dialog.rs:154
+msgid "Sh_are:"
+msgstr "共享(_A)："
+
+#: src/netzwerk/verbinden_dialog.rs:155
+msgid "_Folder:"
+msgstr "文件夹(_F)："
+
+#: src/netzwerk/verbinden_dialog.rs:157
+msgid "_Domain name:"
+msgstr "域名(_D)："
+
+#: src/netzwerk/verbinden_dialog.rs:167
+msgid "Bookmark _name:"
+msgstr "书签名称(_N)："
+
+#: src/netzwerk/verbinden_dialog.rs:317
+#, no-c-format
+msgid "{folder} on {server}"
+msgstr "{server} 上的 {folder}"
+
+#: src/oeffnen.rs:108 src/oeffnen.rs:154
+#, no-c-format
+msgid "“{name}” could not be opened."
+msgstr "无法打开“{name}”。"
+
+#: src/oeffnen.rs:164 src/oeffnen.rs:300
+#, no-c-format
+msgid "“{name}” cannot be opened."
+msgstr "无法打开“{name}”。"
+
+#: src/oeffnen.rs:165
+#, no-c-format
+msgid "There is no program installed for “{type}” files."
+msgstr "未安装可打开“{type}”文件的程序。"
+
+#: src/oeffnen.rs:184 src/oeffnen.rs:204 src/oeffnen.rs:225
+#, no-c-format
+msgid "“{program}” could not be started."
+msgstr "无法启动“{program}”。"
+
+#: src/oeffnen.rs:240
+msgid "Untrusted application launcher"
+msgstr "不受信任的应用程序启动器"
+
+#: src/oeffnen.rs:241
+#, no-c-format
+msgid ""
+"The application launcher “{name}” has not been marked as trusted. If you do "
+"not know the source of this file, launching it may be unsafe."
+msgstr ""
+"应用程序启动器“{name}”尚未标记为受信任。如果您不知道此文件的来源，启动它可能"
+"不安全。"
+
+#: src/oeffnen.rs:246
+msgid "_Trust and Launch"
+msgstr "信任并启动(_T)"
+
+#: src/oeffnen.rs:263
+msgid "The launcher could not be marked as trusted."
+msgstr "无法将启动器标记为受信任。"
+
+#: src/oeffnen.rs:285
+#, no-c-format
+msgid "“{name}” could not be run."
+msgstr "无法运行“{name}”。"
+
+#: src/oeffnen.rs:304
+msgid "There is no program installed for text files."
+msgstr "未安装可处理文本文件的程序。"
+
+#: src/oeffnen.rs:323
+#, no-c-format
+msgid "Do you want to run “{name}”, or display its contents?"
+msgstr "您要运行“{name}”，还是显示其内容？"
+
+#: src/oeffnen.rs:327
+msgid "_Display"
+msgstr "显示(_D)"
+
+#: src/oeffnen.rs:327 src/oeffnen.rs:332
+msgid "_Run"
+msgstr "运行(_R)"
+
+#: src/oeffnen.rs:331
+#, no-c-format
+msgid "Do you want to run “{name}”?"
+msgstr "您要运行“{name}”吗？"
+
+#: src/oeffnen.rs:337
+#, no-c-format
+msgid "“{name}” is an executable file."
+msgstr "“{name}”是可执行文件。"
+
+#: src/operationen.rs:445
+msgid "Close"
+msgstr "关闭"
+
+#: src/operationen.rs:822
+#, no-c-format
+msgid "“{name}” cannot be renamed."
+msgstr "无法重命名“{name}”。"
+
+#: src/operationen.rs:869
+#, no-c-format
+msgid "Are you sure you want to permanently delete “{name}”?"
+msgstr "您确定要永久删除“{name}”吗？"
+
+#: src/operationen.rs:873
+#, no-c-format
+msgid "Are you sure you want to permanently delete the {n} selected item?"
+msgid_plural ""
+"Are you sure you want to permanently delete the {n} selected items?"
+msgstr[0] "您确定要永久删除选中的 {n} 个项目吗？"
+
+#: src/operationen.rs:882
+msgid "If you delete an item, it will be permanently lost."
+msgstr "删除后，该项目将永久丢失。"
+
+#: src/operationen.rs:885
+msgid "Delete"
+msgstr "删除"
+
+#: src/operationen.rs:914
+msgid "Empty all items from the trash?"
+msgstr "要清空回收站中的所有项目吗？"
+
+#: src/operationen.rs:915
+msgid "If you empty the trash, all items in it will be permanently lost."
+msgstr "如果清空回收站，其中的所有项目都将永久丢失。"
+
+#: src/operationen.rs:918
+msgid "Empty Trash"
+msgstr "清空回收站"
+
+#: src/operationen.rs:952
+msgid "New Folder"
+msgstr "新建文件夹"
+
+#: src/operationen.rs:961
+msgid "New Document"
+msgstr "新建文档"
+
+#: src/operationen.rs:970
+msgid "Template"
+msgstr "模板"
+
+#: src/operationen.rs:1076
+#, no-c-format
+msgid "_Undo: {what}"
+msgstr "撤销(_U)：{what}"
+
+#: src/operationen.rs:1079
+#, no-c-format
+msgid "_Redo: {what}"
+msgstr "重做(_R)：{what}"
+
+#: src/operationen.rs:1172
+msgid "The operation cannot be undone."
+msgstr "此操作无法撤销。"
+
+#: src/operationen.rs:1173
+msgid "The items are no longer where the operation left them."
+msgstr "这些项目已不在操作后所在的位置。"
+
+#: src/orte.rs:14
+msgid "Computer"
+msgstr "计算机"
+
+#: src/orte.rs:15 src/seitenleiste.rs:89
+msgid "Network"
+msgstr "网络"
+
+#: src/orte.rs:26 src/regeln.rs:319 src/seitenleiste.rs:69
+msgid "Home Folder"
+msgstr "主目录"
+
+#. TRANSLATORS: zoom level in the toolbar, deutsch „{percent} %“
+#: src/regeln.rs:58
+#, no-c-format
+msgid "{percent}%"
+msgstr "{percent}%"
+
+#: src/regeln.rs:94
+msgid "Icon View"
+msgstr "图标视图"
+
+#: src/regeln.rs:95
+msgid "List View"
+msgstr "列表视图"
+
+#: src/regeln.rs:218
+#, no-c-format
+msgid "{n} byte"
+msgid_plural "{n} bytes"
+msgstr[0] "{n} 字节"
+
+#: src/regeln.rs:239
+#, no-c-format
+msgid "{items}, Free space: {size}"
+msgstr "{items}，可用空间：{size}"
+
+#: src/regeln.rs:269
+#, no-c-format
+msgid "“{name}” selected"
+msgstr "已选中“{name}”"
+
+#: src/regeln.rs:271
+#, no-c-format
+msgid "“{name}” selected ({size})"
+msgstr "已选中“{name}”（{size}）"
+
+#: src/regeln.rs:277
+#, no-c-format
+msgid "{n} folder selected"
+msgid_plural "{n} folders selected"
+msgstr[0] "已选中 {n} 个文件夹"
+
+#: src/regeln.rs:280
+#, no-c-format
+msgid "{n} item selected ({size})"
+msgid_plural "{n} items selected ({size})"
+msgstr[0] "已选中 {n} 个项目（{size}）"
+
+#: src/regeln.rs:287
+#, no-c-format
+msgid "{n} other item selected ({size})"
+msgid_plural "{n} other items selected ({size})"
+msgstr[0] "已选中 {n} 个其他项目（{size}）"
+
+#. TRANSLATORS: "2 folders selected, 3 other items selected (1.2 MB)"
+#: src/regeln.rs:294
+#, no-c-format
+msgid "{folders}, {others}"
+msgstr "{folders}，{others}"
+
+#: src/reiter/mod.rs:197
+msgid "Empty Trash…"
+msgstr "清空回收站…"
+
+#: src/reiter/mod.rs:318
+msgid "Close tab"
+msgstr "关闭标签页"
+
+#: src/reiter/mod.rs:606
+msgid "_Previous Tab"
+msgstr "上一个标签页(_P)"
+
+#. TRANSLATORS: shortcut shown in the Tabs menu, deutsch „<Control>Bild↑“
+#: src/reiter/mod.rs:609
+msgctxt "accel"
+msgid "<Control>PageUp"
+msgstr "<Control>PageUp"
+
+#: src/reiter/mod.rs:612
+msgid "_Next Tab"
+msgstr "下一个标签页(_N)"
+
+#. TRANSLATORS: shortcut shown in the Tabs menu, deutsch „<Control>Bild↓“
+#: src/reiter/mod.rs:615
+msgctxt "accel"
+msgid "<Control>PageDown"
+msgstr "<Control>PageDown"
+
+#: src/reiter/mod.rs:620
+msgid "Move Tab _Left"
+msgstr "将标签页向左移动(_L)"
+
+#. TRANSLATORS: shortcut shown in the Tabs menu
+#: src/reiter/mod.rs:623
+msgctxt "accel"
+msgid "<Shift><Control>PageUp"
+msgstr "<Shift><Control>PageUp"
+
+#: src/reiter/mod.rs:626
+msgid "Move Tab _Right"
+msgstr "将标签页向右移动(_R)"
+
+#. TRANSLATORS: shortcut shown in the Tabs menu
+#: src/reiter/mod.rs:629
+msgctxt "accel"
+msgid "<Shift><Control>PageDown"
+msgstr "<Shift><Control>PageDown"
+
+#: src/rueckgaengig.rs:268
+#, no-c-format
+msgid "{what} (to the trash)"
+msgstr "{what}（移到回收站）"
+
+#: src/rueckgaengig.rs:286
+#, no-c-format
+msgid "Copy of “{name}”"
+msgstr "“{name}”的副本"
+
+#: src/rueckgaengig.rs:287
+#, no-c-format
+msgid "Copy of {n} item"
+msgid_plural "Copy of {n} items"
+msgstr[0] "{n} 个项目的副本"
+
+#: src/rueckgaengig.rs:288
+#, no-c-format
+msgid "Move of “{name}”"
+msgstr "移动“{name}”"
+
+#: src/rueckgaengig.rs:289
+#, no-c-format
+msgid "Move of {n} item"
+msgid_plural "Move of {n} items"
+msgstr[0] "移动 {n} 个项目"
+
+#: src/rueckgaengig.rs:290
+#, no-c-format
+msgid "Link to “{name}”"
+msgstr "指向“{name}”的链接"
+
+#: src/rueckgaengig.rs:291
+#, no-c-format
+msgid "Links to {n} item"
+msgid_plural "Links to {n} items"
+msgstr[0] "指向 {n} 个项目的链接"
+
+#: src/rueckgaengig.rs:292
+#, no-c-format
+msgid "Rename of “{name}”"
+msgstr "重命名“{name}”"
+
+#: src/rueckgaengig.rs:293
+#, no-c-format
+msgid "Move of “{name}” to the trash"
+msgstr "将“{name}”移到回收站"
+
+#: src/rueckgaengig.rs:294
+#, no-c-format
+msgid "Move of {n} item to the trash"
+msgid_plural "Move of {n} items to the trash"
+msgstr[0] "将 {n} 个项目移到回收站"
+
+#: src/rueckgaengig.rs:300
+#, no-c-format
+msgid "Creation of “{name}”"
+msgstr "创建“{name}”"
+
+#: src/seitenleiste.rs:77
+msgid "Desktop"
+msgstr "桌面"
+
+#: src/seitenleiste.rs:215
+msgid "Places"
+msgstr "位置"
+
+#: src/seitenleiste.rs:221
+msgid "Close the side pane"
+msgstr "关闭侧边栏"
+
+#: src/seitenleiste.rs:584
+msgid "_Remove Bookmark"
+msgstr "移除书签(_R)"
+
+#: src/seitenleiste.rs:594
+msgid "_Mount"
+msgstr "挂载(_M)"
+
+#: src/seitenleiste.rs:603
+msgid "_Eject"
+msgstr "弹出(_E)"
+
+#: src/seitenleiste.rs:610
+msgid "_Unmount"
+msgstr "卸载(_U)"
+
+#: src/statusleiste.rs:93
+#, no-c-format
+msgid "The folder could not be read: {error}"
+msgstr "无法读取文件夹：{error}"
+
+#: src/statusleiste.rs:143
+msgid "Loading…"
+msgstr "正在加载…"
+
+#. TRANSLATORS: column of the search results with file contents: the line of the text that holds the word
+#: src/suche/ergebnisse.rs:63
+msgid "Match"
+msgstr "匹配"
+
+#: src/suche/ergebnisse.rs:90
+#, no-c-format
+msgid "Line {line}: {text}"
+msgstr "第 {line} 行：{text}"
+
+#. TRANSLATORS: context menu of a search result
+#: src/suche/ergebnisse.rs:400
+msgid "Show in _Folder"
+msgstr "在文件夹中显示(_F)"
+
+#: src/suche/mod.rs:76
+msgid "Search documents and folders by name"
+msgstr "按名称搜索文档和文件夹"
+
+#: src/suche/mod.rs:130
+msgid "_Search for:"
+msgstr "搜索(_S)："
+
+#: src/suche/mod.rs:136
+msgid "Also file _contents"
+msgstr "同时搜索文件内容(_C)"
+
+#: src/suche/mod.rs:137
+msgid "Also search the text of text files (up to 10 MB each)"
+msgstr "同时搜索文本文件中的文本（每个最大 10 MB）"
+
+#: src/suche/mod.rs:161
+msgid "_Advanced Search…"
+msgstr "高级搜索(_A)…"
+
+#: src/suche/mod.rs:162
+msgid "Search with more criteria in Querencia File Search"
+msgstr "在 Querencia 文件搜索中使用更多条件查找"
+
+#: src/suche/mod.rs:176
+msgid "Close the search"
+msgstr "关闭搜索"
+
+#: src/suche/mod.rs:327
+msgid "Search results"
+msgstr "搜索结果"
+
+#: src/suche/mod.rs:374
+msgid "Searching…"
+msgstr "正在搜索…"
+
+#: src/suche/mod.rs:417
+#, no-c-format
+msgid "Searching… {n} match so far"
+msgid_plural "Searching… {n} matches so far"
+msgstr[0] "正在搜索… 目前找到 {n} 个匹配项"
+
+#: src/suche/mod.rs:439
+#, no-c-format
+msgid "{n} match"
+msgid_plural "{n} matches"
+msgstr[0] "{n} 个匹配项"
+
+#: src/suche/mod.rs:441
+#, no-c-format
+msgid "{matches} (search stopped)"
+msgstr "{matches}（搜索已停止）"
+
+#: src/suche/mod.rs:443
+#, no-c-format
+msgid "{matches} (limit reached)"
+msgstr "{matches}（已达上限）"
+
+#: src/suche/mod.rs:478
+#, no-c-format
+msgid "Querencia File Search could not be started: {error}"
+msgstr "无法启动 Querencia 文件搜索：{error}"
+
+#: src/umbenennen.rs:38
+#, no-c-format
+msgid ""
+"The name “{name}” is already used in this folder. Please use a different "
+"name."
+msgstr "此文件夹中已使用名称“{name}”。请使用其他名称。"
+
+#: src/umbenennen.rs:231
+msgid "The item could not be renamed."
+msgstr "无法重命名该项目。"
+
+#: src/werkzeugleiste.rs:55
+msgid "Back"
+msgstr "后退"
+
+#: src/werkzeugleiste.rs:56
+msgid "Go to the previous visited location"
+msgstr "转到上一个访问过的位置"
+
+#: src/werkzeugleiste.rs:61
+msgid "Forward"
+msgstr "前进"
+
+#: src/werkzeugleiste.rs:62
+msgid "Go to the next visited location"
+msgstr "转到下一个访问过的位置"
+
+#: src/werkzeugleiste.rs:68
+msgid "Go to the parent folder"
+msgstr "转到父文件夹"
+
+#: src/werkzeugleiste.rs:74
+msgid "Stop loading the current location"
+msgstr "停止加载当前位置"
+
+#: src/werkzeugleiste.rs:80
+msgid "Reload the current location"
+msgstr "重新加载当前位置"
+
+#: src/werkzeugleiste.rs:87
+msgid "Go to the home folder"
+msgstr "转到主目录"
+
+#: src/werkzeugleiste.rs:93
+msgid ""
+"Browse all local and remote disks and folders accessible from this computer"
+msgstr "浏览此计算机可访问的所有本地和远程磁盘及文件夹"
+
+#: src/werkzeugleiste.rs:106
+msgid "Decrease the view size"
+msgstr "缩小视图"
+
+#: src/werkzeugleiste.rs:115
+msgid "Increase the view size"
+msgstr "放大视图"
+
+#: src/werkzeugleiste.rs:124
+msgid "Use the normal view size"
+msgstr "使用正常视图大小"
+
+#: src/werkzeugleiste.rs:134
+msgid "Choose how the items are shown"
+msgstr "选择项目的显示方式"

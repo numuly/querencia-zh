@@ -1,0 +1,533 @@
+# Übersetzungsvorlage für Querencia Dokumente.
+# Copyright (C) 2026 Querencia
+# Diese Datei steht unter derselben Lizenz wie Querencia Dokumente (GPL-3.0-or-later).
+# Erzeugt mit werkzeug/i18n.py pot – nicht von Hand bearbeiten.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-dokumente\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#. TRANSLATORS: Desktop-Datei, Schlüssel GenericName
+#: data/org.querencia.Dokumente.desktop.in:12 data/org.querencia.Dokumente.desktop.in:13
+msgid "Document Viewer"
+msgstr ""
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Dokumente.desktop.in:14
+msgid "View PDF documents"
+msgstr ""
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Keywords (Liste, Einträge mit ; trennen und abschließen)
+#: data/org.querencia.Dokumente.desktop.in:21
+msgid "PDF;Document;Viewer;Reader;"
+msgstr ""
+
+#: src/dialogs.rs:107
+msgid "_Close"
+msgstr ""
+
+#: src/dialogs.rs:170
+msgid "Error"
+msgstr ""
+
+#: src/dialogs.rs:186
+msgid "Enter password"
+msgstr ""
+
+#: src/dialogs.rs:193
+msgid "Password required"
+msgstr ""
+
+#: src/dialogs.rs:196
+#, no-c-format
+msgid ""
+"The document “{name}” is locked and requires a password before it can be opened."
+msgstr ""
+
+#: src/dialogs.rs:203
+msgid "_Password:"
+msgstr ""
+
+#: src/dialogs.rs:216
+msgid "Password was incorrect. Please try again."
+msgstr ""
+
+#: src/dialogs.rs:231
+msgid "_Cancel"
+msgstr ""
+
+#: src/dialogs.rs:232
+msgid "_Unlock Document"
+msgstr ""
+
+#. TRANSLATORS: Adresse der Online-Hilfe; nur das Sprachkürzel anpassen (deutsch …/de/docs/).
+#: src/dialogs.rs:281
+msgid "https://querencialinux.org/en/docs/"
+msgstr ""
+
+#. TRANSLATORS: Fenstertitel des Info-Dialogs; deutsch mit dem Eigennamen „Querencia Dokumente“, englisch mit dem Namen aus dem Anwendungsmenü.
+#: src/dialogs.rs:304
+msgid "About Document Viewer"
+msgstr ""
+
+#. TRANSLATORS: Programmname und Version im Info-Dialog; deutsch „Querencia Dokumente {version}“.
+#: src/dialogs.rs:316
+#, no-c-format
+msgid "Document Viewer {version}"
+msgstr ""
+
+#: src/dialogs.rs:324
+msgid ""
+"Classic document viewer for Querencia Desktop\n"
+"modelled on Evince 2.30.\n"
+"\n"
+"Documents are only displayed, never changed."
+msgstr ""
+
+#: src/dialogs.rs:329
+msgid "Alpha – not released for everyday use."
+msgstr ""
+
+#: src/dialogs.rs:342
+msgid "License: GPL-3.0-or-later"
+msgstr ""
+
+#: src/dialogs.rs:344
+msgid "PDF rendering: Poppler (GPL)"
+msgstr ""
+
+#. TRANSLATORS: Dezimalzeichen in Dateigröße und Seitenmaß („2.9 kB“, „215.9 × 279.4 mm“)
+#: src/i18n.rs:79
+msgctxt "decimal separator"
+msgid "."
+msgstr ""
+
+#: src/i18n.rs:159 src/i18n.rs:160 src/properties.rs:71
+#, no-c-format
+msgid "{n} byte"
+msgid_plural "{n} bytes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/print.rs:118
+#, no-c-format
+msgid "Failed to print document “{name}”."
+msgstr ""
+
+#: src/print.rs:127
+msgid "Failed to print document."
+msgstr ""
+
+#. TRANSLATORS: Papiergröße mit Formatname, z. B. „210 × 297 mm (A4)“
+#: src/properties.rs:48
+#, no-c-format
+msgid "{width} × {height} mm ({paper})"
+msgstr ""
+
+#. TRANSLATORS: Papiergröße eines quer liegenden Normformats
+#: src/properties.rs:53
+#, no-c-format
+msgid "{width} × {height} mm ({paper}, landscape)"
+msgstr ""
+
+#: src/properties.rs:58
+#, no-c-format
+msgid "{width} × {height} mm"
+msgstr ""
+
+#. TRANSLATORS: Datum und Uhrzeit, Format von g_date_time_format (%d Tag, %m Monat, %Y Jahr, %H:%M Uhrzeit)
+#: src/properties.rs:86
+msgid "%Y-%m-%d %H:%M"
+msgstr ""
+
+#: src/properties.rs:93
+msgid "None"
+msgstr ""
+
+#: src/properties.rs:94
+msgid "Title"
+msgstr ""
+
+#: src/properties.rs:97
+msgid "Location"
+msgstr ""
+
+#: src/properties.rs:99
+msgid "File"
+msgstr ""
+
+#: src/properties.rs:101
+msgid "Subject"
+msgstr ""
+
+#: src/properties.rs:102
+msgid "Author"
+msgstr ""
+
+#: src/properties.rs:103
+msgid "Keywords"
+msgstr ""
+
+#: src/properties.rs:104
+msgid "Creator"
+msgstr ""
+
+#: src/properties.rs:105
+msgid "Producer"
+msgstr ""
+
+#: src/properties.rs:112
+msgid "Created"
+msgstr ""
+
+#: src/properties.rs:115
+msgid "Modified"
+msgstr ""
+
+#: src/properties.rs:117
+msgid "Number of Pages"
+msgstr ""
+
+#: src/properties.rs:119
+msgid "Format"
+msgstr ""
+
+#: src/properties.rs:122
+msgid "Security"
+msgstr ""
+
+#. TRANSLATORS: Eigenschaften, Zeile „Sicherheit“ bei Kennwortschutz
+#: src/properties.rs:125
+msgctxt "security"
+msgid "Password protected"
+msgstr ""
+
+#: src/properties.rs:131
+msgid "Paper Size"
+msgstr ""
+
+#: src/properties.rs:139
+msgid "File Size"
+msgstr ""
+
+#. TRANSLATORS: Bezeichnung einer Zeile in den Eigenschaften, fett
+#: src/properties.rs:157
+#, no-c-format
+msgid "{label}:"
+msgstr ""
+
+#: src/properties.rs:174
+msgid "Properties"
+msgstr ""
+
+#. TRANSLATORS: Eintrag im Menü „Zuletzt geöffnet“: Nummer und Dateiname
+#: src/recent.rs:60
+#, no-c-format
+msgid "_{number}. {name}"
+msgstr ""
+
+#: src/recent.rs:77
+msgid "No recent documents"
+msgstr ""
+
+#: src/viewer.rs:132
+msgid "_Open…"
+msgstr ""
+
+#: src/viewer.rs:134
+msgid "Open Rece_nt"
+msgstr ""
+
+#: src/viewer.rs:136
+msgid "_Print…"
+msgstr ""
+
+#: src/viewer.rs:137
+msgid "P_roperties"
+msgstr ""
+
+#. TRANSLATORS: Menü „Datei“; Knöpfe in Dialogen nehmen „_Close“ ohne Kontext
+#: src/viewer.rs:140
+msgctxt "File menu"
+msgid "_Close"
+msgstr ""
+
+#: src/viewer.rs:141
+msgid "_Quit"
+msgstr ""
+
+#: src/viewer.rs:150
+msgid "_File"
+msgstr ""
+
+#: src/viewer.rs:152
+msgid "_Edit"
+msgstr ""
+
+#: src/viewer.rs:155
+msgid "_Copy"
+msgstr ""
+
+#: src/viewer.rs:157
+msgid "Select _All"
+msgstr ""
+
+#: src/viewer.rs:163
+msgid "_Find…"
+msgstr ""
+
+#: src/viewer.rs:164 src/viewer.rs:452
+msgid "Find Ne_xt"
+msgstr ""
+
+#: src/viewer.rs:165
+msgid "Find Pre_vious"
+msgstr ""
+
+#: src/viewer.rs:170
+msgid "_View"
+msgstr ""
+
+#: src/viewer.rs:173
+msgid "_Toolbar"
+msgstr ""
+
+#: src/viewer.rs:174
+msgid "_Statusbar"
+msgstr ""
+
+#: src/viewer.rs:175
+msgid "Side _Pane"
+msgstr ""
+
+#: src/viewer.rs:178
+msgid "_Zoom In"
+msgstr ""
+
+#: src/viewer.rs:179
+msgid "Zoom _Out"
+msgstr ""
+
+#: src/viewer.rs:180
+msgid "_Normal Size"
+msgstr ""
+
+#: src/viewer.rs:181
+msgid "_Best Fit"
+msgstr ""
+
+#: src/viewer.rs:182
+msgid "Fit Page _Width"
+msgstr ""
+
+#: src/viewer.rs:184
+msgid "_Fullscreen"
+msgstr ""
+
+#: src/viewer.rs:188
+msgid "_Go"
+msgstr ""
+
+#: src/viewer.rs:191
+msgid "_Previous Page"
+msgstr ""
+
+#: src/viewer.rs:192
+msgid "_Next Page"
+msgstr ""
+
+#: src/viewer.rs:195
+msgid "_First Page"
+msgstr ""
+
+#: src/viewer.rs:196
+msgid "_Last Page"
+msgstr ""
+
+#: src/viewer.rs:198
+msgid "_Go to Page…"
+msgstr ""
+
+#: src/viewer.rs:202
+msgid "_Help"
+msgstr ""
+
+#. TRANSLATORS: Hilfe-Menü; Online-Hilfe und Fehlermeldung öffnen den Browser. Zugriffstasten im Menü verschieden halten.
+#: src/viewer.rs:207
+msgid "Online _Help"
+msgstr ""
+
+#: src/viewer.rs:208
+msgid "_Report a Bug"
+msgstr ""
+
+#: src/viewer.rs:210
+msgid "_About"
+msgstr ""
+
+#: src/viewer.rs:226 src/viewer.rs:1171
+msgid "Best Fit"
+msgstr ""
+
+#: src/viewer.rs:227 src/viewer.rs:1172
+msgid "Fit Page Width"
+msgstr ""
+
+#: src/viewer.rs:352
+msgid "Open a document"
+msgstr ""
+
+#: src/viewer.rs:357
+msgid "Print this document"
+msgstr ""
+
+#: src/viewer.rs:363
+msgid "Go to the previous page"
+msgstr ""
+
+#: src/viewer.rs:368
+msgid "Go to the next page"
+msgstr ""
+
+#: src/viewer.rs:376
+msgid "Select page"
+msgstr ""
+
+#: src/viewer.rs:386
+msgid "Shrink the document"
+msgstr ""
+
+#: src/viewer.rs:391
+msgid "Enlarge the document"
+msgstr ""
+
+#: src/viewer.rs:396
+msgid "Adjust the zoom level"
+msgstr ""
+
+#: src/viewer.rs:404
+msgid "Find a word or phrase in the document"
+msgstr ""
+
+#. TRANSLATORS: leeres Fenster; Menüpfad und Tastenkürzel wie in der Oberfläche
+#: src/viewer.rs:428
+msgid ""
+"No document loaded.\n"
+"\n"
+"File → Open… (Ctrl+O)"
+msgstr ""
+
+#: src/viewer.rs:443
+msgid "Close the find bar"
+msgstr ""
+
+#: src/viewer.rs:445
+msgid "Fi_nd:"
+msgstr ""
+
+#: src/viewer.rs:449
+msgid "Find _Previous"
+msgstr ""
+
+#: src/viewer.rs:455
+msgid "C_ase Sensitive"
+msgstr ""
+
+#: src/viewer.rs:760 src/viewer.rs:810
+#, no-c-format
+msgid "Unable to open document “{name}”."
+msgstr ""
+
+#: src/viewer.rs:762
+#, no-c-format
+msgid ""
+"The file could not be read.\n"
+"\n"
+"Details: {detail}"
+msgstr ""
+
+#: src/viewer.rs:767
+msgid "The file is damaged or is not a PDF document."
+msgstr ""
+
+#: src/viewer.rs:769
+#, no-c-format
+msgid ""
+"The file is damaged or is not a PDF document.\n"
+"\n"
+"Details: {detail}"
+msgstr ""
+
+#: src/viewer.rs:774
+msgid "The document is password protected."
+msgstr ""
+
+#: src/viewer.rs:814
+msgid "Only local files are supported."
+msgstr ""
+
+#: src/viewer.rs:1062
+msgid ""
+"The file was removed or can no longer be read. Showing the last loaded version."
+msgstr ""
+
+#: src/viewer.rs:1159
+#, no-c-format
+msgid "of {count}"
+msgstr ""
+
+#. TRANSLATORS: Statusleiste, aktuelle Seite
+#: src/viewer.rs:1160
+#, no-c-format
+msgid "Page {index} of {count}"
+msgstr ""
+
+#: src/viewer.rs:1291
+msgid "Searching…"
+msgstr ""
+
+#: src/viewer.rs:1292
+msgid "Not found"
+msgstr ""
+
+#. TRANSLATORS: Suchleiste, aktueller Treffer
+#: src/viewer.rs:1293
+#, no-c-format
+msgid "Match {index} of {count}"
+msgstr ""
+
+#: src/viewer.rs:1298
+#, no-c-format
+msgid "{n} match"
+msgid_plural "{n} matches"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/viewer.rs:1515
+msgid "PDF Documents"
+msgstr ""
+
+#: src/viewer.rs:1519
+msgid "All Files"
+msgstr ""
+
+#: src/viewer.rs:1525
+msgid "Open Document"
+msgstr ""
+
+#. TRANSLATORS: Zoomstufe; {value} ist eine ganze Zahl („125“)
+#: src/zoom.rs:78
+#, no-c-format
+msgid "{value}%"
+msgstr ""

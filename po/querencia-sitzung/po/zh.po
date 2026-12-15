@@ -1,0 +1,372 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-sitzung\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#: data/org.querencia.Sitzung.desktop.in:14
+msgid "Querencia Sitzung"
+msgstr "Querencia 会话"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel GenericName
+#: data/org.querencia.Sitzung.desktop.in:15
+msgid "Session"
+msgstr "会话"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Sitzung.desktop.in:16
+msgid "Log out, lock the screen, restart or shut down"
+msgstr "注销、锁定屏幕、重启或关机"
+
+#: src/aktion.rs:64
+msgid "Cannot log out: no labwc of this session (LABWC_PID)"
+msgstr "无法注销：当前会话中没有 labwc（LABWC_PID）"
+
+#: src/aktion.rs:81
+#, no-c-format
+msgid "{program} --exit failed: {error}"
+msgstr "{program} --exit 失败：{error}"
+
+#: src/aktion.rs:93
+#, no-c-format
+msgid "{program} --exit reported {status}"
+msgstr "{program} --exit 返回了 {status}"
+
+#. TRANSLATORS: {action} ist „Restart“ oder „Shut Down“.
+#: src/aktion.rs:110
+#, no-c-format
+msgid ""
+"{action} is not allowed for this user (logind: no). Please run it at the "
+"console or as an administrator."
+msgstr "此用户无权执行“{action}”（logind: no）。请在控制台或以管理员身份运行。"
+
+#: src/aktion.rs:115
+#, no-c-format
+msgid "{action} is not possible on this system (logind: na)."
+msgstr "此系统无法执行“{action}”（logind: na）。"
+
+#: src/aktion.rs:119
+#, no-c-format
+msgid "{action}: unexpected answer from logind: “{answer}”"
+msgstr "{action}：logind 返回了意外响应“{answer}”"
+
+#: src/aktion.rs:133
+#, no-c-format
+msgid "System D-Bus not reachable: {error}"
+msgstr "无法连接系统 D-Bus：{error}"
+
+#: src/aktion.rs:190
+#, no-c-format
+msgid "Cannot start the lock screen ({program}): {error}"
+msgstr "无法启动锁屏（{program}）：{error}"
+
+#: src/bin/querencia-polkit-agent.rs:268
+msgid "Authenticate"
+msgstr "身份验证"
+
+#. TRANSLATORS: nur wenn polkitd keine eigene Meldung schickt.
+#: src/bin/querencia-polkit-agent.rs:285
+msgid "An application requires authentication."
+msgstr "应用程序需要身份验证。"
+
+#: src/bin/querencia-polkit-agent.rs:296
+#, no-c-format
+msgid "Action: {action}"
+msgstr "操作：{action}"
+
+#: src/bin/querencia-polkit-agent.rs:303
+#, no-c-format
+msgid "Password for {user}:"
+msgstr "{user} 的密码："
+
+#: src/bin/querencia-polkit-agent.rs:315
+msgid "Connecting to the authentication service…"
+msgstr "正在连接身份验证服务…"
+
+#: src/bin/querencia-polkit-agent.rs:327 src/dialog.rs:40
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: src/bin/querencia-polkit-agent.rs:331
+msgid "_Authenticate"
+msgstr "验证(_A)"
+
+#: src/bin/querencia-polkit-agent.rs:448
+msgid "Enter the password and press Enter"
+msgstr "输入密码并按 Enter"
+
+#: src/bin/querencia-polkit-agent.rs:525
+#, no-c-format
+msgid "Wrong password, please try again ({attempt} of {max})"
+msgstr "密码错误，请重试（第 {attempt} 次，共 {max} 次）"
+
+#: src/bin/querencia-polkit-agent.rs:570
+msgid "Checking the password…"
+msgstr "正在验证密码…"
+
+#: src/dialog.rs:25
+msgid "Log _Out"
+msgstr "注销(_O)"
+
+#: src/dialog.rs:27
+msgid "_Lock Screen"
+msgstr "锁定屏幕(_L)"
+
+#: src/dialog.rs:30
+msgid "_Restart"
+msgstr "重启(_R)"
+
+#: src/dialog.rs:32
+msgid "_Shut Down"
+msgstr "关机(_S)"
+
+#: src/dialog.rs:46
+msgid "Log Out"
+msgstr "注销"
+
+#: src/dialog.rs:47
+msgid "Lock Screen"
+msgstr "锁定屏幕"
+
+#: src/dialog.rs:48
+msgid "Restart"
+msgstr "重启"
+
+#: src/dialog.rs:49
+msgid "Shut Down"
+msgstr "关机"
+
+#: src/dialog.rs:56
+msgid "All applications will be closed. Anything not saved there will be lost."
+msgstr "所有应用程序都将关闭。其中未保存的内容将会丢失。"
+
+#: src/dialog.rs:60
+msgid "Log out of this system now?"
+msgstr "现在要注销此系统吗？"
+
+#: src/dialog.rs:61
+msgid ""
+"All applications of this session will be closed. Anything not saved there "
+"will be lost."
+msgstr "此会话中的所有应用程序都将关闭。其中未保存的内容将会丢失。"
+
+#: src/dialog.rs:68
+msgid "Lock the screen now?"
+msgstr "现在要锁定屏幕吗？"
+
+#: src/dialog.rs:69
+msgid ""
+"The password is needed to unlock the screen. The applications keep running."
+msgstr "解锁屏幕需要密码。应用程序会继续运行。"
+
+#: src/dialog.rs:76
+msgid "Restart this system now?"
+msgstr "现在要重启此系统吗？"
+
+#: src/dialog.rs:82
+msgid "Shut down or restart this system now?"
+msgstr "现在要关机还是重启此系统？"
+
+#: src/dialog.rs:94
+#, no-c-format
+msgid "You will be automatically logged out in {n} second."
+msgid_plural "You will be automatically logged out in {n} seconds."
+msgstr[0] "您将在 {n} 秒后自动注销。"
+
+#: src/dialog.rs:100
+#, no-c-format
+msgid "The screen will be locked automatically in {n} second."
+msgid_plural "The screen will be locked automatically in {n} seconds."
+msgstr[0] "屏幕将在 {n} 秒后自动锁定。"
+
+#: src/dialog.rs:106
+#, no-c-format
+msgid "This system will be automatically restarted in {n} second."
+msgid_plural "This system will be automatically restarted in {n} seconds."
+msgstr[0] "系统将在 {n} 秒后自动重启。"
+
+#: src/dialog.rs:112
+#, no-c-format
+msgid "This system will be automatically shut down in {n} second."
+msgid_plural "This system will be automatically shut down in {n} seconds."
+msgstr[0] "系统将在 {n} 秒后自动关机。"
+
+#. TRANSLATORS: steht unter der Countdown-Zeile, solange ein anderes Fenster aktiv ist.
+#: src/dialog.rs:187
+msgid "Paused while this window is not active."
+msgstr "此窗口未处于活动状态时已暂停。"
+
+#: src/dialog.rs:220
+msgid "End Session"
+msgstr "结束会话"
+
+#: src/dialog.rs:221
+msgid "End this session now?"
+msgstr "现在要结束此会话吗？"
+
+#: src/dialog.rs:222
+msgid ""
+"Log Out closes all applications of this session; Restart and Shut Down stop "
+"the computer. Anything not saved will be lost."
+msgstr ""
+"注销会关闭此会话中的所有应用程序；重启和关机会停止计算机。未保存的内容将会丢"
+"失。"
+
+#: src/dialog.rs:523
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#: src/pam.rs:144 src/sperre.rs:340
+msgid "Wrong password"
+msgstr "密码错误"
+
+#: src/pam.rs:145
+msgid "Too many failed attempts, please wait a moment"
+msgstr "尝试失败次数过多，请稍候"
+
+#: src/pam.rs:146
+msgid "Unknown user"
+msgstr "未知用户"
+
+#: src/pam.rs:147
+msgid "The password must be changed (console)"
+msgstr "必须更改密码（控制台）"
+
+#: src/pam.rs:148
+msgid "The account has expired"
+msgstr "账户已过期"
+
+#: src/pam.rs:149
+msgid "Access denied"
+msgstr "拒绝访问"
+
+#: src/pam.rs:152
+#, no-c-format
+msgid "PAM error {code}"
+msgstr "PAM 错误 {code}"
+
+#: src/pam.rs:205
+msgid "libpam.so.0 cannot be loaded"
+msgstr "无法加载 libpam.so.0"
+
+#: src/pam.rs:261
+msgid "The input contains a null character"
+msgstr "输入中包含空字符"
+
+#: src/sperre.rs:331
+msgid "Please enter your password"
+msgstr "请输入密码"
+
+#: src/sperre.rs:360
+msgid "Checking password…"
+msgstr "正在验证密码…"
+
+#: src/sperre.rs:381
+#, no-c-format
+msgid "Cannot check the password: {error}"
+msgstr "无法验证密码：{error}"
+
+#. TRANSLATORS: Platzhalter im leeren Passwortfeld des Sperrbildschirms
+#: src/sperre.rs:532
+msgid "Password"
+msgstr "密码"
+
+#: src/sperre.rs:557
+msgid "Caps Lock is on"
+msgstr "大写锁定已开启"
+
+#: src/sperre.rs:558
+msgid "Enter your password and press Enter"
+msgstr "输入密码并按 Enter"
+
+#: src/zeit.rs:13
+msgid "Monday"
+msgstr "星期一"
+
+#: src/zeit.rs:14
+msgid "Tuesday"
+msgstr "星期二"
+
+#: src/zeit.rs:15
+msgid "Wednesday"
+msgstr "星期三"
+
+#: src/zeit.rs:16
+msgid "Thursday"
+msgstr "星期四"
+
+#: src/zeit.rs:17
+msgid "Friday"
+msgstr "星期五"
+
+#: src/zeit.rs:18
+msgid "Saturday"
+msgstr "星期六"
+
+#: src/zeit.rs:19
+msgid "Sunday"
+msgstr "星期日"
+
+#: src/zeit.rs:26
+msgid "January"
+msgstr "一月"
+
+#: src/zeit.rs:27
+msgid "February"
+msgstr "二月"
+
+#: src/zeit.rs:28
+msgid "March"
+msgstr "三月"
+
+#: src/zeit.rs:29
+msgid "April"
+msgstr "四月"
+
+#. TRANSLATORS: der Monat (Datum auf dem Sperrbildschirm)
+#: src/zeit.rs:31
+msgid "May"
+msgstr "五月"
+
+#: src/zeit.rs:32
+msgid "June"
+msgstr "六月"
+
+#: src/zeit.rs:33
+msgid "July"
+msgstr "七月"
+
+#: src/zeit.rs:34
+msgid "August"
+msgstr "八月"
+
+#: src/zeit.rs:35
+msgid "September"
+msgstr "九月"
+
+#: src/zeit.rs:36
+msgid "October"
+msgstr "十月"
+
+#: src/zeit.rs:37
+msgid "November"
+msgstr "十一月"
+
+#: src/zeit.rs:38
+msgid "December"
+msgstr "十二月"
+
+#. TRANSLATORS: Datum auf dem Sperrbildschirm; Reihenfolge und Satzzeichen nach der Sprache (de „{weekday}, {day}. {month} {year}“)
+#: src/zeit.rs:47
+#, no-c-format
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{year}年{month}{day}日，{weekday}"

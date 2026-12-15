@@ -1,0 +1,179 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-rechner\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#. TRANSLATORS: Desktop-Datei, Schlüssel GenericName
+#. TRANSLATORS: Fenstertitel wie gcalctool („Calculator“).
+#: data/org.querencia.Rechner.desktop.in:10
+#: data/org.querencia.Rechner.desktop.in:11 src/fenster.rs:196
+msgid "Calculator"
+msgstr "计算器"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Rechner.desktop.in:12
+msgid "Perform arithmetic calculations"
+msgstr "执行算术计算"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Keywords (Liste, Einträge mit ; trennen und abschließen)
+#: data/org.querencia.Rechner.desktop.in:18
+msgid "calculator;calc;"
+msgstr "计算器;calc;"
+
+#. TRANSLATORS: Adresse der Online-Hilfe; nur das Sprachkürzel anpassen (deutsch …/de/docs/).
+#: src/dialoge.rs:92
+msgid "https://querencialinux.org/en/docs/"
+msgstr "https://querencialinux.org/en/docs/"
+
+#. TRANSLATORS: Fenstertitel des Info-Dialogs; deutsch mit dem Eigennamen „Querencia Rechner“, englisch mit dem Namen aus dem Menü.
+#: src/dialoge.rs:109
+msgid "About Calculator"
+msgstr "关于计算器"
+
+#. TRANSLATORS: Programmname und Version im Info-Dialog; deutsch „Querencia Rechner {version}“.
+#: src/dialoge.rs:120
+#, no-c-format
+msgid "Calculator {version}"
+msgstr "计算器 {version}"
+
+#: src/dialoge.rs:128
+msgid ""
+"Classic calculator for Querencia Desktop\n"
+"modelled on gcalctool (GNOME 2.30).\n"
+"\n"
+"Basic arithmetic, parentheses, percent, square root,\n"
+"square, reciprocal and memory."
+msgstr ""
+"经典计算器，适用于 Querencia Desktop\n"
+"仿 gcalctool（GNOME 2.30）设计。\n"
+"\n"
+"支持基本运算、括号、百分比、平方根、\n"
+"平方、倒数和存储器。"
+
+#: src/dialoge.rs:135
+msgid "Alpha – not released for everyday use."
+msgstr "Alpha 版——尚未面向日常使用发布。"
+
+#: src/dialoge.rs:155
+msgid "License: GPL-3.0-or-later"
+msgstr "许可证：GPL-3.0-or-later"
+
+#: src/dialoge.rs:164
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#. TRANSLATORS: Menüs nach gcalctool 5.30; Zugriffstasten je Menü und in der Menüleiste verschieden halten.
+#: src/fenster.rs:73
+msgid "_Copy"
+msgstr "复制(_C)"
+
+#: src/fenster.rs:74
+msgid "_Paste"
+msgstr "粘贴(_P)"
+
+#: src/fenster.rs:77
+msgid "_Quit"
+msgstr "退出(_Q)"
+
+#. TRANSLATORS: Hilfe-Menü; Online-Hilfe und Fehlermeldung öffnen der Browser. Zugriffstasten im Menü verschieden halten.
+#: src/fenster.rs:83
+msgid "Online _Help"
+msgstr "在线帮助(_H)"
+
+#: src/fenster.rs:84
+msgid "_Report a Bug"
+msgstr "报告错误(_R)"
+
+#: src/fenster.rs:87
+msgid "_About"
+msgstr "关于(_A)"
+
+#: src/fenster.rs:90
+msgid "_Calculator"
+msgstr "计算器(_C)"
+
+#: src/fenster.rs:91
+msgid "_Help"
+msgstr "帮助(_H)"
+
+#: src/fenster.rs:146
+msgid "Clear memory"
+msgstr "清除存储器"
+
+#: src/fenster.rs:147
+msgid "Recall memory"
+msgstr "调用存储器"
+
+#: src/fenster.rs:148
+msgid "Subtract from memory"
+msgstr "从存储器中减去"
+
+#: src/fenster.rs:149
+msgid "Add to memory"
+msgstr "累加到存储器"
+
+#: src/fenster.rs:150
+msgid "Delete the last character (Backspace)"
+msgstr "删除最后一个字符（Backspace）"
+
+#: src/fenster.rs:151
+msgid "Clear the current number (Delete)"
+msgstr "清除当前数字（Delete）"
+
+#: src/fenster.rs:152
+msgid "Clear everything (Escape)"
+msgstr "清除全部（Escape）"
+
+#: src/fenster.rs:153
+msgid "Square root (s)"
+msgstr "平方根（s）"
+
+#: src/fenster.rs:154
+msgid "Square (q)"
+msgstr "平方（q）"
+
+#: src/fenster.rs:155
+msgid "Reciprocal 1/x (r)"
+msgstr "倒数 1/x（r）"
+
+#: src/fenster.rs:156
+msgid "Change sign (v)"
+msgstr "更改符号（v）"
+
+#: src/fenster.rs:157
+msgid "Percent"
+msgstr "百分比"
+
+#: src/fenster.rs:158
+msgid "Calculate (Enter)"
+msgstr "计算（Enter）"
+
+#: src/rechenkern.rs:104
+msgid "Division by zero"
+msgstr "除以零"
+
+#: src/rechenkern.rs:105
+msgid "Overflow"
+msgstr "溢出"
+
+#: src/rechenkern.rs:106
+msgid "Square root of a negative number"
+msgstr "负数不能开平方根"
+
+#: src/rechenkern.rs:107
+msgid "Incomplete expression"
+msgstr "表达式不完整"
+
+#: src/rechenkern.rs:108
+msgid "Invalid expression"
+msgstr "表达式无效"

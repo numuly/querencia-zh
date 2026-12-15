@@ -1,0 +1,18 @@
+diff --git a/crates/querencia-einstellungen/src/sprache.rs b/crates/querencia-einstellungen/src/sprache.rs
+index e6e677d..d3c4cd0 100644
+--- a/crates/querencia-einstellungen/src/sprache.rs
++++ b/crates/querencia-einstellungen/src/sprache.rs
+@@ -235,11 +235,12 @@ pub fn sprachname(code: &str) -> String {
+         "es" => Some("Español"),
+         "it" => Some("Italiano"),
+         "nl" => Some("Nederlands"),
++        "zh" => Some("中文"),
+         _ => None,
+     };
+     let iso = IsoNamen::laden();
+     let hier = iso.sprachen.get(code).map(|en| {
+-        let t = xkb::dgettext("iso_639-2", en);
++        let t = gtk4::glib::dgettext(Some("iso_639-2-names"), en).to_string();
+         t.split(';').next().unwrap_or(&t).trim().to_owned()
+     });
+     match (eigen, hier) {

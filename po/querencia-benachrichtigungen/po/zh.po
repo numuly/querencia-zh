@@ -1,0 +1,168 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-benachrichtigungen\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Name
+#. TRANSLATORS: Titel des Fensters und Name im Menü (Zubehör).
+#: data/org.querencia.Benachrichtigungen.desktop.in:12 src/main.rs:117
+#: src/zentrale.rs:102
+msgid "Notification Center"
+msgstr "通知中心"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Comment
+#: data/org.querencia.Benachrichtigungen.desktop.in:13
+msgid "Show and manage recent notifications"
+msgstr "查看和管理最近的通知"
+
+#. TRANSLATORS: Desktop-Datei, Schlüssel Keywords (Liste, Einträge mit ; trennen und abschließen)
+#: data/org.querencia.Benachrichtigungen.desktop.in:19
+msgid "Notifications;Messages;History;Do Not Disturb;"
+msgstr "通知;消息;历史记录;请勿打扰;"
+
+#: src/main.rs:106
+msgid ""
+"The notification center will be available after the next login. The running "
+"notification service is an older version."
+msgstr "通知中心将在下次登录后可用。当前运行的通知服务版本较旧。"
+
+#: src/main.rs:110
+#, no-c-format
+msgid ""
+"Another notification service is running ({name} {version}). The notification "
+"center is not available."
+msgstr "另一个通知服务正在运行（{name} {version}）。通知中心不可用。"
+
+#: src/main.rs:119 src/zentrale.rs:157
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#. TRANSLATORS: Tooltip des Schließen-Knopfs oben rechts in jedem Popup.
+#: src/popups.rs:662
+msgid "Close"
+msgstr "关闭"
+
+#. TRANSLATORS: kleiner Hinweis unten rechts im Popup; ein Klick öffnet die Mitteilungszentrale, in der die Meldung gespeichert ist.
+#: src/popups.rs:710
+msgid "in the notification center"
+msgstr "在通知中心内"
+
+#: src/popups.rs:712
+msgid "Open the notification center"
+msgstr "打开通知中心"
+
+#: src/zentrale.rs:149
+msgid "Mark All as _Read"
+msgstr "全部标为已读(_R)"
+
+#: src/zentrale.rs:153
+msgid "_Clear All…"
+msgstr "清空全部(_C)…"
+
+#: src/zentrale.rs:162
+msgid "_Notifications"
+msgstr "通知(_N)"
+
+#: src/zentrale.rs:164
+msgid "_Find"
+msgstr "查找(_F)"
+
+#: src/zentrale.rs:167 src/zentrale.rs:198
+msgid "Do Not _Disturb"
+msgstr "请勿打扰(_D)"
+
+#: src/zentrale.rs:171
+msgid "_View"
+msgstr "视图(_V)"
+
+#: src/zentrale.rs:176
+msgid "Search notifications"
+msgstr "搜索通知"
+
+#: src/zentrale.rs:199
+msgid ""
+"Show only critical notifications as pop-ups; all notifications are still "
+"collected here"
+msgstr "仅将紧急通知显示为弹出窗口；所有通知仍会收集在这里"
+
+#: src/zentrale.rs:209
+msgid "C_lear All"
+msgstr "清空全部(_L)"
+
+#: src/zentrale.rs:211
+msgid "Remove all notifications from the list"
+msgstr "从列表中移除所有通知"
+
+#: src/zentrale.rs:378
+#, no-c-format
+msgid "Notifications: {anzahl} · Unread: {ungelesen}"
+msgstr "通知：{anzahl} · 未读：{ungelesen}"
+
+#: src/zentrale.rs:386
+msgid "No notifications"
+msgstr "没有通知"
+
+#: src/zentrale.rs:390
+msgid "No notifications match the search"
+msgstr "没有符合搜索条件的通知"
+
+#: src/zentrale.rs:414
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: src/zentrale.rs:415
+msgid "_Remove All"
+msgstr "全部移除(_R)"
+
+#: src/zentrale.rs:418
+msgid "Remove all notifications?"
+msgstr "移除所有通知？"
+
+#: src/zentrale.rs:419
+msgid "The list will be empty. This cannot be undone."
+msgstr "列表将被清空。此操作无法撤销。"
+
+#: src/zentrale.rs:441
+msgid "Other"
+msgstr "其他"
+
+#: src/zentrale.rs:453
+#, no-c-format
+msgid "{anzahl} ({ungelesen} unread)"
+msgstr "{anzahl}（{ungelesen} 条未读）"
+
+#: src/zentrale.rs:551
+msgid "Mark as Read"
+msgstr "标为已读"
+
+#: src/zentrale.rs:556
+msgid "Remove"
+msgstr "移除"
+
+#: src/zentrale.rs:558
+msgid "Remove this notification (Delete)"
+msgstr "移除此通知（删除）"
+
+#. TRANSLATORS: Zeit einer Mitteilung von gestern (strftime-Format).
+#: src/zentrale.rs:581
+msgid "Yesterday, %H:%M"
+msgstr "昨天 %H:%M"
+
+#. TRANSLATORS: Datum und Zeit einer älteren Mitteilung im laufenden Jahr (strftime-Format, nur Ziffern).
+#: src/zentrale.rs:585
+msgid "%m/%d, %H:%M"
+msgstr "%m/%d, %H:%M"
+
+#. TRANSLATORS: Datum und Zeit einer Mitteilung aus einem anderen Jahr.
+#: src/zentrale.rs:588
+msgid "%m/%d/%Y, %H:%M"
+msgstr "%m/%d/%Y, %H:%M"

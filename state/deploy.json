@@ -1,0 +1,60 @@
+{
+ "format": 1,
+ "updated": "2026-12-15",
+ "vm": "ubuntu25.10",
+ "image": "/var/lib/libvirt/images/ubuntu25.10.qcow2",
+ "backup_image": "/var/lib/libvirt/images/ubuntu25.10.pre-zh.qcow2",
+ "login": {
+  "user": "aaaa",
+  "password_ref": "state/private.md (untracked; not in repository)"
+ },
+ "os": "Querencia OS Alpha 3.6 (Ubuntu 26.04 base)",
+ "mo_install_dir": "/usr/share/locale/zh/LC_MESSAGES",
+ "mo_count": 23,
+ "system_mo_symlinks": "388 symlinks from /usr/share/locale/zh_CN/LC_MESSAGES and /usr/share/locale-langpack/zh_CN/LC_MESSAGES into /usr/share/locale/zh/LC_MESSAGES",
+ "langpack_link": "/usr/share/locale-langpack/zh -> zh_CN",
+ "language_packs": [
+  "language-pack-zh-hans_26.04+20260818_all.deb",
+  "language-pack-zh-hans-base_26.04+20260818_all.deb",
+  "language-pack-gnome-zh-hans_26.04+20260818_all.deb",
+  "language-pack-gnome-zh-hans-base_26.04+20260818_all.deb"
+ ],
+ "language_pack_install_mode": "dpkg-deb -x extract (not registered in dpkg)",
+ "desktop_files_patched": 17,
+ "default_locale": {
+  "LANG": "zh_CN.UTF-8",
+  "LANGUAGE": "zh_CN:zh",
+  "LC_*": "zh_CN.UTF-8"
+ },
+ "user_env_file": "/home/aaaa/.config/querencia/labwc/environment.d/zz-querencia-einstellungen.env",
+ "user_env_after_settings_apply": {
+  "LANG": "zh_CN.UTF-8",
+  "LANGUAGE": "zh"
+ },
+ "remote_shell": "removed",
+ "backup_pre_zh": true,
+ "screenshots": [
+  "evidence/screenshots/round2",
+  "evidence/screenshots/round3",
+  "evidence/screenshots/round4"
+ ],
+ "desktop_files_note": "VM has 17 installed org.querencia.*.desktop patched; upstream manifest includes 18 (Einstellungen x2 + optional Schnatter)",
+ "iso_name_overrides": {
+  "display_names_domain": "iso_639-2-names",
+  "display_names_source": "mo/overrides/iso_639-2-names.po",
+  "identity_domains": [
+   "iso_639-2",
+   "iso_3166-1"
+  ],
+  "identity_source": "mo/overrides/iso_639-2.mo, mo/overrides/iso_3166-1.mo",
+  "effect": "Display Language uses iso_639-2-names.mo + patched sprachname() => official Chinese UI style (Deutsch – 德语, English – 英语, Español – 西班牙语, Français – 法语, Italiano – 意大利语, 中文); Formats and keyboard layouts use identity iso_639-2/iso_3166-1 => original English language/country names (Chinese (China), Chinese, German, ...)"
+ },
+ "einstellungen_binary_patch": {
+  "binary": "/usr/bin/querencia-einstellungen",
+  "patch": "patches/querencia-einstellungen-sprachname-zh.patch",
+  "source_commit": "60e5230005d3216338454bf2a0a6e02aa237a998",
+  "original_backup_in_vm": "/var/lib/querencia-zh/querencia-einstellungen.orig",
+  "sha256_patched_binary": "a4a5b67b4edae55ce596f02b55a2cced2360484ef08e0c9c9e99fe115448a9d4",
+  "effect": "sprachname() adds native Chinese \"中文\" and retrieves UI-language display names from domain iso_639-2-names; Display Language shows official Chinese UI style: Deutsch – 德语, English – 英语, Español – 西班牙语, Français – 法语, Italiano – 意大利语, 中文"
+ }
+}

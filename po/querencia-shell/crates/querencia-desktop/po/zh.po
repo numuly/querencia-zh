@@ -1,0 +1,554 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: querencia-desktop\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Querencia zh local trial\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/desktop_view.rs:322
+msgid "Desktop – Icons"
+msgstr "桌面 – 图标"
+
+#: src/desktop_view.rs:1360 src/desktop_view.rs:1411
+msgid "Open"
+msgstr "打开"
+
+#: src/desktop_view.rs:1364
+msgid "Mount"
+msgstr "挂载"
+
+#: src/desktop_view.rs:1392
+msgid "Open Trash"
+msgstr "打开回收站"
+
+#: src/desktop_view.rs:1399
+msgid "Empty Trash…"
+msgstr "清空回收站…"
+
+#: src/desktop_view.rs:1423 src/desktop_view/transfer.rs:1370
+msgid "Open With"
+msgstr "打开方式"
+
+#: src/desktop_view.rs:1428
+msgid "Cut"
+msgstr "剪切"
+
+#: src/desktop_view.rs:1429
+msgid "Copy"
+msgstr "复制"
+
+#: src/desktop_view.rs:1431
+msgid "Paste Into Folder"
+msgstr "粘贴到文件夹"
+
+#: src/desktop_view.rs:1452
+msgid "Rename…"
+msgstr "重命名…"
+
+#: src/desktop_view.rs:1458
+msgid "Move to Trash"
+msgstr "移到回收站"
+
+#: src/desktop_view.rs:1462
+msgid "Properties"
+msgstr "属性"
+
+#: src/desktop_view.rs:1477
+msgid "Create Folder"
+msgstr "新建文件夹"
+
+#: src/desktop_view.rs:1480
+msgid "Empty File"
+msgstr "空文件"
+
+#: src/desktop_view.rs:1498
+msgid "Create Document"
+msgstr "创建文档"
+
+#: src/desktop_view.rs:1505
+msgid "Clean Up by Name"
+msgstr "按名称整理"
+
+#: src/desktop_view.rs:1511
+msgid "Align Icons to Grid"
+msgstr "将图标与网格对齐"
+
+#: src/desktop_view.rs:1515
+msgid "Keep Aligned"
+msgstr "保持对齐"
+
+#: src/desktop_view.rs:1527
+msgid "Paste"
+msgstr "粘贴"
+
+#: src/desktop_view.rs:1538
+msgid "Change Desktop Background…"
+msgstr "更改桌面背景…"
+
+#: src/desktop_view.rs:1690
+msgid "New Folder"
+msgstr "新建文件夹"
+
+#: src/desktop_view.rs:1772
+msgid "Empty all items from the trash?"
+msgstr "要清空回收站中的所有项目吗？"
+
+#: src/desktop_view.rs:1773
+msgid "If you empty the trash, all items in it will be permanently lost."
+msgstr "如果清空回收站，其中的所有项目都将永久丢失。"
+
+#: src/desktop_view.rs:1776 src/desktop_view.rs:3037
+#: src/desktop_view/fortschritt.rs:338 src/desktop_view/transfer.rs:459
+msgid "Cancel"
+msgstr "取消"
+
+#: src/desktop_view.rs:1776
+msgid "Empty Trash"
+msgstr "清空回收站"
+
+#: src/desktop_view.rs:2113
+#, no-c-format
+msgid "“{name}” cannot be renamed."
+msgstr "无法重命名“{name}”。"
+
+#: src/desktop_view.rs:2227 src/desktop_view/transfer.rs:699
+#, no-c-format
+msgid "“{name}” could not be renamed to “{new}”."
+msgstr "无法将“{name}”重命名为“{new}”。"
+
+#: src/desktop_view.rs:2242
+#, no-c-format
+msgid ""
+"“{name}” no longer exists. Perhaps it was deleted or moved in the meantime."
+msgstr "“{name}”已不存在，可能在此期间已被删除或移动。"
+
+#: src/desktop_view.rs:2248
+#, no-c-format
+msgid ""
+"The name “{new}” is already used in this folder. Please use a different name."
+msgstr "此文件夹中已存在名称“{new}”，请使用其他名称。"
+
+#: src/desktop_view.rs:2403
+msgid "The launcher file is not valid text."
+msgstr "启动器文件不是有效的文本。"
+
+#: src/desktop_view.rs:2407
+#, no-c-format
+msgid "The launcher file is not valid: {why}"
+msgstr "启动器文件无效：{why}"
+
+#: src/desktop_view.rs:2417
+msgid "The launcher file has no group [Desktop Entry]."
+msgstr "启动器文件缺少 [Desktop Entry] 组。"
+
+#: src/desktop_view.rs:2430
+msgid "The launcher file was changed in the meantime. Please try again."
+msgstr "启动器文件在此期间已被修改，请重试。"
+
+#: src/desktop_view.rs:2454
+#, no-c-format
+msgid "You do not have the permissions to rename “{name}”."
+msgstr "您没有重命名“{name}”的权限。"
+
+#: src/desktop_view.rs:2458
+#, no-c-format
+msgid "“{name}” no longer exists."
+msgstr "“{name}”已不存在。"
+
+#: src/desktop_view.rs:2471
+msgid "Volumes keep their own names."
+msgstr "卷会保留各自的名称。"
+
+#: src/desktop_view.rs:2478 src/desktop_view.rs:2994
+#: src/desktop_view/transfer.rs:1295
+msgid "Close"
+msgstr "关闭"
+
+#: src/desktop_view.rs:2495
+msgid "Computer"
+msgstr "计算机"
+
+#: src/desktop_view.rs:2498
+msgid "Home Folder"
+msgstr "主目录"
+
+#: src/desktop_view.rs:2501
+msgid "Trash"
+msgstr "回收站"
+
+#: src/desktop_view.rs:2986 src/i18n.rs:147
+#, no-c-format
+msgid "“{name}” cannot be opened."
+msgstr "无法打开“{name}”。"
+
+#: src/desktop_view.rs:2990
+#, no-c-format
+msgid "There is no application installed for “{type}” files ({mime})."
+msgstr "未安装可打开“{type}”文件（{mime}）的应用程序。"
+
+#: src/desktop_view.rs:2994
+msgid "Open With Other Application…"
+msgstr "用其他应用打开…"
+
+#: src/desktop_view.rs:3030
+msgid "Untrusted application launcher"
+msgstr "不受信任的应用程序启动器"
+
+#: src/desktop_view.rs:3031
+#, no-c-format
+msgid ""
+"The application launcher “{name}” has not been marked as trusted. If you do "
+"not know the source of this file, launching it may be unsafe."
+msgstr ""
+"应用程序启动器“{name}”尚未标记为受信任。如果您不知道此文件的来源，启动它可能"
+"不安全。"
+
+#: src/desktop_view.rs:3038
+msgid "Mark as Trusted"
+msgstr "标记为可信"
+
+#: src/desktop_view.rs:3039
+msgid "Launch Anyway"
+msgstr "仍要启动"
+
+#: src/desktop_view.rs:3074
+msgid "New Document"
+msgstr "新建文档"
+
+#: src/desktop_view.rs:3083
+msgid "Template"
+msgstr "模板"
+
+#: src/desktop_view.rs:3156
+msgid "Images"
+msgstr "图像"
+
+#: src/desktop_view.rs:3161
+msgid "Change Desktop Background"
+msgstr "更改桌面背景"
+
+#: src/desktop_view/fortschritt.rs:45
+#, no-c-format
+msgid "Copying “{name}” to “{target}”"
+msgstr "正在将“{name}”复制到“{target}”"
+
+#: src/desktop_view/fortschritt.rs:49
+#, no-c-format
+msgid "Copying {n} file to “{target}”"
+msgid_plural "Copying {n} files to “{target}”"
+msgstr[0] "正在将 {n} 个文件复制到“{target}”"
+
+#: src/desktop_view/fortschritt.rs:55
+#, no-c-format
+msgid "Moving “{name}” to “{target}”"
+msgstr "正在将“{name}”移动到“{target}”"
+
+#: src/desktop_view/fortschritt.rs:59
+#, no-c-format
+msgid "Moving {n} file to “{target}”"
+msgid_plural "Moving {n} files to “{target}”"
+msgstr[0] "正在将 {n} 个文件移动到“{target}”"
+
+#: src/desktop_view/fortschritt.rs:65
+#, no-c-format
+msgid "Moving “{name}” to the trash"
+msgstr "正在将“{name}”移到回收站"
+
+#: src/desktop_view/fortschritt.rs:66
+#, no-c-format
+msgid "Moving {n} file to the trash"
+msgid_plural "Moving {n} files to the trash"
+msgstr[0] "正在将 {n} 个文件移到回收站"
+
+#: src/desktop_view/fortschritt.rs:72
+#, no-c-format
+msgid "Deleting “{name}”"
+msgstr "正在删除“{name}”"
+
+#: src/desktop_view/fortschritt.rs:73
+#, no-c-format
+msgid "Deleting {n} file"
+msgid_plural "Deleting {n} files"
+msgstr[0] "正在删除 {n} 个文件"
+
+#: src/desktop_view/fortschritt.rs:74
+msgid "Emptying the trash"
+msgstr "正在清空回收站"
+
+#: src/desktop_view/fortschritt.rs:75
+#, no-c-format
+msgid "Working on “{name}”"
+msgstr "正在处理“{name}”"
+
+#: src/desktop_view/fortschritt.rs:83
+#, no-c-format
+msgid "{n} second left"
+msgid_plural "{n} seconds left"
+msgstr[0] "剩余 {n} 秒"
+
+#: src/desktop_view/fortschritt.rs:91
+#, no-c-format
+msgid "{n} minute left"
+msgid_plural "{n} minutes left"
+msgstr[0] "剩余 {n} 分钟"
+
+#: src/desktop_view/fortschritt.rs:94
+#, no-c-format
+msgid "{n} hour left"
+msgid_plural "{n} hours left"
+msgstr[0] "剩余 {n} 小时"
+
+#: src/desktop_view/fortschritt.rs:103
+#, no-c-format
+msgid "{done} of {total}"
+msgstr "已完成 {done}，共 {total}"
+
+#: src/desktop_view/fortschritt.rs:113
+#, no-c-format
+msgid "{amount} — {left} ({rate}/s)"
+msgstr "{amount} — 剩余 {left}（{rate}/秒）"
+
+#: src/desktop_view/fortschritt.rs:125
+#, no-c-format
+msgid "{done} of {n} file"
+msgid_plural "{done} of {n} files"
+msgstr[0] "已完成 {done}/{n} 个文件"
+
+#: src/desktop_view/fortschritt.rs:295
+msgid "File Operations"
+msgstr "文件操作"
+
+#: src/desktop_view/fortschritt.rs:382
+msgid "Preparing…"
+msgstr "正在准备…"
+
+#: src/desktop_view/frage.rs:31 src/desktop_view/frage.rs:43
+#: src/desktop_view/frage.rs:55
+msgid "File conflict"
+msgstr "文件冲突"
+
+#: src/desktop_view/frage.rs:32
+#, no-c-format
+msgid "Replace folder “{name}”?"
+msgstr "要替换文件夹“{name}”吗？"
+
+#: src/desktop_view/frage.rs:35 src/desktop_view/frage.rs:59
+#, no-c-format
+msgid "Another folder with the same name already exists in “{folder}”."
+msgstr "“{folder}”中已存在同名文件夹。"
+
+#: src/desktop_view/frage.rs:39
+msgid "Replacing it will remove all files in the folder."
+msgstr "替换后，该文件夹中的所有文件都将被删除。"
+
+#: src/desktop_view/frage.rs:44
+#, no-c-format
+msgid "Replace file “{name}”?"
+msgstr "要替换文件“{name}”吗？"
+
+#: src/desktop_view/frage.rs:47
+#, no-c-format
+msgid "Another file with the same name already exists in “{folder}”."
+msgstr "“{folder}”中已存在同名文件。"
+
+#: src/desktop_view/frage.rs:51
+msgid "Replacing it will overwrite its content."
+msgstr "替换后将覆盖其内容。"
+
+#: src/desktop_view/frage.rs:56
+#, no-c-format
+msgid "Merge folder “{name}”?"
+msgstr "要合并文件夹“{name}”吗？"
+
+#: src/desktop_view/frage.rs:63
+msgid ""
+"Merging will ask for confirmation before replacing any files in the folder "
+"that conflict with the files being copied."
+msgstr "合并时，如果要替换文件夹中与正在复制的文件冲突的文件，会先请求确认。"
+
+#: src/desktop_view/frage.rs:70
+msgid "No trash"
+msgstr "无回收站"
+
+#: src/desktop_view/frage.rs:71
+#, no-c-format
+msgid ""
+"Cannot move “{name}” to the trash. Do you want to delete it immediately?"
+msgstr "无法将“{name}”移到回收站。要立即删除它吗？"
+
+#: src/desktop_view/frage.rs:75
+msgid "This place has no trash. Deleted items cannot be restored."
+msgstr "此位置没有回收站。已删除的项目无法恢复。"
+
+#: src/desktop_view/frage.rs:78
+msgid "Error"
+msgstr "错误"
+
+#: src/desktop_view/frage.rs:79
+#, no-c-format
+msgid "“{name}” could not be handled."
+msgstr "无法处理“{name}”。"
+
+#: src/desktop_view/frage.rs:89
+#, no-c-format
+msgid "Size: {size}"
+msgstr "大小：{size}"
+
+#. TRANSLATORS: date and time of the last change (strftime format of GLib's GDateTime)
+#: src/desktop_view/frage.rs:99 src/desktop_view/transfer.rs:1247
+msgid "%Y-%m-%d %H:%M"
+msgstr "%Y-%m-%d %H:%M"
+
+#: src/desktop_view/frage.rs:101
+#, no-c-format
+msgid "Last modified: {when}"
+msgstr "上次修改：{when}"
+
+#: src/desktop_view/frage.rs:201
+msgid "Original file"
+msgstr "原文件"
+
+#: src/desktop_view/frage.rs:202
+msgid "Replace with"
+msgstr "替换为"
+
+#: src/desktop_view/frage.rs:221
+msgid "Select a new _name for the destination"
+msgstr "为目标选择新名称(_N)"
+
+#: src/desktop_view/frage.rs:227
+msgid "Apply this action to all _files"
+msgstr "将此操作应用于所有文件(_F)"
+
+#: src/desktop_view/frage.rs:235 src/desktop_view/kennwort.rs:101
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: src/desktop_view/frage.rs:240 src/desktop_view/frage.rs:251
+#: src/desktop_view/frage.rs:266 src/desktop_view/frage.rs:273
+msgid "_Skip"
+msgstr "跳过(_S)"
+
+#: src/desktop_view/frage.rs:242 src/desktop_view/frage.rs:253
+msgid "Re_name"
+msgstr "重命名(_N)"
+
+#: src/desktop_view/frage.rs:246 src/desktop_view/frage.rs:257
+msgid "_Replace"
+msgstr "替换(_R)"
+
+#: src/desktop_view/frage.rs:261
+msgid "_Merge"
+msgstr "合并(_M)"
+
+#: src/desktop_view/frage.rs:268
+msgid "_Delete"
+msgstr "删除(_D)"
+
+#: src/desktop_view/frage.rs:275
+msgid "_Retry"
+msgstr "重试(_R)"
+
+#: src/desktop_view/kennwort.rs:75
+msgid "Password"
+msgstr "密码"
+
+#: src/desktop_view/kennwort.rs:102
+msgid "C_onnect"
+msgstr "连接(_O)"
+
+#: src/desktop_view/transfer.rs:443
+#, no-c-format
+msgid "Are you sure you want to permanently delete “{name}”?"
+msgstr "您确定要永久删除“{name}”吗？"
+
+#: src/desktop_view/transfer.rs:447
+#, no-c-format
+msgid "Are you sure you want to permanently delete the {n} selected item?"
+msgid_plural ""
+"Are you sure you want to permanently delete the {n} selected items?"
+msgstr[0] "确定要永久删除选中的 {n} 个项目吗？"
+
+#: src/desktop_view/transfer.rs:456
+msgid "If you delete an item, it will be permanently lost."
+msgstr "删除后，该项目将永久丢失。"
+
+#: src/desktop_view/transfer.rs:459
+msgid "Delete"
+msgstr "删除"
+
+#: src/desktop_view/transfer.rs:1158
+msgid "Other Application…"
+msgstr "其他应用…"
+
+#: src/desktop_view/transfer.rs:1187 src/desktop_view/transfer.rs:1388
+#, no-c-format
+msgid "“{name}” could not be opened."
+msgstr "无法打开“{name}”。"
+
+#: src/desktop_view/transfer.rs:1209
+#, no-c-format
+msgid "The properties of “{name}” cannot be read."
+msgstr "无法读取“{name}”的属性。"
+
+#: src/desktop_view/transfer.rs:1221
+#, no-c-format
+msgid "Link to {target}"
+msgstr "指向 {target} 的链接"
+
+#: src/desktop_view/transfer.rs:1238
+msgid "counting …"
+msgstr "正在计数…"
+
+#: src/desktop_view/transfer.rs:1256
+#, no-c-format
+msgid "“{name}” Properties"
+msgstr "“{name}”的属性"
+
+#: src/desktop_view/transfer.rs:1273
+msgid "Name:"
+msgstr "名称："
+
+#: src/desktop_view/transfer.rs:1274
+msgid "Type:"
+msgstr "类型："
+
+#: src/desktop_view/transfer.rs:1275
+msgid "Size:"
+msgstr "大小："
+
+#: src/desktop_view/transfer.rs:1276
+msgid "Location:"
+msgstr "位置："
+
+#: src/desktop_view/transfer.rs:1277
+msgid "Modified:"
+msgstr "修改时间："
+
+#: src/desktop_view/transfer.rs:1326
+#, no-c-format
+msgid "{n} item, totalling {size}"
+msgid_plural "{n} items, totalling {size}"
+msgstr[0] "{n} 个项目，共 {size}"
+
+#: src/desktop_view/transfer.rs:1371
+#, no-c-format
+msgid "Select an application to open “{name}”"
+msgstr "选择要打开“{name}”的应用"
+
+#: src/i18n.rs:143
+#, no-c-format
+msgid "… and {n} more"
+msgid_plural "… and {n} more"
+msgstr[0] "…以及另外 {n} 个"
+
+#: src/main.rs:412
+msgid "Desktop"
+msgstr "桌面"
